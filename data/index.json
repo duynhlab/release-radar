@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T10:23:52.845Z",
+  "generatedAt": "2026-11-30T05:47:51.060Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -1712,17 +1712,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 461267160,
-        "name": "loki-21.6.4",
+        "id": 462714417,
+        "name": "tempo-vulture-0.17.0",
         "prerelease": false,
-        "publishedAt": "2026-11-28T03:18:33Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-21.6.4",
-        "version": "loki-21.6.4"
+        "publishedAt": "2026-11-29T22:27:02Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/tempo-vulture-0.17.0",
+        "version": "tempo-vulture-0.17.0"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-11-27T07:08:23Z",
-        "version": "loki-21.6.3"
+        "publishedAt": "2026-11-28T03:18:33Z",
+        "version": "loki-21.6.4"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
