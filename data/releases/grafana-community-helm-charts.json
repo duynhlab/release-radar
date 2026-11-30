@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-30T05:47:29.185Z",
+  "generatedAt": "2026-11-30T11:32:29.761Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 463279539,
+      "name": "grafana-14.7.0",
+      "notes": "The leading tool for querying and visualizing time series and metrics.\n\n## What's Changed\n* [grafana] Support restartPolicy (native sidecar) for the plugins sidecar by @KSlingerland in https://github.com/grafana-community/helm-charts/pull/1009\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-14.6.1...grafana-14.7.0",
+      "prerelease": false,
+      "publishedAt": "2026-11-30T11:31:01Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-14.7.0",
+      "version": "grafana-14.7.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-11-23T08:55:50Z",
       "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-21.5.0",
       "version": "loki-21.5.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 455177452,
-      "name": "tempo-distributed-3.30.0",
-      "notes": "Grafana Tempo in MicroService mode\n\n## What's Changed\n* [synthetic-monitoring-agent] Point users to the official chart by @ka3de in https://github.com/grafana-community/helm-charts/pull/1014\n* [loki] Update ghcr.io/jkroepke/access-log-exporter Docker tag to v1.0.3 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1016\n* [loki] Update dependency PyYAML to v6.0.4 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1017\n* [tempo-distributed] Update rollout-operator Docker tag to v0.55.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1019\n\n## New Contributors\n* @ka3de made their first contribution in https://github.com/grafana-community/helm-charts/pull/1014\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/tempo-distributed-3.29.1...tempo-distributed-3.30.0",
-      "prerelease": false,
-      "publishedAt": "2026-11-23T08:55:12Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/tempo-distributed-3.30.0",
-      "version": "tempo-distributed-3.30.0"
     }
   ],
   "schemaVersion": 1,
