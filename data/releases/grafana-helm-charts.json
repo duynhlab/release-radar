@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-11-27T22:42:00.883Z",
+  "generatedAt": "2026-12-01T04:41:51.064Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 464161108,
+      "name": "alloy-operator-0.10.0",
+      "notes": "Grafana Alloy Operator, providing innovative ways for creating instances of Grafana Alloy.\n\nSource commit: https://github.com/grafana/alloy-operator/commit/817e6e92ba483411c575f03108e2f1aca45d2430\n\nTag on source: https://github.com/grafana/alloy-operator/releases/tag/alloy-operator-0.10.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-01T01:34:08Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/alloy-operator-0.10.0",
+      "version": "alloy-operator-0.10.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 463760027,
+      "name": "mimir-distributed-6.2.3",
+      "notes": "Grafana Mimir\n\nSource commit: https://github.com/grafana/mimir/commit/618c404b4e2b09d58ed864bd3984e885dcaf5e82\n\nTag on source: https://github.com/grafana/mimir/releases/tag/mimir-distributed-6.2.3",
+      "prerelease": false,
+      "publishedAt": "2026-11-30T18:13:48Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.3",
+      "version": "mimir-distributed-6.2.3"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -198,28 +220,6 @@
       "publishedAt": "2026-11-09T09:10:46Z",
       "url": "https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-5.8.1",
       "version": "mimir-distributed-5.8.1"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 433239144,
-      "name": "pyroscope-2.4.3",
-      "notes": "A horizontally scalable, highly available, multi-tenant continuous profiling database.\n\nSource commit: https://github.com/grafana/pyroscope/commit/3ab0bc0d101cfe4fd7ad64de520a8b5db1a8f70a\n\nTag on source: https://github.com/grafana/pyroscope/releases/tag/pyroscope-2.4.3",
-      "prerelease": false,
-      "publishedAt": "2026-11-03T21:30:56Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.4.3",
-      "version": "pyroscope-2.4.3"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 429188541,
-      "name": "k8s-monitoring-4.6.0",
-      "notes": "Capture all telemetry data from your Kubernetes cluster.\n\nSource commit: https://github.com/grafana/k8s-monitoring-helm/commit/6c8d01e00b13542323d9ca01cb50ab149e0c2b0b\n\nTag on source: https://github.com/grafana/k8s-monitoring-helm/releases/tag/k8s-monitoring-4.6.0",
-      "prerelease": false,
-      "publishedAt": "2026-10-30T15:25:42Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/k8s-monitoring-4.6.0",
-      "version": "k8s-monitoring-4.6.0"
     }
   ],
   "schemaVersion": 1,

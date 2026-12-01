@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-11-24T01:40:06.885Z",
+  "generatedAt": "2026-12-01T04:41:17.460Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 463535374,
+      "name": "v1.13.11",
+      "notes": "## SECURITY ADVISORIES:\r\n\r\n- `ssh` connection for provisioners now uses `bastion_host_key` correctly instead of using the `host_key` as it did before. ([#4885](https://github.com/opentofu/opentofu/pull/4885))\r\n  - :exclamation: This change can be considered also a breaking change for those that use `host_key` and bastion configurations. Before this change `host_key` was used instead of `bastion_host_key`. If you are in a situation like that, you need to add the `bastion_host_key` configuration pointing to the same value as `host_key`.\r\n\r\n## BUG FIXES:\r\n\r\n- Downloading metadata of a provider from a network mirror now bounds the read bytes based on the received `Content-Length` header ([#4881](https://github.com/opentofu/opentofu/pull/4881))\r\n- Interruption during backend configuration prompt now is handled correctly. ([#4755](https://github.com/opentofu/opentofu/pull/4755))\r\n- Fix regression in provider configuration parallelization. ([#4877](https://github.com/opentofu/opentofu/pull/4877))\r\n\r\n\r\n\r\n**Full Changelog**: https://github.com/opentofu/opentofu/compare/v1.13.10...v1.13.11",
+      "prerelease": false,
+      "publishedAt": "2026-11-30T15:11:05Z",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.11",
+      "version": "v1.13.11"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 463521467,
+      "name": "v1.12.13",
+      "notes": "## SECURITY ADVISORIES:\r\n\r\n- Upgrade Go toolchain to 1.26.11 to address GO-2026-6859, an HTTP/1 server crash due to a MaxBytesReader header race. ([#4831](https://github.com/opentofu/opentofu/pull/4831))\r\n- `ssh` connection for provisioners now uses `bastion_host_key` correctly instead of using the `host_key` as it did before. ([#4886](https://github.com/opentofu/opentofu/pull/4886))\r\n  - :exclamation: This change can be considered also a breaking change for those that use `host_key` and bastion configurations. Before this change `host_key` was used instead of `bastion_host_key`. If you are in a situation like that, you need to add the `bastion_host_key` configuration pointing to the same value as `host_key`.\r\n\r\n## BUG FIXES:\r\n\r\n- Downloading metadata of a provider from a network mirror now bounds the read bytes based on the received `Content-Length` header ([#4882](https://github.com/opentofu/opentofu/pull/4882))\r\n- Fix regression in provider configuration parallelization. ([#4877](https://github.com/opentofu/opentofu/pull/4877))\r\n\r\n\r\n\r\n**Full Changelog**: https://github.com/opentofu/opentofu/compare/v1.12.12...v1.12.13",
+      "prerelease": false,
+      "publishedAt": "2026-11-30T14:57:26Z",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.13",
+      "version": "v1.12.13"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -198,28 +220,6 @@
       "publishedAt": "2026-06-23T13:24:06Z",
       "url": "https://github.com/opentofu/opentofu/releases/tag/v1.11.11",
       "version": "v1.11.11"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 341442100,
-      "name": "v1.12.3",
-      "notes": "### BUG FIXES:\r\n\r\n- Properly handle `TF_ENCRYPTION` with only blank spaces. ([#4265](https://github.com/opentofu/opentofu/pull/4265))\r\n- The value resulted from the `lifecycle.enabled` evaluation now has its deprecation marks processed correctly ([#4162](https://github.com/opentofu/opentofu/pull/4162))\r\n- Update documentation to clarify the usage restriction of ephemeral values in `lifecycle.enabled`. ([#4220](https://github.com/opentofu/opentofu/pull/4220))\r\n- `tofu console -lock=false` now works as intended. ([#4291](https://github.com/opentofu/opentofu/pull/4291))\r\n\r\n### SECURITY ADVISORIES:\r\n* Previous releases in the v1.12 series could read an arbitrary file during certain git operations via a maliciously crafted URL ([#4293](https://github.com/opentofu/opentofu/pull/4293))\r\n  * Advisory: https://github.com/opentofu/opentofu/security/advisories/GHSA-q7j3-v8qv-22vq\r\n\r\n\r\n**Full Changelog**: https://github.com/opentofu/opentofu/compare/v1.12.2...v1.12.3",
-      "prerelease": false,
-      "publishedAt": "2026-06-18T15:03:59Z",
-      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.3",
-      "version": "v1.12.3"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 341471735,
-      "name": "v1.11.10",
-      "notes": "### BUG FIXES:\r\n\r\n* Update documentation to clarify the usage restriction of ephemeral values in `lifecycle.enabled`. ([#4220](https://github.com/opentofu/opentofu/pull/4220))\r\n\r\n### SECURITY ADVISORIES:\r\n* Previous releases in the v1.11 series could read an arbitrary file during certain git operations via a maliciously crafted URL ([#4292](https://github.com/opentofu/opentofu/pull/4292)).\r\n  * Advisory: https://github.com/opentofu/opentofu/security/advisories/GHSA-q7j3-v8qv-22vq\r\n\r\n\r\n**Full Changelog**: https://github.com/opentofu/opentofu/compare/v1.11.9...v1.11.10",
-      "prerelease": false,
-      "publishedAt": "2026-06-18T15:03:51Z",
-      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.11.10",
-      "version": "v1.11.10"
     }
   ],
   "schemaVersion": 1,
