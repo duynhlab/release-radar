@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:42:14.846Z",
+  "generatedAt": "2026-12-02T05:33:12.513Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -270,17 +270,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 457134913,
-        "name": "v3.5.9",
+        "id": 465743451,
+        "name": "v3.6.4",
         "prerelease": false,
-        "publishedAt": "2026-11-24T17:56:03Z",
-        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.9",
-        "version": "v3.5.9"
+        "publishedAt": "2026-12-02T02:45:06Z",
+        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.4",
+        "version": "v3.6.4"
       },
       "name": "Argo CD",
       "previous": {
-        "publishedAt": "2026-11-24T16:53:09Z",
-        "version": "v3.6.3"
+        "publishedAt": "2026-12-01T21:49:50Z",
+        "version": "v3.5.10"
       },
       "releaseCount": 20,
       "repository": "argoproj/argo-cd",
@@ -1282,7 +1282,7 @@
         "name": "Release v0.24.0",
         "prerelease": false,
         "publishedAt": "2026-11-24T05:26:50Z",
-        "url": "https://github.com/grafana/tempo-operator/releases/tag/v0.24.0",
+        "url": "https://github.com/grafana-community/tempo-operator/releases/tag/v0.24.0",
         "version": "v0.24.0"
       },
       "name": "Tempo Operator",
@@ -1587,17 +1587,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 453196591,
-        "name": "v2.4.4",
+        "id": 465347097,
+        "name": "v2.5.0",
         "prerelease": false,
-        "publishedAt": "2026-11-20T21:29:21Z",
-        "url": "https://github.com/grafana/pyroscope/releases/tag/v2.4.4",
-        "version": "v2.4.4"
+        "publishedAt": "2026-12-01T19:53:58Z",
+        "url": "https://github.com/grafana/pyroscope/releases/tag/v2.5.0",
+        "version": "v2.5.0"
       },
       "name": "Pyroscope",
       "previous": {
-        "publishedAt": "2026-11-20T21:28:48Z",
-        "version": "v2.3.6"
+        "publishedAt": "2026-11-20T21:29:21Z",
+        "version": "v2.4.4"
       },
       "releaseCount": 20,
       "repository": "grafana/pyroscope",
@@ -1681,17 +1681,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 464161108,
-        "name": "alloy-operator-0.10.0",
+        "id": 465379821,
+        "name": "pyroscope-2.5.0",
         "prerelease": false,
-        "publishedAt": "2026-12-01T01:34:08Z",
-        "url": "https://github.com/grafana/helm-charts/releases/tag/alloy-operator-0.10.0",
-        "version": "alloy-operator-0.10.0"
+        "publishedAt": "2026-12-01T20:16:32Z",
+        "url": "https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.0",
+        "version": "pyroscope-2.5.0"
       },
       "name": "Grafana Helm Charts",
       "previous": {
-        "publishedAt": "2026-11-30T18:13:48Z",
-        "version": "mimir-distributed-6.2.3"
+        "publishedAt": "2026-12-01T13:58:31Z",
+        "version": "synthetic-monitoring-agent-2.0.2"
       },
       "releaseCount": 20,
       "repository": "grafana/helm-charts",
@@ -1712,17 +1712,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 464028492,
-        "name": "tempo-distributed-4.2.2",
+        "id": 465651357,
+        "name": "synthetic-monitoring-agent-1.26.0",
         "prerelease": false,
-        "publishedAt": "2026-11-30T22:33:09Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/tempo-distributed-4.2.2",
-        "version": "tempo-distributed-4.2.2"
+        "publishedAt": "2026-12-02T00:35:38Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/synthetic-monitoring-agent-1.26.0",
+        "version": "synthetic-monitoring-agent-1.26.0"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-11-30T14:19:35Z",
-        "version": "tempo-distributed-4.2.1"
+        "publishedAt": "2026-11-30T22:33:09Z",
+        "version": "tempo-distributed-4.2.2"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
@@ -2173,17 +2173,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 449923360,
-        "name": "sentry: v36.1.0",
+        "id": 465409792,
+        "name": "sentry: v37.0.0",
         "prerelease": false,
-        "publishedAt": "2026-11-18T12:00:34Z",
-        "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v36.1.0",
-        "version": "sentry-v36.1.0"
+        "publishedAt": "2026-12-01T20:42:41Z",
+        "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.0.0",
+        "version": "sentry-v37.0.0"
       },
       "name": "Sentry Helm Charts",
       "previous": {
-        "publishedAt": "2026-11-15T18:54:44Z",
-        "version": "sentry-v36.0.1"
+        "publishedAt": "2026-12-01T05:03:09Z",
+        "version": "sentry-v36.2.0"
       },
       "releaseCount": 20,
       "repository": "sentry-kubernetes/charts",

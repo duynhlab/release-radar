@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-01T04:41:51.064Z",
+  "generatedAt": "2026-12-02T05:32:47.790Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 465379821,
+      "name": "pyroscope-2.5.0",
+      "notes": "A horizontally scalable, highly available, multi-tenant continuous profiling database.\n\nSource commit: https://github.com/grafana/pyroscope/commit/1ce8b018085fa1d5d4294ff518618abc3f7cf4c3\n\nTag on source: https://github.com/grafana/pyroscope/releases/tag/pyroscope-2.5.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-01T20:16:32Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.0",
+      "version": "pyroscope-2.5.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 464857920,
+      "name": "synthetic-monitoring-agent-2.0.2",
+      "notes": "Grafana Synthetic Monitoring agent, to run private probes on Kubernetes.\n\nSource commit: https://github.com/grafana/synthetic-monitoring-agent/commit/bcf1085bd9bfd98901d33d8a566fd5812981a0fc\n\nTag on source: https://github.com/grafana/synthetic-monitoring-agent/releases/tag/synthetic-monitoring-agent-2.0.2",
+      "prerelease": false,
+      "publishedAt": "2026-12-01T13:58:31Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.2",
+      "version": "synthetic-monitoring-agent-2.0.2"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -198,28 +220,6 @@
       "publishedAt": "2026-11-10T20:12:59Z",
       "url": "https://github.com/grafana/helm-charts/releases/tag/helm-loki-7.6.0",
       "version": "helm-loki-7.6.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 440760862,
-      "name": "rollout-operator-0.54.0",
-      "notes": "Grafana rollout-operator\n\n## What's Changed\n* chore(deps): update grafana/shared-workflows/create-github-app-token action to v1.0 by @renovate-sh-app[bot] in https://github.com/grafana/helm-charts/pull/4239\n* [rollout-operator] Update to v0.42.0 by @julienduchesne in https://github.com/grafana/helm-charts/pull/4244\n\n\n**Full Changelog**: https://github.com/grafana/helm-charts/compare/mimir-distributed-5.8.1...rollout-operator-0.54.0",
-      "prerelease": false,
-      "publishedAt": "2026-11-10T18:40:39Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/rollout-operator-0.54.0",
-      "version": "rollout-operator-0.54.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 438920802,
-      "name": "mimir-distributed-5.8.1",
-      "notes": "Grafana Mimir\n\nSource commit: https://github.com/grafana/mimir/commit/2ed640fd469fcde16358e84401205434347cfbfd\n\nTag on source: https://github.com/grafana/mimir/releases/tag/mimir-distributed-5.8.1",
-      "prerelease": false,
-      "publishedAt": "2026-11-09T09:10:46Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-5.8.1",
-      "version": "mimir-distributed-5.8.1"
     }
   ],
   "schemaVersion": 1,

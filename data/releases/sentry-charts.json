@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-11-18T21:55:28.075Z",
+  "generatedAt": "2026-12-02T05:32:58.395Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 465409792,
+      "name": "sentry: v37.0.0",
+      "notes": "## [37.0.0](https://github.com/sentry-kubernetes/charts/compare/sentry-v36.2.0...sentry-v37.0.0) (2026-12-01)\n\n\n### ⚠ BREAKING CHANGES\n\n* **sentry:** sentry.taskBroker.hooks.skipMigrateJob is removed with no alias; use hooks.taskbrokerMigrate.enabled=false. See CHANGELOG.md \"Upgrading to Chart 37.0.0\".\n* **sentry:** replace bitnamilegacy/redis with official redis ([#2336](https://github.com/sentry-kubernetes/charts/issues/2336))\n\n### Features\n\n* **sentry:** replace bitnamilegacy/redis with official redis ([#2336](https://github.com/sentry-kubernetes/charts/issues/2336)) ([ab2b058](https://github.com/sentry-kubernetes/charts/commit/ab2b05817be560bd05307d25752798f8550fdd33))\n* **sentry:** split taskbroker-migrate connection from taskbroker, align hook with the others ([#2332](https://github.com/sentry-kubernetes/charts/issues/2332)) ([9518ca7](https://github.com/sentry-kubernetes/charts/commit/9518ca70a67977f168cdc4e189d1c960c7206e5e))",
+      "prerelease": false,
+      "publishedAt": "2026-12-01T20:42:41Z",
+      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.0.0",
+      "version": "sentry-v37.0.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 464305197,
+      "name": "sentry: v36.2.0",
+      "notes": "## [36.2.0](https://github.com/sentry-kubernetes/charts/compare/sentry-v36.1.0...sentry-v36.2.0) (2026-11-23)\n\n\n### Features\n\n* **sentry:** allow a postgres database per taskbroker ([#2333](https://github.com/sentry-kubernetes/charts/issues/2333)) ([947c530](https://github.com/sentry-kubernetes/charts/commit/947c5308769dc53dd8bc899b0ed0bbf778a81d4a))",
+      "prerelease": false,
+      "publishedAt": "2026-12-01T05:03:09Z",
+      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v36.2.0",
+      "version": "sentry-v36.2.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -198,28 +220,6 @@
       "publishedAt": "2026-07-23T07:12:47Z",
       "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v32.3.0",
       "version": "sentry-v32.3.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 338925493,
-      "name": "sentry: v32.2.0",
-      "notes": "## [32.2.0](https://github.com/sentry-kubernetes/charts/compare/sentry-v32.1.0...sentry-v32.2.0) (2026-06-11)\n\n\n### Features\n\n* charts/sentry: route: Add support for HTTPRoute timeouts ([#2231](https://github.com/sentry-kubernetes/charts/issues/2231)) ([7c713cc](https://github.com/sentry-kubernetes/charts/commit/7c713cc306aacf9c313d599261a34543f7bb9d84))",
-      "prerelease": false,
-      "publishedAt": "2026-06-13T07:45:18Z",
-      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v32.2.0",
-      "version": "sentry-v32.2.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 336714573,
-      "name": "sentry: v32.1.0",
-      "notes": "## [32.1.0](https://github.com/sentry-kubernetes/charts/compare/sentry-v32.0.0...sentry-v32.1.0) (2026-06-09)\n\n\n### Features\n\n* add startup probe for kafka consumer workloads; tighten liveness timing ([#2233](https://github.com/sentry-kubernetes/charts/issues/2233)) ([9e4d85c](https://github.com/sentry-kubernetes/charts/commit/9e4d85cc00ff91dedf582012021c2feb5978e34f))\n\n\n### Bug Fixes\n\n* crash on sentry 26.5.2 due to snuba 26.5.2 ([#2236](https://github.com/sentry-kubernetes/charts/issues/2236)) ([dab6caf](https://github.com/sentry-kubernetes/charts/commit/dab6caf55be9561aae1b3811d423f57df7678524))",
-      "prerelease": false,
-      "publishedAt": "2026-06-09T15:53:05Z",
-      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v32.1.0",
-      "version": "sentry-v32.1.0"
     }
   ],
   "schemaVersion": 1,
