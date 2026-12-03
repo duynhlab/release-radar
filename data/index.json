@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:33:12.513Z",
+  "generatedAt": "2026-12-03T16:33:40.822Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -184,19 +184,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 441631396,
-        "name": "v1.17.2",
+        "id": 466367003,
+        "name": "v1.17.3",
         "prerelease": false,
-        "publishedAt": "2026-11-11T11:56:51Z",
-        "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.2",
-        "version": "v1.17.2"
+        "publishedAt": "2026-12-02T13:43:10Z",
+        "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
+        "version": "v1.17.3"
       },
       "name": "Terraform",
       "previous": {
-        "publishedAt": "2026-10-28T18:02:22Z",
-        "version": "v1.17.1"
+        "publishedAt": "2026-11-11T11:56:51Z",
+        "version": "v1.17.2"
       },
-      "releaseCount": 14,
+      "releaseCount": 15,
       "repository": "hashicorp/terraform",
       "tags": [
         "iac"
@@ -330,19 +330,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 435394330,
-        "name": "3.16.0 / 2026-11-04",
+        "id": 467437034,
+        "name": "3.13.6 / 2026-12-02",
         "prerelease": false,
-        "publishedAt": "2026-11-05T16:06:52Z",
-        "url": "https://github.com/prometheus/prometheus/releases/tag/v3.16.0",
-        "version": "v3.16.0"
+        "publishedAt": "2026-12-03T09:50:22Z",
+        "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.6",
+        "version": "v3.13.6"
       },
       "name": "Prometheus",
       "previous": {
-        "publishedAt": "2026-10-21T16:15:57Z",
-        "version": "v3.15.1"
+        "publishedAt": "2026-11-05T16:06:52Z",
+        "version": "v3.16.0"
       },
-      "releaseCount": 15,
+      "releaseCount": 16,
       "repository": "prometheus/prometheus",
       "tags": [
         "metrics",
@@ -481,17 +481,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 460647645,
-        "name": "v0.104.0",
+        "id": 468028912,
+        "name": "v0.105.0",
         "prerelease": false,
-        "publishedAt": "2026-11-27T13:39:18Z",
-        "url": "https://github.com/charmbracelet/crush/releases/tag/v0.104.0",
-        "version": "v0.104.0"
+        "publishedAt": "2026-12-03T16:29:53Z",
+        "url": "https://github.com/charmbracelet/crush/releases/tag/v0.105.0",
+        "version": "v0.105.0"
       },
       "name": "Crush",
       "previous": {
-        "publishedAt": "2026-11-26T15:56:38Z",
-        "version": "v0.103.0"
+        "publishedAt": "2026-11-27T13:39:18Z",
+        "version": "v0.104.0"
       },
       "releaseCount": 20,
       "repository": "charmbracelet/crush",
@@ -730,17 +730,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 439514312,
-        "name": "Istio 1.32.0",
+        "id": 466481694,
+        "name": "Istio 1.32.1",
         "prerelease": false,
-        "publishedAt": "2026-11-09T19:07:47Z",
-        "url": "https://github.com/istio/istio/releases/tag/1.32.0",
-        "version": "1.32.0"
+        "publishedAt": "2026-12-02T15:26:36Z",
+        "url": "https://github.com/istio/istio/releases/tag/1.32.1",
+        "version": "1.32.1"
       },
       "name": "Istio",
       "previous": {
-        "publishedAt": "2026-11-06T19:01:19Z",
-        "version": "1.31.4"
+        "publishedAt": "2026-12-02T15:26:18Z",
+        "version": "1.31.5"
       },
       "releaseCount": 20,
       "repository": "istio/istio",
@@ -1245,19 +1245,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 442243337,
-        "name": "v0.4.2",
+        "id": 466764502,
+        "name": "v0.4.3",
         "prerelease": false,
-        "publishedAt": "2026-11-11T22:10:03Z",
-        "url": "https://github.com/ClickHouse/pg_stat_ch/releases/tag/v0.4.2",
-        "version": "v0.4.2"
+        "publishedAt": "2026-12-02T19:17:05Z",
+        "url": "https://github.com/ClickHouse/pg_stat_ch/releases/tag/v0.4.3",
+        "version": "v0.4.3"
       },
       "name": "pg_stat_ch",
       "previous": {
-        "publishedAt": "2026-11-10T00:58:14Z",
-        "version": "v0.4.1"
+        "publishedAt": "2026-11-11T22:10:03Z",
+        "version": "v0.4.2"
       },
-      "releaseCount": 11,
+      "releaseCount": 12,
       "repository": "ClickHouse/pg_stat_ch",
       "tags": [
         "postgresql",
@@ -1377,19 +1377,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 458502417,
-        "name": "Release v0.164.0",
+        "id": 467433839,
+        "name": "Release v0.165.0",
         "prerelease": false,
-        "publishedAt": "2026-11-25T19:51:16Z",
-        "url": "https://github.com/open-telemetry/opentelemetry-operator/releases/tag/v0.164.0",
-        "version": "v0.164.0"
+        "publishedAt": "2026-12-03T14:57:14Z",
+        "url": "https://github.com/open-telemetry/opentelemetry-operator/releases/tag/v0.165.0",
+        "version": "v0.165.0"
       },
       "name": "OpenTelemetry Operator",
       "previous": {
-        "publishedAt": "2026-11-11T14:30:11Z",
-        "version": "v0.163.0"
+        "publishedAt": "2026-11-25T19:51:16Z",
+        "version": "v0.164.0"
       },
-      "releaseCount": 18,
+      "releaseCount": 19,
       "repository": "open-telemetry/opentelemetry-operator",
       "tags": [
         "metrics",
@@ -1650,17 +1650,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 456575867,
-        "name": "v2.4.0",
+        "id": 466814911,
+        "name": "v2.5.0",
         "prerelease": false,
-        "publishedAt": "2026-11-24T10:01:47Z",
-        "url": "https://github.com/grafana/mcp-grafana/releases/tag/v2.4.0",
-        "version": "v2.4.0"
+        "publishedAt": "2026-12-02T19:58:58Z",
+        "url": "https://github.com/grafana/mcp-grafana/releases/tag/v2.5.0",
+        "version": "v2.5.0"
       },
       "name": "Grafana MCP Server",
       "previous": {
-        "publishedAt": "2026-11-10T17:45:47Z",
-        "version": "v2.3.0"
+        "publishedAt": "2026-11-24T10:01:47Z",
+        "version": "v2.4.0"
       },
       "releaseCount": 20,
       "repository": "grafana/mcp-grafana",
@@ -1681,17 +1681,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 465379821,
-        "name": "pyroscope-2.5.0",
+        "id": 467919938,
+        "name": "pdc-agent-0.3.0",
         "prerelease": false,
-        "publishedAt": "2026-12-01T20:16:32Z",
-        "url": "https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.0",
-        "version": "pyroscope-2.5.0"
+        "publishedAt": "2026-12-03T15:07:33Z",
+        "url": "https://github.com/grafana/helm-charts/releases/tag/pdc-agent-0.3.0",
+        "version": "pdc-agent-0.3.0"
       },
       "name": "Grafana Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-01T13:58:31Z",
-        "version": "synthetic-monitoring-agent-2.0.2"
+        "publishedAt": "2026-12-01T20:16:32Z",
+        "version": "pyroscope-2.5.0"
       },
       "releaseCount": 20,
       "repository": "grafana/helm-charts",
@@ -1712,17 +1712,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 465651357,
-        "name": "synthetic-monitoring-agent-1.26.0",
+        "id": 467057935,
+        "name": "grafana-mcp-0.39.0",
         "prerelease": false,
-        "publishedAt": "2026-12-02T00:35:38Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/synthetic-monitoring-agent-1.26.0",
-        "version": "synthetic-monitoring-agent-1.26.0"
+        "publishedAt": "2026-12-02T23:59:02Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-mcp-0.39.0",
+        "version": "grafana-mcp-0.39.0"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-11-30T22:33:09Z",
-        "version": "tempo-distributed-4.2.2"
+        "publishedAt": "2026-12-02T16:01:07Z",
+        "version": "tempo-distributed-4.2.3"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
@@ -1803,17 +1803,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 457114612,
-        "name": "v4.24.0",
+        "id": 466303610,
+        "name": "v4.25.0",
         "prerelease": false,
-        "publishedAt": "2026-11-24T17:36:39Z",
-        "url": "https://github.com/grafana/clickhouse-datasource/releases/tag/v4.24.0",
-        "version": "v4.24.0"
+        "publishedAt": "2026-12-02T12:52:54Z",
+        "url": "https://github.com/grafana/clickhouse-datasource/releases/tag/v4.25.0",
+        "version": "v4.25.0"
       },
       "name": "ClickHouse Datasource",
       "previous": {
-        "publishedAt": "2026-11-10T11:07:01Z",
-        "version": "v4.23.5"
+        "publishedAt": "2026-11-24T17:36:39Z",
+        "version": "v4.24.0"
       },
       "releaseCount": 20,
       "repository": "grafana/clickhouse-datasource",
@@ -2299,17 +2299,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 455444054,
-        "name": "2026.11.2",
+        "id": 467908163,
+        "name": "2026.12.0",
         "prerelease": false,
-        "publishedAt": "2026-11-23T13:10:20Z",
-        "url": "https://github.com/cloudflare/cloudflared/releases/tag/2026.11.2",
-        "version": "2026.11.2"
+        "publishedAt": "2026-12-03T15:00:24Z",
+        "url": "https://github.com/cloudflare/cloudflared/releases/tag/2026.12.0",
+        "version": "2026.12.0"
       },
       "name": "cloudflared",
       "previous": {
-        "publishedAt": "2026-11-17T15:11:01Z",
-        "version": "2026.11.1"
+        "publishedAt": "2026-11-23T13:10:20Z",
+        "version": "2026.11.2"
       },
       "releaseCount": 20,
       "repository": "cloudflare/cloudflared",
@@ -2701,17 +2701,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 451935882,
-        "name": "v0.1.66",
+        "id": 467980870,
+        "name": "v0.1.67",
         "prerelease": false,
-        "publishedAt": "2026-11-19T21:13:03Z",
-        "url": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.66",
-        "version": "v0.1.66"
+        "publishedAt": "2026-12-03T15:53:06Z",
+        "url": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.67",
+        "version": "v0.1.67"
       },
       "name": "PgDog",
       "previous": {
-        "publishedAt": "2026-11-12T21:17:11Z",
-        "version": "v0.1.65"
+        "publishedAt": "2026-11-19T21:13:03Z",
+        "version": "v0.1.66"
       },
       "releaseCount": 20,
       "repository": "pgdogdev/pgdog",

@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-12T09:48:59.313Z",
+  "generatedAt": "2026-12-03T16:32:59.988Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 466764502,
+      "name": "v0.4.3",
+      "notes": "## Installation\n\nDownload the tarball for your PostgreSQL version and architecture, then:\n\n```bash\ntar -xzf pg_stat_ch-*.tar.gz\ncd pg_stat_ch-*/\nsudo cp pg_stat_ch.so $(pg_config --pkglibdir)/\nsudo cp pg_stat_ch.control pg_stat_ch--*.sql $(pg_config --sharedir)/extension/\n```\n\nSee INSTALL.md in the tarball for full instructions.\n\n## Debug Symbols\n\nDebug symbol packages (`*-debuginfo.tar.gz`) are provided for crash analysis.\nTo use them with a core dump:\n\n```bash\ntar -xzf pg_stat_ch-*-debuginfo.tar.gz\ngdb -ex \"set debug-file-directory $(pwd)\" -ex \"bt\" pg_stat_ch.so core\n```\n\n\n## What's Changed\n* update clickhouse-c, mitigate longjmp from allocations larger than MaxAllocHugeSize by @serprex in https://github.com/ClickHouse/pg_stat_ch/pull/152\n* Be stricter with allocations / string splitting by @serprex in https://github.com/ClickHouse/pg_stat_ch/pull/149\n* Remove more NULs by @serprex in https://github.com/ClickHouse/pg_stat_ch/pull/153\n* Fix queue lock cleanup and size checks by @serprex in https://github.com/ClickHouse/pg_stat_ch/pull/150\n* add PG19 to mise config by @serprex in https://github.com/ClickHouse/pg_stat_ch/pull/134\n* Use a non-empty package version or META.json for archive builds by @Vonng in https://github.com/ClickHouse/pg_stat_ch/pull/156\n* Prevent crashes while capturing PostgreSQL errors by @serprex in https://github.com/ClickHouse/pg_stat_ch/pull/151\n* chore(release): bump META.json version to 0.4.3 by @amogiska in https://github.com/ClickHouse/pg_stat_ch/pull/157\n\n## New Contributors\n* @Vonng made their first contribution in https://github.com/ClickHouse/pg_stat_ch/pull/156\n\n**Full Changelog**: https://github.com/ClickHouse/pg_stat_ch/compare/v0.4.2...v0.4.3",
+      "prerelease": false,
+      "publishedAt": "2026-12-02T19:17:05Z",
+      "url": "https://github.com/ClickHouse/pg_stat_ch/releases/tag/v0.4.3",
+      "version": "v0.4.3"
+    },
     {
       "channel": "stable",
       "draft": false,

@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-11-09T23:26:39.853Z",
+  "generatedAt": "2026-12-03T16:32:45.828Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 466481694,
+      "name": "Istio 1.32.1",
+      "notes": "[Artifacts](https://blob.istio.io/istio-release/releases/1.32.1/)\r\n[Release Notes](https://istio.io/news/releases/1.32.x/announcing-1.32.1/)",
+      "prerelease": false,
+      "publishedAt": "2026-12-02T15:26:36Z",
+      "url": "https://github.com/istio/istio/releases/tag/1.32.1",
+      "version": "1.32.1"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 466481105,
+      "name": "Istio 1.31.5",
+      "notes": "[Artifacts](https://blob.istio.io/istio-release/releases/1.31.5/)\r\n[Release Notes](https://istio.io/news/releases/1.31.x/announcing-1.31.5/)",
+      "prerelease": false,
+      "publishedAt": "2026-12-02T15:26:18Z",
+      "url": "https://github.com/istio/istio/releases/tag/1.31.5",
+      "version": "1.31.5"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 466483114,
+      "name": "Istio 1.30.9",
+      "notes": "[Artifacts](http://gcsweb.istio.io/gcs/istio-release/releases/1.30.9/)\r\n[Release Notes](https://istio.io/news/releases/1.30.x/announcing-1.30.9/)",
+      "prerelease": false,
+      "publishedAt": "2026-12-02T15:25:57Z",
+      "url": "https://github.com/istio/istio/releases/tag/1.30.9",
+      "version": "1.30.9"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -187,39 +220,6 @@
       "publishedAt": "2026-07-16T16:50:56Z",
       "url": "https://github.com/istio/istio/releases/tag/1.30.3",
       "version": "1.30.3"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 347378748,
-      "name": "Istio 1.28.10",
-      "notes": "[Artifacts](http://gcsweb.istio.io/gcs/istio-release/releases/1.28.10/)\r\n[Release Notes](https://istio.io/news/releases/1.28.x/announcing-1.28.10/)",
-      "prerelease": false,
-      "publishedAt": "2026-07-01T10:31:11Z",
-      "url": "https://github.com/istio/istio/releases/tag/1.28.10",
-      "version": "1.28.10"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 344249868,
-      "name": "Istio 1.28.9",
-      "notes": "[Artifacts](http://gcsweb.istio.io/gcs/istio-release/releases/1.28.9/)\r\n[Release Notes](https://istio.io/news/releases/1.28.x/announcing-1.28.9/)",
-      "prerelease": false,
-      "publishedAt": "2026-06-24T18:26:50Z",
-      "url": "https://github.com/istio/istio/releases/tag/1.28.9",
-      "version": "1.28.9"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 344247740,
-      "name": "Istio 1.29.5",
-      "notes": "[Artifacts](http://gcsweb.istio.io/gcs/istio-release/releases/1.29.5/)\r\n[Release Notes](https://istio.io/news/releases/1.29.x/announcing-1.29.5/)",
-      "prerelease": false,
-      "publishedAt": "2026-06-24T18:25:57Z",
-      "url": "https://github.com/istio/istio/releases/tag/1.29.5",
-      "version": "1.29.5"
     }
   ],
   "schemaVersion": 1,

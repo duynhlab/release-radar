@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-11T21:24:42.175Z",
+  "generatedAt": "2026-12-03T16:32:27.188Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 466367003,
+      "name": "v1.17.3",
+      "notes": "## 1.17.3 (December 2, 2026)",
+      "prerelease": false,
+      "publishedAt": "2026-12-02T13:43:10Z",
+      "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
+      "version": "v1.17.3"
+    },
     {
       "channel": "stable",
       "draft": false,

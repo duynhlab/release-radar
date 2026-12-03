@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-19T22:09:46.535Z",
+  "generatedAt": "2026-12-03T16:33:38.099Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 467980870,
+      "name": "v0.1.67",
+      "notes": "## Bug fixes\r\n- RDS IAM passthrough now correctly validates tokens against the database they were created in multi-database configurations, e.g., primary and replicas @matslina\r\n- Correctly handle RDS IAM passthrough tokens signed by the AWS Go SDK @matslina \r\n- Correct client authentication flow, allowing tools like HAProxy and `pg_isready` to work with PgDog without it logging an authentication error @levkk\r\n- Handle underflow in cross-shard `DISTINCT ON` with ordinal column arguments @murex971 \r\n- [Enterprise] Globally distributed sequence was not applied to `INTEGER` columns @levkk \r\n- Handle older versions of `pgdog.toml` and `users.toml` configuration files without crashing @meskill \r\n- Timestamps in cross-shard aggregate results were adding unnecessary zeros in the millisecond field, breaking acceptance tests @murex971 \r\n- Checkout timeout could cause incorrect active server counts on pools, breaking `least_active_connections` load balancing @meskill \r\n- Correctly handle cross-shard `COPY` that doesn't supply the column list, e.g., `COPY users FROM [...]`\r\n- Cross-shard `AVG()` now uses `SUM` instead of averages of averages which could lose precision @murex971 \r\n- Correctly handle cross-shard `OFFSET` without a `LIMIT` and return an error for `LIMIT`/`OFFSET` we currently don't support @murex971 \r\n\r\n## Features\r\n- Add support for cross-shard `DISTINCT` and `COUNT(DISTINCT)`, incl. aggregation @murex971 \r\n- Add support for cross-shard `ORDER BY` over aggregate functions, e.g., `ORDER BY count(*)` @murex971 \r\n- [WIP] Crash safety for online resharding @meskill \r\n- Support for routing queries to specific replicas using configured labels and a query comment & session parameter. @levkk \r\n- PgDog will now drop idle connections immediately upon receiving the shutdown signal. This helps with rolling updates & blue/green deployments for databases that are maxed out on available connections. @levkk \r\n- Add configurable replica lag handling for queries that request a specific LSN. Queries can now fail or wait for the LSN to become available @meskill \r\n- Support `DATE` data type for cross-shard ordering and aggregate functions @murex971 \r\n- PgDog now answers empty queries without talking to Postgres (e.g., `;`). This allows for faster application-side connection health checks, removing one network hop @levkk \r\n\r\n## Security\r\n- Update dependencies @meskill \r\n\r\n## Code quality\r\n- Move more crates and configuration into the workspace `Cargo.toml` @meskill \r\n\r\n\r\n\r\n**Full Changelog**: https://github.com/pgdogdev/pgdog/compare/v0.1.66...v0.1.67",
+      "prerelease": false,
+      "publishedAt": "2026-12-03T15:53:06Z",
+      "url": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.67",
+      "version": "v0.1.67"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-07-09T14:49:04Z",
       "url": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.48",
       "version": "v0.1.48"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 348318319,
-      "name": "v0.1.47",
-      "notes": "## What's Changed\r\n* feat(lb): speed up failover & add standalone connection fallback for LSN check\r\n* feat(sharding): add support for two-phase commit to `COPY` used for resharding  @yogesh1801\r\n* refactor(resharding): rework of async tasks used in resharding to handle cancellation better @meskill\r\n* fix(sharding): prevent premature cutover due to lag miscalculation  @meskill\r\n* fix(sharding): update the processed LSN on keep-alive messages  @meskill \r\n* fix(lb): replica lag evaluation in load balancer used for banning replicas\r\n* fix(lb): fix no routing error with `prefer_primary` when all replicas are banned @stewart-glabs  \r\n* refactor(sharding): more parser code is moving to `pg_parse_raw` @sgrif\r\n\r\n## New Contributors\r\n* @yogesh1801 made their first contribution in https://github.com/pgdogdev/pgdog/pull/1088\r\n\r\n**Full Changelog**: https://github.com/pgdogdev/pgdog/compare/v0.1.46...v0.1.47",
-      "prerelease": false,
-      "publishedAt": "2026-07-02T22:16:54Z",
-      "url": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.47",
-      "version": "v0.1.47"
     }
   ],
   "schemaVersion": 1,

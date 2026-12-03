@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-02T05:32:47.790Z",
+  "generatedAt": "2026-12-03T16:33:11.518Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 467919938,
+      "name": "pdc-agent-0.3.0",
+      "notes": "PDC agent is an agent for connecting to Grafana Private Data source Connect\n\n## What's Changed\n* [pdc-agent] chore: bump app version by @MarcStorm in https://github.com/grafana/helm-charts/pull/4252\n\n\n**Full Changelog**: https://github.com/grafana/helm-charts/compare/alloy-operator-0.10.0...pdc-agent-0.3.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-03T15:07:33Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/pdc-agent-0.3.0",
+      "version": "pdc-agent-0.3.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-11-13T07:46:16Z",
       "url": "https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.0",
       "version": "synthetic-monitoring-agent-2.0.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 440858420,
-      "name": "helm-loki-7.6.0",
-      "notes": "Helm chart for Grafana Enterprise Logs supporting monolithic, simple scalable, and microservices modes.\n\nSource commit: https://github.com/grafana/loki/commit/48edacb0c877128127227e220437b8bc48b75060\n\nTag on source: https://github.com/grafana/loki/releases/tag/helm-loki-7.6.0",
-      "prerelease": false,
-      "publishedAt": "2026-11-10T20:12:59Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/helm-loki-7.6.0",
-      "version": "helm-loki-7.6.0"
     }
   ],
   "schemaVersion": 1,
