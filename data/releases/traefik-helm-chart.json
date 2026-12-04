@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-24T23:28:52.246Z",
+  "generatedAt": "2026-12-04T21:59:53.058Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 469428427,
+      "name": "v43.0.1",
+      "notes": "# [v43.0.1](https://github.com/traefik/traefik-helm-chart/compare/v43.0.0...v43.0.1) (2026-12-04)\r\n\r\n> [!IMPORTANT]\r\n> **Upgrade Notes**\r\n>\r\n> 1. This release includes a CRD update. See chart [UPGRADING](https://github.com/traefik/traefik-helm-chart?tab=readme-ov-file#upgrading) instructions. ([#2132](https://github.com/traefik/traefik-helm-chart/pull/2132))\r\n> 2. **PodDisruptionBudget**: setting both `podDisruptionBudget.minAvailable` and `podDisruptionBudget.maxUnavailable` now fails. Keep only one. ([#2140](https://github.com/traefik/traefik-helm-chart/pull/2140))\r\n\r\n## :rocket: Features\r\n\r\n- feat(deps): update ghcr.io/traefik/hub-manager docker tag to v0.47.0 #2137 by @renovate-with-github-actions[bot]\r\n- feat(CRDs): update Traefik Hub to v1.37.0 #2132 by @traefiker\r\n\r\n## :bug: Bug fixes\r\n\r\n- fix(pdb): fail when minAvailable and maxUnavailable are both set #2140 by @thekoma\r\n- fix(rbac): only allow reading pods in the release namespace #2133 by @DrFaust92\r\n- fix(servicemonitor): only set jobLabel when configured #2129 by @nervo\r\n\r\n## :package: Others\r\n\r\n- chore(deps): update renovatebot/github-action action to v48 #2138 by @renovate-with-github-actions[bot]\r\n- docs(examples): update traefik/mcp-server docker tag to v0.8.0 #2136 by @renovate-with-github-actions[bot]\r\n- ci(renovate): stop updating test files #2142 by @mloiseleur\r\n- chore(release): publish 43.0.1 #2145 by @mloiseleur\r\n\r\n## 👌 Traefik version support\r\n\r\n* Traefik Proxy: v3.7.0 -> v3.8.0 (default)\r\n* Traefik Hub: v3.21.0 -> v3.21.14",
+      "prerelease": false,
+      "publishedAt": "2026-12-04T16:34:35Z",
+      "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v43.0.1",
+      "version": "v43.0.1"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-08-27T13:52:41Z",
       "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v41.4.0",
       "version": "v41.4.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 374228312,
-      "name": "v41.3.0",
-      "notes": "# [v41.3.0](https://github.com/traefik/traefik-helm-chart/compare/v41.2.0...v41.3.0) (2026-08-21)\n\n## :rocket: Features\n\n- feat(deps): update ghcr.io/traefik/hub-manager docker tag to v0.45.2 #1969 by @renovate-with-github-actions[bot]\n- feat: add new options for traefik v3.7.11 #1973 by @youkoulayley\n- feat(deps): update traefik to v3.7.11 and traefik-hub to v3.20.10 #1975 by @youkoulayley\n- feat(deps): ✨ update traefik-hub to v3.20.11 #1977 by @mloiseleur\n\n## :package: Others\n\n- ci(docs): exclude .github fixtures from helm-docs #1965 by @mloiseleur\n- chore(deps): update dawidd6/action-download-artifact action to v23 #1970 by @renovate-with-github-actions[bot]\n- chore(deps): update github actions #1966 by @renovate-with-github-actions[bot]\n- chore(release): 🚀 publish 41.3.0 #1974 by @youkoulayley\n\n## 👌 Traefik version support\n\n* Traefik Proxy: v3.6.0 -> v3.7.11 (default)\n* Traefik Hub: v3.19.3 -> v3.20.11",
-      "prerelease": false,
-      "publishedAt": "2026-08-21T07:21:36Z",
-      "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v41.3.0",
-      "version": "v41.3.0"
     }
   ],
   "schemaVersion": 1,

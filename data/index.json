@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:43:31.721Z",
+  "generatedAt": "2026-12-04T22:00:49.083Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -39,19 +39,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 422128325,
-        "name": "v1.15.1",
+        "id": 469631907,
+        "name": "v1.15.2",
         "prerelease": false,
-        "publishedAt": "2026-10-23T17:31:08Z",
-        "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1",
-        "version": "v1.15.1"
+        "publishedAt": "2026-12-04T19:41:15Z",
+        "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2",
+        "version": "v1.15.2"
       },
       "name": "Karpenter",
       "previous": {
-        "publishedAt": "2026-10-23T00:00:42Z",
-        "version": "v1.14.3"
+        "publishedAt": "2026-12-04T19:41:15Z",
+        "version": "v1.14.4"
       },
-      "releaseCount": 15,
+      "releaseCount": 17,
       "repository": "kubernetes-sigs/karpenter",
       "tags": [
         "kubernetes",
@@ -122,19 +122,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 422288468,
-        "name": "v0.7.24",
+        "id": 469697710,
+        "name": "v0.7.25",
         "prerelease": false,
-        "publishedAt": "2026-10-23T20:38:06Z",
-        "url": "https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/tag/v0.7.24",
-        "version": "v0.7.24"
+        "publishedAt": "2026-12-04T20:46:40Z",
+        "url": "https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/tag/v0.7.25",
+        "version": "v0.7.25"
       },
       "name": "AWS IAM Authenticator",
       "previous": {
-        "publishedAt": "2026-10-20T00:08:29Z",
-        "version": "v0.7.23"
+        "publishedAt": "2026-10-23T20:38:06Z",
+        "version": "v0.7.24"
       },
-      "releaseCount": 14,
+      "releaseCount": 15,
       "repository": "kubernetes-sigs/aws-iam-authenticator",
       "tags": [
         "kubernetes",
@@ -453,17 +453,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 457129455,
-        "name": "v43.0.0",
+        "id": 469428427,
+        "name": "v43.0.1",
         "prerelease": false,
-        "publishedAt": "2026-11-24T17:50:33Z",
-        "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v43.0.0",
-        "version": "v43.0.0"
+        "publishedAt": "2026-12-04T16:34:35Z",
+        "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v43.0.1",
+        "version": "v43.0.1"
       },
       "name": "Traefik Helm Chart",
       "previous": {
-        "publishedAt": "2026-11-24T14:00:56Z",
-        "version": "v42.4.3"
+        "publishedAt": "2026-11-24T17:50:33Z",
+        "version": "v43.0.0"
       },
       "releaseCount": 20,
       "repository": "traefik/traefik-helm-chart",
@@ -1742,19 +1742,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 428283512,
-        "name": "loki v13.2.5",
+        "id": 469461770,
+        "name": "loki v13.2.6",
         "prerelease": false,
-        "publishedAt": "2026-10-29T19:04:34Z",
-        "url": "https://github.com/grafana/grafana-loki-datasource/releases/tag/v13.2.5",
-        "version": "v13.2.5"
+        "publishedAt": "2026-12-04T17:03:18Z",
+        "url": "https://github.com/grafana/grafana-loki-datasource/releases/tag/v13.2.6",
+        "version": "v13.2.6"
       },
       "name": "Loki Datasource",
       "previous": {
-        "publishedAt": "2026-10-27T16:27:34Z",
-        "version": "v13.2.4"
+        "publishedAt": "2026-10-29T19:04:34Z",
+        "version": "v13.2.5"
       },
-      "releaseCount": 11,
+      "releaseCount": 12,
       "repository": "grafana/grafana-loki-datasource",
       "tags": [
         "logs",
