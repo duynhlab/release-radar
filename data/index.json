@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:32:47.255Z",
+  "generatedAt": "2026-12-04T13:43:31.721Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -1712,17 +1712,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 467057935,
-        "name": "grafana-mcp-0.39.0",
+        "id": 468889956,
+        "name": "grafana-mcp-0.41.0",
         "prerelease": false,
-        "publishedAt": "2026-12-02T23:59:02Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-mcp-0.39.0",
-        "version": "grafana-mcp-0.39.0"
+        "publishedAt": "2026-12-04T08:44:34Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-mcp-0.41.0",
+        "version": "grafana-mcp-0.41.0"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-02T16:01:07Z",
-        "version": "tempo-distributed-4.2.3"
+        "publishedAt": "2026-12-04T08:40:15Z",
+        "version": "tempo-distributed-4.4.0"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
@@ -2556,19 +2556,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 428982351,
-        "name": "v2.4.2",
+        "id": 468938534,
+        "name": "v2.4.3",
         "prerelease": false,
-        "publishedAt": "2026-10-30T12:04:04Z",
-        "url": "https://github.com/containerd/nerdctl/releases/tag/v2.4.2",
-        "version": "v2.4.2"
+        "publishedAt": "2026-12-04T09:35:20Z",
+        "url": "https://github.com/containerd/nerdctl/releases/tag/v2.4.3",
+        "version": "v2.4.3"
       },
       "name": "nerdctl",
       "previous": {
-        "publishedAt": "2026-10-02T22:07:27Z",
-        "version": "v2.4.1"
+        "publishedAt": "2026-10-30T12:04:04Z",
+        "version": "v2.4.2"
       },
-      "releaseCount": 12,
+      "releaseCount": 13,
       "repository": "containerd/nerdctl",
       "tags": [
         "containers",
