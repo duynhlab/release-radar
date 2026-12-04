@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-03T16:33:11.518Z",
+  "generatedAt": "2026-12-04T05:32:23.808Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 468237518,
+      "name": "pyroscope-2.5.1",
+      "notes": "A horizontally scalable, highly available, multi-tenant continuous profiling database.\n\nSource commit: https://github.com/grafana/pyroscope/commit/05afff14f529d1b3c6f5289e1bdc31c8441e7b53\n\nTag on source: https://github.com/grafana/pyroscope/releases/tag/pyroscope-2.5.1",
+      "prerelease": false,
+      "publishedAt": "2026-12-03T19:26:50Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.1",
+      "version": "pyroscope-2.5.1"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-11-13T15:10:47Z",
       "url": "https://github.com/grafana/helm-charts/releases/tag/alloy-1.16.0",
       "version": "alloy-1.16.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 443948657,
-      "name": "synthetic-monitoring-agent-2.0.0",
-      "notes": "Grafana Synthetic Monitoring agent, to run private probes on Kubernetes.\n\nSource commit: https://github.com/grafana/synthetic-monitoring-agent/commit/aec519c6a75c46047e9321fa9801de5b3ddd5df5\n\nTag on source: https://github.com/grafana/synthetic-monitoring-agent/releases/tag/synthetic-monitoring-agent-2.0.0",
-      "prerelease": false,
-      "publishedAt": "2026-11-13T07:46:16Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.0",
-      "version": "synthetic-monitoring-agent-2.0.0"
     }
   ],
   "schemaVersion": 1,

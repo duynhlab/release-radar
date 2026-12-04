@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:33:40.822Z",
+  "generatedAt": "2026-12-04T05:32:47.255Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -1587,17 +1587,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 465347097,
-        "name": "v2.5.0",
+        "id": 468207691,
+        "name": "v2.4.5",
         "prerelease": false,
-        "publishedAt": "2026-12-01T19:53:58Z",
-        "url": "https://github.com/grafana/pyroscope/releases/tag/v2.5.0",
-        "version": "v2.5.0"
+        "publishedAt": "2026-12-03T18:59:51Z",
+        "url": "https://github.com/grafana/pyroscope/releases/tag/v2.4.5",
+        "version": "v2.4.5"
       },
       "name": "Pyroscope",
       "previous": {
-        "publishedAt": "2026-11-20T21:29:21Z",
-        "version": "v2.4.4"
+        "publishedAt": "2026-12-03T18:54:07Z",
+        "version": "v2.5.1"
       },
       "releaseCount": 20,
       "repository": "grafana/pyroscope",
@@ -1681,17 +1681,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 467919938,
-        "name": "pdc-agent-0.3.0",
+        "id": 468237518,
+        "name": "pyroscope-2.5.1",
         "prerelease": false,
-        "publishedAt": "2026-12-03T15:07:33Z",
-        "url": "https://github.com/grafana/helm-charts/releases/tag/pdc-agent-0.3.0",
-        "version": "pdc-agent-0.3.0"
+        "publishedAt": "2026-12-03T19:26:50Z",
+        "url": "https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.1",
+        "version": "pyroscope-2.5.1"
       },
       "name": "Grafana Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-01T20:16:32Z",
-        "version": "pyroscope-2.5.0"
+        "publishedAt": "2026-12-03T15:07:33Z",
+        "version": "pdc-agent-0.3.0"
       },
       "releaseCount": 20,
       "repository": "grafana/helm-charts",

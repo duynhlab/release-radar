@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-02T05:32:45.954Z",
+  "generatedAt": "2026-12-04T05:32:21.883Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 468207691,
+      "name": "v2.4.5",
+      "notes": "This release updates UI build and lint dependencies. None of these packages are included in the Pyroscope binary or container image.\n\n## Security fixes\n\n* Updated UI `tar` to v8.0.2 to address multiple vulnerabilities, including symlink containment bypasses that allow writing outside the extraction directory, PAX extended header injection, and memory exhaustion from crafted archives ([#6174](https://github.com/grafana/pyroscope/pull/6174), [#6183](https://github.com/grafana/pyroscope/pull/6183)).\n* Updated UI `cross-spawn` to v7.1.2 to address CVE-2026-137199, a command injection on Windows when spawning batch files ([#6181](https://github.com/grafana/pyroscope/pull/6181)).\n\n## Changelog\n* 97d7a7f5300f5a55d6c8263f3b96736d41b42c36 chore(release): prepare v2.4 publishing for v2.5 (#6168)\n* 5b5b0da35dcbfd29531f49fdea57e57921ad8a01 docs: add v2.4.5 release notes (#6186)\n* f843a98b057fae6264682b865369a86544a4933d fix(security/high/ui): update dependency tar to v8 [security] (#6174)\n* d63d46eb70b31c47be6f3fc5268738fdba0b999f fix(ui): make tar override apply on release/v2.4 (#6183)\n* e34e43c1417a199754f95f02c5387d634521dd88 fix(ui): update cross-spawn to 7.1.2 (#6181)\n\nAs always, feedback is more than welcome, feel free to open issues/discussions.\nYou can reach out to the team using:\n\n- [Slack](https://grafana.slack.com/archives/C049PLMV8TB)\n- [Github Discussions](https://github.com/grafana/pyroscope/discussions)\n- [Github Issues](https://github.com/grafana/pyroscope/issues)\n- [Mailing List](https://groups.google.com/g/pyroscope-team)\n\n## Docker Images\n\n- [grafana/pyroscope](https://hub.docker.com/r/grafana/pyroscope/tags)\n\n```bash\n  docker pull grafana/pyroscope:2.4.5\n```",
+      "prerelease": false,
+      "publishedAt": "2026-12-03T18:59:51Z",
+      "url": "https://github.com/grafana/pyroscope/releases/tag/v2.4.5",
+      "version": "v2.4.5"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 468201521,
+      "name": "v2.5.1",
+      "notes": "This release updates UI build and lint dependencies. None of these packages are included in the Pyroscope binary or container image.\n\n## Security fixes\n\n* Updated UI `tar` to v8.0.2 to address multiple vulnerabilities, including symlink containment bypasses that allow writing outside the extraction directory, PAX extended header injection, and memory exhaustion from crafted archives ([#6173](https://github.com/grafana/pyroscope/pull/6173)).\n* Updated UI `cross-spawn` to v7.1.2 to address CVE-2026-137199, a command injection on Windows when spawning batch files ([#6180](https://github.com/grafana/pyroscope/pull/6180)).\n* Updated UI `zod` to v4.6.7 to address CVE-2023-54404, a memory exhaustion when validating oversized constrained collections ([#6180](https://github.com/grafana/pyroscope/pull/6180)).\n* Updated UI `minimatch` to v11.0.10 to address CVE-2026-118764, a denial of service through crafted glob patterns, and CVE-2026-140006, where `minimatch.escape()` output can match paths other than the literal input ([#6180](https://github.com/grafana/pyroscope/pull/6180)).\n\n## Changelog\n* 57fd58b40bcdfb4209169e1ecd5879b9e1465ed6 docs: add v2.5.1 release notes (#6185)\n* 2003e18c8ba67c3e339f34b9355c362d8efbc0b2 fix(security/high/ui): update dependency tar to v8 [security] (#6173)\n* b26c0d73cd64fc78f786a3af65e90581fd3b3b34 fix(ui): bump typescript-eslint and refresh lint deps for CVEs (#6180)\n\nAs always, feedback is more than welcome, feel free to open issues/discussions.\nYou can reach out to the team using:\n\n- [Slack](https://grafana.slack.com/archives/C049PLMV8TB)\n- [Github Discussions](https://github.com/grafana/pyroscope/discussions)\n- [Github Issues](https://github.com/grafana/pyroscope/issues)\n- [Mailing List](https://groups.google.com/g/pyroscope-team)\n\n## Docker Images\n\n- [grafana/pyroscope](https://hub.docker.com/r/grafana/pyroscope/tags)\n\n```bash\n  docker pull grafana/pyroscope:2.5.1\n```",
+      "prerelease": false,
+      "publishedAt": "2026-12-03T18:54:07Z",
+      "url": "https://github.com/grafana/pyroscope/releases/tag/v2.5.1",
+      "version": "v2.5.1"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -198,28 +220,6 @@
       "publishedAt": "2026-07-21T19:03:11Z",
       "url": "https://github.com/grafana/pyroscope/releases/tag/v2.2.0",
       "version": "v2.2.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 352228628,
-      "name": "v2.0.6",
-      "notes": "## Security updates\n* Updated the Go toolchain to 1.25.12, addressing CVE-2026-42505 in `crypto/tls` and CVE-2026-39822 in `os` ([#5338](https://github.com/grafana/pyroscope/pull/5338), [#5341](https://github.com/grafana/pyroscope/pull/5341)).\n\n## Changelog\n* cd4f0d95681f757b1b5234127dc3a0e55bd58320 Update golang version to 1.25.12 (#5338) (#5341)\n* e9c400392160b44c9d87caeeee4c14c124d71536 docs: add v2.0.6 release notes (#5343) (#5345)\n\nAs always, feedback is more than welcome, feel free to open issues/discussions.\nYou can reach out to the team using:\n\n- [Slack](https://grafana.slack.com/archives/C049PLMV8TB)\n- [Github Discussions](https://github.com/grafana/pyroscope/discussions)\n- [Github Issues](https://github.com/grafana/pyroscope/issues)\n- [Mailing List](https://groups.google.com/g/pyroscope-team)\n\n## Docker Images\n\n- [grafana/pyroscope](https://hub.docker.com/r/grafana/pyroscope/tags)\n\n```bash\n  docker pull grafana/pyroscope:2.0.6\n```",
-      "prerelease": false,
-      "publishedAt": "2026-07-10T17:09:12Z",
-      "url": "https://github.com/grafana/pyroscope/releases/tag/v2.0.6",
-      "version": "v2.0.6"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 352228386,
-      "name": "v2.1.1",
-      "notes": "## Security updates\n* Updated the Go toolchain to 1.25.12, addressing CVE-2026-42505 in `crypto/tls` and CVE-2026-39822 in `os` ([#5338](https://github.com/grafana/pyroscope/pull/5338), [#5340](https://github.com/grafana/pyroscope/pull/5340)).\n\n## Changelog\n* 60673b620ffb3ec6df83e3ac62f03a2e2990d394 Update golang version to 1.25.12 (#5338) (#5340)\n* 4f9c4cc60656b562dcda1e552057b1f6a759cf25 docs: add docs for supported platforms (#5316) (#5319)\n* ff4c03cf14c74556ea722a268a072951600c88e2 docs: add v2.0.4 release notes (#5268) (#5270)\n* 40c22d47a4ff5e8b428fe87086c6fe870fc4e39b docs: add v2.1 release notes (#5266) (#5271)\n* 6e70009f8d928a788962157c0d4f0b95b6341dbf docs: add v2.1.1 release notes (#5342) (#5344)\n\nAs always, feedback is more than welcome, feel free to open issues/discussions.\nYou can reach out to the team using:\n\n- [Slack](https://grafana.slack.com/archives/C049PLMV8TB)\n- [Github Discussions](https://github.com/grafana/pyroscope/discussions)\n- [Github Issues](https://github.com/grafana/pyroscope/issues)\n- [Mailing List](https://groups.google.com/g/pyroscope-team)\n\n## Docker Images\n\n- [grafana/pyroscope](https://hub.docker.com/r/grafana/pyroscope/tags)\n\n```bash\n  docker pull grafana/pyroscope:2.1.1\n```",
-      "prerelease": false,
-      "publishedAt": "2026-07-10T17:08:42Z",
-      "url": "https://github.com/grafana/pyroscope/releases/tag/v2.1.1",
-      "version": "v2.1.1"
     }
   ],
   "schemaVersion": 1,
