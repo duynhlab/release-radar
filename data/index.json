@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:41:00.117Z",
+  "generatedAt": "2026-12-06T21:52:35.799Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -1681,17 +1681,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 468237518,
-        "name": "pyroscope-2.5.1",
+        "id": 471163549,
+        "name": "beyla-1.16.22",
         "prerelease": false,
-        "publishedAt": "2026-12-03T19:26:50Z",
-        "url": "https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.1",
-        "version": "pyroscope-2.5.1"
+        "publishedAt": "2026-12-06T12:21:19Z",
+        "url": "https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.22",
+        "version": "beyla-1.16.22"
       },
       "name": "Grafana Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-03T15:07:33Z",
-        "version": "pdc-agent-0.3.0"
+        "publishedAt": "2026-12-03T19:26:50Z",
+        "version": "pyroscope-2.5.1"
       },
       "releaseCount": 20,
       "repository": "grafana/helm-charts",

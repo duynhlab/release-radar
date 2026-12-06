@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-04T05:32:23.808Z",
+  "generatedAt": "2026-12-06T21:52:12.258Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 471163549,
+      "name": "beyla-1.16.22",
+      "notes": "eBPF-based autoinstrumentation HTTP, HTTP2 and gRPC services, as well as network metrics.\n\nSource commit: https://github.com/grafana/beyla/commit/f4f351eb5832d316e31b757113e951ed0aa92ad9\n\nTag on source: https://github.com/grafana/beyla/releases/tag/beyla-1.16.22",
+      "prerelease": false,
+      "publishedAt": "2026-12-06T12:21:19Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.22",
+      "version": "beyla-1.16.22"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-11-13T22:22:46Z",
       "url": "https://github.com/grafana/helm-charts/releases/tag/k8s-monitoring-4.6.1",
       "version": "k8s-monitoring-4.6.1"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 444376040,
-      "name": "alloy-1.16.0",
-      "notes": "Grafana Alloy\n\nSource commit: https://github.com/grafana/alloy/commit/3e1d273630813f778e360861019193863ab91b2e\n\nTag on source: https://github.com/grafana/alloy/releases/tag/helm-chart/1.16.0",
-      "prerelease": false,
-      "publishedAt": "2026-11-13T15:10:47Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/alloy-1.16.0",
-      "version": "alloy-1.16.0"
     }
   ],
   "schemaVersion": 1,
