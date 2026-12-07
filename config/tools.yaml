@@ -699,7 +699,7 @@ tools:
   - id: tempo-operator
     name: Tempo Operator
     category: observability
-    repository: grafana/tempo-operator
+    repository: grafana-community/tempo-operator
     description: Kubernetes operator for Grafana Tempo
     homepage: https://grafana.com
     documentation: https://grafana.com/docs/tempo/latest/setup/operator/

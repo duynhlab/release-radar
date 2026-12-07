@@ -1019,17 +1019,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 459406532,
-        "name": "v0.64.0",
+        "id": 472526449,
+        "name": "v0.64.1",
         "prerelease": false,
-        "publishedAt": "2026-11-26T12:49:06Z",
-        "url": "https://github.com/controlplaneio-fluxcd/flux-operator/releases/tag/v0.64.0",
-        "version": "v0.64.0"
+        "publishedAt": "2026-12-07T15:46:39Z",
+        "url": "https://github.com/controlplaneio-fluxcd/flux-operator/releases/tag/v0.64.1",
+        "version": "v0.64.1"
       },
       "name": "Flux Operator",
       "previous": {
-        "publishedAt": "2026-11-22T11:53:14Z",
-        "version": "v0.63.1"
+        "publishedAt": "2026-11-26T12:49:06Z",
+        "version": "v0.64.0"
       },
       "releaseCount": 20,
       "repository": "controlplaneio-fluxcd/flux-operator",
@@ -1290,8 +1290,8 @@
         "publishedAt": "2026-10-22T10:14:00Z",
         "version": "v0.23.1"
       },
-      "releaseCount": 14,
-      "repository": "grafana/tempo-operator",
+      "releaseCount": 10,
+      "repository": "grafana-community/tempo-operator",
       "tags": [
         "traces",
         "kubernetes",

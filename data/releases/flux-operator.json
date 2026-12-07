@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-26T22:59:09.427Z",
+  "generatedAt": "2026-12-07T15:47:16.072Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 472526449,
+      "name": "v0.64.1",
+      "notes": "## What's Changed\n* mcp: default to localhost for http transport when not in-cluster by @matheuscscp in https://github.com/controlplaneio-fluxcd/flux-operator/pull/1122\n* cli: migrate `distro mirror` to `cpar.dev` by @matheuscscp in https://github.com/controlplaneio-fluxcd/flux-operator/pull/1127\n* web: use impersonation for CEL health checks by @matheuscscp in https://github.com/controlplaneio-fluxcd/flux-operator/pull/1128\n* build(deps): bump the actions group with 2 updates by @dependabot[bot] in https://github.com/controlplaneio-fluxcd/flux-operator/pull/1124\n* Release v0.64.1 by @matheuscscp in https://github.com/controlplaneio-fluxcd/flux-operator/pull/1129\n\n\n**Full Changelog**: https://github.com/controlplaneio-fluxcd/flux-operator/compare/v0.64.0...v0.64.1",
+      "prerelease": false,
+      "publishedAt": "2026-12-07T15:46:39Z",
+      "url": "https://github.com/controlplaneio-fluxcd/flux-operator/releases/tag/v0.64.1",
+      "version": "v0.64.1"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-05-20T13:49:50Z",
       "url": "https://github.com/controlplaneio-fluxcd/flux-operator/releases/tag/v0.50.0",
       "version": "v0.50.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 321265035,
-      "name": "v0.49.0",
-      "notes": "## What's Changed\n* operator: introduce support for `aws` provider with `GitRepository` sync by @matheuscscp in https://github.com/controlplaneio-fluxcd/flux-operator/pull/834\n* mcp: ensure tool schemas include \"properties\" for OpenAI compatibility by @yesid-lopez in https://github.com/controlplaneio-fluxcd/flux-operator/pull/839\n* build(deps-dev): bump postcss from 8.5.6 to 8.5.12 in /web by @dependabot[bot] in https://github.com/controlplaneio-fluxcd/flux-operator/pull/840\n* build(deps): bump the actions group across 1 directory with 3 updates by @dependabot[bot] in https://github.com/controlplaneio-fluxcd/flux-operator/pull/837\n* mcp: upgrade OCIRepository to v1 by @bendwyer in https://github.com/controlplaneio-fluxcd/flux-operator/pull/842\n* Bundle Flux and Flux Schema in the CLI container image by @stefanprodan in https://github.com/controlplaneio-fluxcd/flux-operator/pull/841\n* operator: send event on drift for ResourceSetInputProvider by @Mik4sa in https://github.com/controlplaneio-fluxcd/flux-operator/pull/849\n* Add AWS CodeCommit as a ResourceSetInputProvider by @vocarista in https://github.com/controlplaneio-fluxcd/flux-operator/pull/845\n* docs: add node scheduling example to OLM installation docs by @matheuscscp in https://github.com/controlplaneio-fluxcd/flux-operator/pull/847\n* build(deps): bump github.com/in-toto/in-toto-golang from 0.9.0 to 0.11.0 by @dependabot[bot] in https://github.com/controlplaneio-fluxcd/flux-operator/pull/854\n* Update dependencies to Kubernetes 1.36.0  by @stefanprodan in https://github.com/controlplaneio-fluxcd/flux-operator/pull/855\n* build(deps): bump kubectl from v1.35.4 to v1.36.0 in /cmd/cli in the cli-tools group across 1 directory by @dependabot[bot] in https://github.com/controlplaneio-fluxcd/flux-operator/pull/846\n* docs: Add OCI sync via mTLS by @stefanprodan in https://github.com/controlplaneio-fluxcd/flux-operator/pull/857\n* docs: Use `MutatingAdmissionPolicy` for sharding by @stefanprodan in https://github.com/controlplaneio-fluxcd/flux-operator/pull/859\n* Release v0.49.0 by @matheuscscp in https://github.com/controlplaneio-fluxcd/flux-operator/pull/858\n\n## New Contributors\n* @yesid-lopez made their first contribution in https://github.com/controlplaneio-fluxcd/flux-operator/pull/839\n* @bendwyer made their first contribution in https://github.com/controlplaneio-fluxcd/flux-operator/pull/842\n* @Mik4sa made their first contribution in https://github.com/controlplaneio-fluxcd/flux-operator/pull/849\n* @vocarista made their first contribution in https://github.com/controlplaneio-fluxcd/flux-operator/pull/845\n\n**Full Changelog**: https://github.com/controlplaneio-fluxcd/flux-operator/compare/v0.48.0...v0.49.0",
-      "prerelease": false,
-      "publishedAt": "2026-05-12T16:08:23Z",
-      "url": "https://github.com/controlplaneio-fluxcd/flux-operator/releases/tag/v0.49.0",
-      "version": "v0.49.0"
     }
   ],
   "schemaVersion": 1,
