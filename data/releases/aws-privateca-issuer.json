@@ -1,0 +1,121 @@
+{
+  "generatedAt": "2026-12-07T15:39:22.483Z",
+  "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 457222783,
+      "name": "v1.14.0",
+      "notes": "# [1.14.0](https://github.com/cert-manager/aws-privateca-issuer/compare/v1.13.0...v1.14.0) (2026-11-24)\n\n\n### Features\n\n* **chart:** grant ServiceAccount tokens from a named list ([a5bb0bb](https://github.com/cert-manager/aws-privateca-issuer/commit/a5bb0bbc56611bcce8c9faeec10ae8f929cffa16))",
+      "prerelease": false,
+      "publishedAt": "2026-11-24T19:17:13Z",
+      "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.14.0",
+      "version": "v1.14.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 456872940,
+      "name": "v1.13.0",
+      "notes": "# [1.13.0](https://github.com/cert-manager/aws-privateca-issuer/compare/v1.12.2...v1.13.0) (2026-11-24)\n\n\n### Features\n\n* add a switch to turn off AWS credentials from Secrets ([3886e4e](https://github.com/cert-manager/aws-privateca-issuer/commit/3886e4e78989fcd66f515d369cca78238033f4ec))",
+      "prerelease": false,
+      "publishedAt": "2026-11-24T14:23:58Z",
+      "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.13.0",
+      "version": "v1.13.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 449008611,
+      "name": "v1.12.2",
+      "notes": "## [1.12.2](https://github.com/cert-manager/aws-privateca-issuer/compare/v1.12.1...v1.12.2) (2026-11-17)\n\n\n### Bug Fixes\n\n* **deps:** bump golang.org/x/net and let Renovate update indirect deps ([7ba1f9c](https://github.com/cert-manager/aws-privateca-issuer/commit/7ba1f9c46bba182dba9146cabc48ceca2ead57fa))",
+      "prerelease": false,
+      "publishedAt": "2026-11-17T18:04:41Z",
+      "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.12.2",
+      "version": "v1.12.2"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 443500885,
+      "name": "v1.12.1",
+      "notes": "## [1.12.1](https://github.com/cert-manager/aws-privateca-issuer/compare/v1.12.0...v1.12.1) (2026-11-12)\n\n\n### Bug Fixes\n\n* set failureTime when a CertificateRequest fails ([9d9706b](https://github.com/cert-manager/aws-privateca-issuer/commit/9d9706b33dc305ad74f406c2d1fbec993aa3a283)), closes [#503](https://github.com/cert-manager/aws-privateca-issuer/issues/503)",
+      "prerelease": false,
+      "publishedAt": "2026-11-12T20:57:37Z",
+      "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.12.1",
+      "version": "v1.12.1"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 431781953,
+      "name": "v1.12.0",
+      "notes": "# [1.12.0](https://github.com/cert-manager/aws-privateca-issuer/compare/v1.11.1...v1.12.0)\r\n\r\n### Bug or Regression\r\n\r\n* An `AWSPCAIssuer` that does not set `secretRef` nor `serviceAccountRef` no longer falls back to the controller's own AWS credentials (IRSA, EKS Pod Identity or the instance profile) by default. Before upgrading, ensure every `AWSPCAIssuer` has its own credentials, using either a `secretRef` or a `serviceAccountRef`. To keep the previous behavior instead, set the Helm value `enableIssuerAmbientCredentials: true`. `AWSPCAClusterIssuer` is unaffected ([51ceb73](https://github.com/cert-manager/aws-privateca-issuer/commit/51ceb738f99c032bf9484da03dd13eb850e7290a))\r\n* An `AWSPCAIssuer`'s `secretRef` must now name a Secret in the issuer's own namespace. A `secretRef.namespace` that names any other namespace is now rejected. Before upgrading, ensure any Secret referenced by an `AWSPCAIssuer` is in that issuer's namespace. `AWSPCAClusterIssuer` is unaffected ([2a0bd13](https://github.com/cert-manager/aws-privateca-issuer/commit/2a0bd132c9c773e8ed0d36e787a957f5e08865f5))\r\n\r\n**Full Changelog**: https://github.com/cert-manager/aws-privateca-issuer/compare/v1.11.1...v1.12.0",
+      "prerelease": false,
+      "publishedAt": "2026-11-02T17:49:28Z",
+      "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.12.0",
+      "version": "v1.12.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 421871152,
+      "name": "v1.11.1",
+      "notes": "## [1.11.1](https://github.com/cert-manager/aws-privateca-issuer/compare/v1.11.0...v1.11.1) (2026-10-23)\n\n\n### Bug Fixes\n\n* **deps:** update all non-major dependencies ([002a064](https://github.com/cert-manager/aws-privateca-issuer/commit/002a064eabfda0737a73e56f1a7901632181e48a))",
+      "prerelease": false,
+      "publishedAt": "2026-10-23T13:23:16Z",
+      "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.11.1",
+      "version": "v1.11.1"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 417490858,
+      "name": "v1.11.0",
+      "notes": "# [1.11.0](https://github.com/cert-manager/aws-privateca-issuer/compare/v1.10.1...v1.11.0) (2026-10-19)\n\n\n### Features\n\n* **chart:** add deploymentAnnotations value ([8e43259](https://github.com/cert-manager/aws-privateca-issuer/commit/8e432596e19591e15b45f1f089ca0a6ef3d60ce4)), closes [#494](https://github.com/cert-manager/aws-privateca-issuer/issues/494)",
+      "prerelease": false,
+      "publishedAt": "2026-10-19T16:11:58Z",
+      "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.11.0",
+      "version": "v1.11.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 411759852,
+      "name": "v1.10.1",
+      "notes": "## [1.10.1](https://github.com/cert-manager/aws-privateca-issuer/compare/v1.10.0...v1.10.1) (2026-10-13)\n\n\n### Bug Fixes\n\n* **controllers:** respect issuerRef kind on lookup ([9ae225b](https://github.com/cert-manager/aws-privateca-issuer/commit/9ae225b69557023025040845ab5f157b88815a94))",
+      "prerelease": false,
+      "publishedAt": "2026-10-13T14:19:29Z",
+      "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.10.1",
+      "version": "v1.10.1"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 404990276,
+      "name": "v1.10.0",
+      "notes": "# [1.10.0](https://github.com/cert-manager/aws-privateca-issuer/compare/v1.9.2...v1.10.0) (2026-10-06)\n\n\n### Bug Fixes\n\n* default notBeforeOffset to 15 minutes ([c0f1363](https://github.com/cert-manager/aws-privateca-issuer/commit/c0f1363ac60669fd7eae99ec89fc75468dc207fb))\n\n\n### Features\n\n* add spec.notBeforeOffset to control PCA NotBefore ([96f614f](https://github.com/cert-manager/aws-privateca-issuer/commit/96f614f6d9568115e12a8bfd4ddd3672100cff7a)), closes [#479](https://github.com/cert-manager/aws-privateca-issuer/issues/479)",
+      "prerelease": false,
+      "publishedAt": "2026-10-06T17:42:13Z",
+      "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.10.0",
+      "version": "v1.10.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 382181527,
+      "name": "v1.9.2",
+      "notes": "## What's Changed\r\n\r\n### Maintenance\r\n* [#476](https://github.com/cert-manager/aws-privateca-issuer/pull/476) fix(ci): opt in to fork checkout explicitly and scope the token that sees it\r\n* [#475](https://github.com/cert-manager/aws-privateca-issuer/pull/475) fix/cves go 1.26.6\r\n* [#478](https://github.com/cert-manager/aws-privateca-issuer/pull/478) fix(ci): bump ec2-github-runner to pick up runner registration fix\r\n\r\n**Full Changelog:** https://github.com/cert-manager/aws-privateca-issuer/compare/v1.9.1...v1.9.2",
+      "prerelease": false,
+      "publishedAt": "2026-09-03T16:42:19Z",
+      "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.9.2",
+      "version": "v1.9.2"
+    }
+  ],
+  "schemaVersion": 1,
+  "tool": {
+    "id": "aws-privateca-issuer",
+    "name": "AWS PCA Issuer",
+    "repository": "cert-manager/aws-privateca-issuer"
+  }
+}

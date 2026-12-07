@@ -34,6 +34,9 @@ groups:
   temporal:
     name: Temporal
     homepage: https://temporal.io
+  containers:
+    name: Containers
+    homepage: https://www.opencontainers.org/
 
 tools:
   - id: kubernetes
@@ -1487,3 +1490,90 @@ tools:
       strategy: github-releases
       includePrerelease: false
       tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
+  - id: aws-privateca-issuer
+    name: AWS PCA Issuer
+    category: security
+    repository: cert-manager/aws-privateca-issuer
+    description: cert-manager issuer for AWS Private Certificate Authority
+    homepage: https://github.com/cert-manager/aws-privateca-issuer
+    documentation: https://github.com/cert-manager/aws-privateca-issuer#readme
+    tags:
+      - certificates
+      - aws
+      - certificate-authority
+    group: cert-manager
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
+  - id: runc
+    name: runc
+    category: kubernetes
+    repository: opencontainers/runc
+    description: OCI-compliant container runtime
+    homepage: https://github.com/opencontainers/runc
+    documentation: https://github.com/opencontainers/runc#readme
+    tags:
+      - containers
+      - oci
+      - runtime
+    group: containers
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
+  - id: altinity-clickhouse-operator
+    name: Altinity ClickHouse Operator
+    category: database
+    repository: Altinity/clickhouse-operator
+    description: Kubernetes operator for ClickHouse cluster deployment and management
+    homepage: https://github.com/Altinity/clickhouse-operator
+    documentation: https://github.com/Altinity/clickhouse-operator#readme
+    tags:
+      - clickhouse
+      - kubernetes
+      - operator
+    group: clickhouse
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^\\d+\\.\\d+\\.\\d+$"
+
+  - id: clickhouse-backup
+    name: clickhouse-backup
+    category: backup
+    repository: Altinity/clickhouse-backup
+    description: Backup and restore tool for ClickHouse
+    homepage: https://github.com/Altinity/clickhouse-backup
+    documentation: https://github.com/Altinity/clickhouse-backup#readme
+    tags:
+      - clickhouse
+      - backup
+      - database
+    group: clickhouse
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
+  - id: youki
+    name: youki
+    category: kubernetes
+    repository: youki-dev/youki
+    description: OCI-compliant container runtime written in Rust, similar to runc
+    homepage: https://github.com/youki-dev/youki
+    documentation: https://github.com/youki-dev/youki#readme
+    tags:
+      - containers
+      - oci
+      - runtime
+      - rust
+    group: containers
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+

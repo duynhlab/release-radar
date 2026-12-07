@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:31:38.225Z",
+  "generatedAt": "2026-12-07T15:39:27.926Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -424,19 +424,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 435196879,
-        "name": "v0.76.2",
+        "id": 464635299,
+        "name": "v0.77.0",
         "prerelease": false,
-        "publishedAt": "2026-11-05T12:50:25Z",
-        "url": "https://github.com/aquasecurity/trivy/releases/tag/v0.76.2",
-        "version": "v0.76.2"
+        "publishedAt": "2026-12-01T10:54:41Z",
+        "url": "https://github.com/aquasecurity/trivy/releases/tag/v0.77.0",
+        "version": "v0.77.0"
       },
       "name": "Trivy",
       "previous": {
-        "publishedAt": "2026-10-21T11:18:34Z",
-        "version": "v0.76.1"
+        "publishedAt": "2026-11-05T12:50:25Z",
+        "version": "v0.76.2"
       },
-      "releaseCount": 16,
+      "releaseCount": 17,
       "repository": "aquasecurity/trivy",
       "tags": [
         "scanning",
@@ -641,17 +641,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 460967119,
-        "name": "victoria-metrics-operator-crds-0.16.0",
+        "id": 472274906,
+        "name": "victoria-metrics-single-0.53.0",
         "prerelease": false,
-        "publishedAt": "2026-11-27T18:58:36Z",
-        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-operator-crds-0.16.0",
-        "version": "victoria-metrics-operator-crds-0.16.0"
+        "publishedAt": "2026-12-07T12:36:09Z",
+        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-single-0.53.0",
+        "version": "victoria-metrics-single-0.53.0"
       },
       "name": "VictoriaMetrics Helm Charts",
       "previous": {
-        "publishedAt": "2026-11-27T18:58:34Z",
-        "version": "victoria-metrics-operator-0.69.0"
+        "publishedAt": "2026-12-07T12:36:07Z",
+        "version": "victoria-metrics-k8s-stack-0.100.0"
       },
       "releaseCount": 20,
       "repository": "VictoriaMetrics/helm-charts",
@@ -1118,19 +1118,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 395845584,
-        "name": "release-0.27.4",
+        "id": 472236457,
+        "name": "release-0.28.0",
         "prerelease": false,
-        "publishedAt": "2026-09-24T15:55:08Z",
-        "url": "https://github.com/Altinity/helm-charts/releases/tag/release-0.27.4",
-        "version": "release-0.27.4"
+        "publishedAt": "2026-12-07T12:02:28Z",
+        "url": "https://github.com/Altinity/helm-charts/releases/tag/release-0.28.0",
+        "version": "release-0.28.0"
       },
       "name": "Altinity Helm Charts",
       "previous": {
-        "publishedAt": "2026-08-12T07:02:13Z",
-        "version": "release-0.27.3"
+        "publishedAt": "2026-09-24T15:55:08Z",
+        "version": "release-0.27.4"
       },
-      "releaseCount": 12,
+      "releaseCount": 13,
       "repository": "Altinity/helm-charts",
       "tags": [
         "clickhouse",
@@ -2327,19 +2327,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 427574008,
-        "name": "v0.36.1",
+        "id": 472115278,
+        "name": "v0.37.0",
         "prerelease": false,
-        "publishedAt": "2026-10-29T07:35:21Z",
-        "url": "https://github.com/aquasecurity/trivy-operator/releases/tag/v0.36.1",
-        "version": "v0.36.1"
+        "publishedAt": "2026-12-07T10:17:40Z",
+        "url": "https://github.com/aquasecurity/trivy-operator/releases/tag/v0.37.0",
+        "version": "v0.37.0"
       },
       "name": "Trivy Operator",
       "previous": {
-        "publishedAt": "2026-10-05T13:40:41Z",
-        "version": "v0.35.0"
+        "publishedAt": "2026-10-29T07:35:21Z",
+        "version": "v0.36.1"
       },
-      "releaseCount": 13,
+      "releaseCount": 14,
       "repository": "aquasecurity/trivy-operator",
       "tags": [
         "scanning",
@@ -2809,6 +2809,160 @@
         "ai",
         "automation",
         "browser"
+      ]
+    },
+    {
+      "category": "security",
+      "description": "cert-manager issuer for AWS Private Certificate Authority",
+      "documentation": "https://github.com/cert-manager/aws-privateca-issuer#readme",
+      "group": {
+        "id": "cert-manager",
+        "name": "cert-manager"
+      },
+      "homepage": "https://github.com/cert-manager/aws-privateca-issuer",
+      "id": "aws-privateca-issuer",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 457222783,
+        "name": "v1.14.0",
+        "prerelease": false,
+        "publishedAt": "2026-11-24T19:17:13Z",
+        "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.14.0",
+        "version": "v1.14.0"
+      },
+      "name": "AWS PCA Issuer",
+      "previous": {
+        "publishedAt": "2026-11-24T14:23:58Z",
+        "version": "v1.13.0"
+      },
+      "releaseCount": 10,
+      "repository": "cert-manager/aws-privateca-issuer",
+      "tags": [
+        "certificates",
+        "aws",
+        "certificate-authority"
+      ]
+    },
+    {
+      "category": "kubernetes",
+      "description": "OCI-compliant container runtime",
+      "documentation": "https://github.com/opencontainers/runc#readme",
+      "group": {
+        "id": "containers",
+        "name": "Containers"
+      },
+      "homepage": "https://github.com/opencontainers/runc",
+      "id": "runc",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 461070617,
+        "name": "runc v1.6.0 -- \"All's well that ends well.\"",
+        "prerelease": false,
+        "publishedAt": "2026-11-27T21:17:46Z",
+        "url": "https://github.com/opencontainers/runc/releases/tag/v1.6.0",
+        "version": "v1.6.0"
+      },
+      "name": "runc",
+      "previous": {
+        "publishedAt": "2026-11-12T09:30:30Z",
+        "version": "v1.5.3"
+      },
+      "releaseCount": 7,
+      "repository": "opencontainers/runc",
+      "tags": [
+        "containers",
+        "oci",
+        "runtime"
+      ]
+    },
+    {
+      "category": "database",
+      "description": "Kubernetes operator for ClickHouse cluster deployment and management",
+      "documentation": "https://github.com/Altinity/clickhouse-operator#readme",
+      "group": {
+        "id": "clickhouse",
+        "name": "ClickHouse"
+      },
+      "homepage": "https://github.com/Altinity/clickhouse-operator",
+      "id": "altinity-clickhouse-operator",
+      "latest": null,
+      "name": "Altinity ClickHouse Operator",
+      "previous": null,
+      "releaseCount": 0,
+      "repository": "Altinity/clickhouse-operator",
+      "tags": [
+        "clickhouse",
+        "kubernetes",
+        "operator"
+      ]
+    },
+    {
+      "category": "backup",
+      "description": "Backup and restore tool for ClickHouse",
+      "documentation": "https://github.com/Altinity/clickhouse-backup#readme",
+      "group": {
+        "id": "clickhouse",
+        "name": "ClickHouse"
+      },
+      "homepage": "https://github.com/Altinity/clickhouse-backup",
+      "id": "clickhouse-backup",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 429201526,
+        "name": "2.8.3",
+        "prerelease": false,
+        "publishedAt": "2026-10-30T16:32:26Z",
+        "url": "https://github.com/Altinity/clickhouse-backup/releases/tag/v2.8.3",
+        "version": "v2.8.3"
+      },
+      "name": "clickhouse-backup",
+      "previous": {
+        "publishedAt": "2026-10-21T15:54:15Z",
+        "version": "v2.8.2"
+      },
+      "releaseCount": 10,
+      "repository": "Altinity/clickhouse-backup",
+      "tags": [
+        "clickhouse",
+        "backup",
+        "database"
+      ]
+    },
+    {
+      "category": "kubernetes",
+      "description": "OCI-compliant container runtime written in Rust, similar to runc",
+      "documentation": "https://github.com/youki-dev/youki#readme",
+      "group": {
+        "id": "containers",
+        "name": "Containers"
+      },
+      "homepage": "https://github.com/youki-dev/youki",
+      "id": "youki",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 455355947,
+        "name": "v0.8.0",
+        "prerelease": false,
+        "publishedAt": "2026-11-23T11:54:27Z",
+        "url": "https://github.com/youki-dev/youki/releases/tag/v0.8.0",
+        "version": "v0.8.0"
+      },
+      "name": "youki",
+      "previous": {
+        "publishedAt": "2026-07-25T14:47:59Z",
+        "version": "v0.7.0"
+      },
+      "releaseCount": 10,
+      "repository": "youki-dev/youki",
+      "tags": [
+        "containers",
+        "oci",
+        "runtime",
+        "rust"
       ]
     }
   ]

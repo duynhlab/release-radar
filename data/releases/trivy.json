@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-19T04:35:13.448Z",
+  "generatedAt": "2026-12-07T15:37:39.407Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 464635299,
+      "name": "v0.77.0",
+      "notes": "## ⚡ Highlights ⚡\n\n[Release highlights and summary](https://github.com/aquasecurity/trivy/discussions/11808)\n\n## Changelog\n\n[Full changelog for v0.77.0](https://github.com/aquasecurity/trivy/blob/v0.77.0/CHANGELOG.md#0770-2026-12-01)",
+      "prerelease": false,
+      "publishedAt": "2026-12-01T10:54:41Z",
+      "url": "https://github.com/aquasecurity/trivy/releases/tag/v0.77.0",
+      "version": "v0.77.0"
+    },
     {
       "channel": "stable",
       "draft": false,
