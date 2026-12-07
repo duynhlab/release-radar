@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:45:04.287Z",
+  "generatedAt": "2026-12-07T11:31:38.225Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -513,17 +513,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 453152297,
-        "name": "v1.157.0",
+        "id": 469348058,
+        "name": "v1.158.0",
         "prerelease": false,
-        "publishedAt": "2026-11-23T12:36:45Z",
-        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0",
-        "version": "v1.157.0"
+        "publishedAt": "2026-12-07T11:00:07Z",
+        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0",
+        "version": "v1.158.0"
       },
       "name": "VictoriaMetrics",
       "previous": {
-        "publishedAt": "2026-11-09T10:02:46Z",
-        "version": "v1.156.0"
+        "publishedAt": "2026-11-23T12:36:45Z",
+        "version": "v1.157.0"
       },
       "releaseCount": 20,
       "repository": "VictoriaMetrics/VictoriaMetrics",
