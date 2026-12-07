@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:52:35.799Z",
+  "generatedAt": "2026-12-07T05:45:04.287Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -298,19 +298,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 443828377,
-        "name": "Helm v4.3.2",
+        "id": 471602209,
+        "name": "Helm v3.22.2",
         "prerelease": false,
-        "publishedAt": "2026-11-13T04:53:35Z",
-        "url": "https://github.com/helm/helm/releases/tag/v4.3.2",
-        "version": "v4.3.2"
+        "publishedAt": "2026-12-06T22:46:42Z",
+        "url": "https://github.com/helm/helm/releases/tag/v3.22.2",
+        "version": "v3.22.2"
       },
       "name": "Helm",
       "previous": {
-        "publishedAt": "2026-10-15T17:02:01Z",
-        "version": "v3.22.1"
+        "publishedAt": "2026-12-06T22:37:48Z",
+        "version": "v4.3.3"
       },
-      "releaseCount": 17,
+      "releaseCount": 19,
       "repository": "helm/helm",
       "tags": [
         "kubernetes",
@@ -2583,19 +2583,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 446631225,
-        "name": "91.0.0",
+        "id": 471839283,
+        "name": "92.0.0",
         "prerelease": false,
-        "publishedAt": "2026-11-16T05:11:12Z",
-        "url": "https://github.com/osbuild/image-builder/releases/tag/v91.0.0",
-        "version": "v91.0.0"
+        "publishedAt": "2026-12-07T05:11:06Z",
+        "url": "https://github.com/osbuild/image-builder/releases/tag/v92.0.0",
+        "version": "v92.0.0"
       },
       "name": "Image Builder",
       "previous": {
-        "publishedAt": "2026-11-09T05:10:53Z",
-        "version": "v90.0.0"
+        "publishedAt": "2026-11-16T05:11:12Z",
+        "version": "v91.0.0"
       },
-      "releaseCount": 10,
+      "releaseCount": 11,
       "repository": "osbuild/image-builder",
       "tags": [
         "os",
