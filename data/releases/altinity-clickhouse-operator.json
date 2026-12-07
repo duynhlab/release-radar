@@ -1,0 +1,10 @@
+{
+  "generatedAt": "2026-12-07T15:39:24.855Z",
+  "releases": [],
+  "schemaVersion": 1,
+  "tool": {
+    "id": "altinity-clickhouse-operator",
+    "name": "Altinity ClickHouse Operator",
+    "repository": "Altinity/clickhouse-operator"
+  }
+}

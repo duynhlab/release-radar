@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-19T04:36:31.651Z",
+  "generatedAt": "2026-12-07T15:38:59.924Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 472115278,
+      "name": "v0.37.0",
+      "notes": "## Changelog\n### 🔧 Miscellaneous 🔧\n* c485621f350da2b7d696316f4c23ac6972d6cdea: chore: bump up Trivy version to 0.77.0 (#3162) (@afdesk)\n### 👷 Other work 👷\n* 689215dd79a7a6115b053ffb262086f3ad401656: build(deps): bump ubi9/ubi-minimal in /build/trivy-operator (#3136) (@dependabot[bot])\n* c96260d14ab5005ab6bfcd92bcece5c114bf7666: build(deps): bump ubi9/ubi-minimal in /build/trivy-operator (#3157) (@dependabot[bot])",
+      "prerelease": false,
+      "publishedAt": "2026-12-07T10:17:40Z",
+      "url": "https://github.com/aquasecurity/trivy-operator/releases/tag/v0.37.0",
+      "version": "v0.37.0"
+    },
     {
       "channel": "stable",
       "draft": false,

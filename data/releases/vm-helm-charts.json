@@ -1,6 +1,94 @@
 {
-  "generatedAt": "2026-11-27T22:41:41.416Z",
+  "generatedAt": "2026-12-07T15:37:49.703Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 472274906,
+      "name": "victoria-metrics-single-0.53.0",
+      "notes": "# Release notes for version 0.53.0\n\n**Release date:** 07 Dec 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.158.0](https://img.shields.io/badge/v1.158.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11580)\n\n- bump version of VM components to [v1.158.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0)\n- exposed the existing `useLegacyNaming` option in `values.yaml` with its current default (`true`) and documented it. Previously it could be set, but wasn't listed in values. When set to `false`, resource names and labels follow the VictoriaMetrics operator convention (e.g. `<type>-<release>` names).",
+      "prerelease": false,
+      "publishedAt": "2026-12-07T12:36:09Z",
+      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-single-0.53.0",
+      "version": "victoria-metrics-single-0.53.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 472274868,
+      "name": "victoria-metrics-k8s-stack-0.100.0",
+      "notes": "# Release notes for version 0.100.0\n\n**Release date:** 07 Dec 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.158.0](https://img.shields.io/badge/v1.158.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11580) ![VM Operator: 0.69.0](https://img.shields.io/badge/VM_Operator-0.69.0-success?logo=kubernetes&logoColor=7B3FE4&labelColor=white&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fhelm%2Fvictoria-metrics-operator%2Fchangelog%2F%230690)\n\n**Update note 1**: prometheus-node-exporter 6.x renders its default filesystem collector arguments from `prometheus-node-exporter.defaultArgs` and adds `prometheus-node-exporter.extraArgs` after them. If your values set `--collector.filesystem.mount-points-exclude` or `--collector.filesystem.fs-types-exclude` in `prometheus-node-exporter.extraArgs`, move them to `prometheus-node-exporter.defaultArgs`, otherwise node exporter fails to start because of the repeated flags.\n\n**Update note 2**: the sync-job removes the following kube-prometheus dashboards on upgrade, as they are disabled by default now: `apiserver`, `k8s-resources-cluster`, `k8s-resources-namespace`, `k8s-resources-node`, `k8s-resources-nodes-overview`, `k8s-resources-pod`, `k8s-resources-windows-cluster`, `k8s-resources-windows-namespace`, `k8s-resources-windows-pod`, `k8s-resources-workload`, `k8s-resources-workloads-namespace`, `k8s-windows-cluster-rsrc-use`, `k8s-windows-node-rsrc-use`, `node-cluster-rsrc-use`, `node-rsrc-use`, `nodes`, `nodes-aix`, `nodes-darwin`, `persistentvolumesusage`, `prometheus`, `prometheus-remote-write`. `k8s-resources-multicluster` is removed unless multicluster mode is enabled. To keep a dashboard, set `defaultDashboards.dashboards.<name>.enabled: true`.\n\n- bump version of VM components to [v1.158.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0)\n- bump operator dependency chart to version 0.69.0 (operator v0.76.0). See full changelog [here](https://github.com/VictoriaMetrics/operator/releases/tag/v0.76.0)\n- bump grafana dependency chart to version 14.5.1 (Grafana 13.3.2)\n- bump kube-state-metrics dependency chart to version 9.1.0\n- bump prometheus-node-exporter dependency chart to version 6.0.0 (node exporter v1.13.1). Its default filesystem collector arguments moved from `extraArgs` to `defaultArgs`, see update note 1.\n- disable kube-prometheus dashboards that have no data with this chart (Windows, MacOS, AIX, Prometheus server) or overlap with other default dashboards, and install `k8s-resources-multicluster` dashboard only in multicluster mode, see update note 2. See [#3367](https://github.com/VictoriaMetrics/helm-charts/issues/3367).\n- fixed sync-job deleting a VMRule or dashboard whose update failed. Updates are now retried on conflicts, orphaned resources aren't pruned when any source fails to parse or any resource fails to apply, and the job fails instead of reporting success. See [#3372](https://github.com/VictoriaMetrics/helm-charts/issues/3372).",
+      "prerelease": false,
+      "publishedAt": "2026-12-07T12:36:07Z",
+      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-k8s-stack-0.100.0",
+      "version": "victoria-metrics-k8s-stack-0.100.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 472274824,
+      "name": "victoria-metrics-gateway-0.45.0",
+      "notes": "# Release notes for version 0.45.0\n\n**Release date:** 07 Dec 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.158.0](https://img.shields.io/badge/v1.158.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11580)\n\n- bump version of VM components to [v1.158.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0)\n- exposed the existing `useLegacyNaming` option in `values.yaml` with its current default (`true`) and documented it. Previously it could be set, but wasn't listed in values. When set to `false`, resource names and labels follow the VictoriaMetrics operator convention (e.g. `<type>-<release>` names).",
+      "prerelease": false,
+      "publishedAt": "2026-12-07T12:36:04Z",
+      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-gateway-0.45.0",
+      "version": "victoria-metrics-gateway-0.45.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 472274773,
+      "name": "victoria-metrics-distributed-0.52.0",
+      "notes": "# Release notes for version 0.52.0\n\n**Release date:** 07 Dec 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.158.0](https://img.shields.io/badge/v1.158.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11580) ![VM Operator: 0.68.2](https://img.shields.io/badge/VM_Operator-0.68.2-success?logo=kubernetes&logoColor=7B3FE4&labelColor=white&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fhelm%2Fvictoria-metrics-operator%2Fchangelog%2F%230682)\n\n- bump version of VM components to [v1.158.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0)",
+      "prerelease": false,
+      "publishedAt": "2026-12-07T12:36:02Z",
+      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-distributed-0.52.0",
+      "version": "victoria-metrics-distributed-0.52.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 472274711,
+      "name": "victoria-metrics-cluster-0.57.0",
+      "notes": "# Release notes for version 0.57.0\n\n**Release date:** 07 Dec 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.158.0](https://img.shields.io/badge/v1.158.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11580)\n\n- bump version of VM components to [v1.158.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0)\n- exposed the existing `useLegacyNaming` option in `values.yaml` with its current default (`true`) and documented it. Previously it could be set, but wasn't listed in values. When set to `false`, resource names and labels follow the VictoriaMetrics operator convention (e.g. `<type>-<release>` names).",
+      "prerelease": false,
+      "publishedAt": "2026-12-07T12:35:59Z",
+      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-cluster-0.57.0",
+      "version": "victoria-metrics-cluster-0.57.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 472274649,
+      "name": "victoria-metrics-auth-0.48.0",
+      "notes": "# Release notes for version 0.48.0\n\n**Release date:** 07 Dec 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.158.0](https://img.shields.io/badge/v1.158.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11580)\n\n- bump version of VM components to [v1.158.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0)\n- exposed the existing `useLegacyNaming` option in `values.yaml` with its current default (`true`) and documented it. Previously it could be set, but wasn't listed in values. When set to `false`, resource names and labels follow the VictoriaMetrics operator convention (e.g. `<type>-<release>` names).",
+      "prerelease": false,
+      "publishedAt": "2026-12-07T12:35:57Z",
+      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-auth-0.48.0",
+      "version": "victoria-metrics-auth-0.48.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 472274593,
+      "name": "victoria-metrics-alert-0.55.0",
+      "notes": "# Release notes for version 0.55.0\n\n**Release date:** 07 Dec 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.158.0](https://img.shields.io/badge/v1.158.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11580)\n\n- bump version of VM components to [v1.158.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0)\n- exposed the existing `useLegacyNaming` option in `values.yaml` with its current default (`true`) and documented it. Previously it could be set, but wasn't listed in values. When set to `false`, resource names and labels follow the VictoriaMetrics operator convention (e.g. `<type>-<release>` names).",
+      "prerelease": false,
+      "publishedAt": "2026-12-07T12:35:54Z",
+      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-alert-0.55.0",
+      "version": "victoria-metrics-alert-0.55.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 472274548,
+      "name": "victoria-metrics-agent-0.54.0",
+      "notes": "# Release notes for version 0.54.0\n\n**Release date:** 07 Dec 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.158.0](https://img.shields.io/badge/v1.158.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11580)\n\n- bump version of VM components to [v1.158.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0)\n- exposed the existing `useLegacyNaming` option in `values.yaml` with its current default (`true`) and documented it. Previously it could be set, but wasn't listed in values. When set to `false`, resource names and labels follow the VictoriaMetrics operator convention (e.g. `<type>-<release>` names).",
+      "prerelease": false,
+      "publishedAt": "2026-12-07T12:35:52Z",
+      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-agent-0.54.0",
+      "version": "victoria-metrics-agent-0.54.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -132,94 +220,6 @@
       "publishedAt": "2026-11-23T13:24:22Z",
       "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-gateway-0.44.0",
       "version": "victoria-metrics-gateway-0.44.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 455460514,
-      "name": "victoria-metrics-distributed-0.51.0",
-      "notes": "# Release notes for version 0.51.0\n\n**Release date:** 23 Nov 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.157.0](https://img.shields.io/badge/v1.157.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11570) ![VM Operator: 0.68.2](https://img.shields.io/badge/VM_Operator-0.68.2-success?logo=kubernetes&logoColor=7B3FE4&labelColor=white&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fhelm%2Fvictoria-metrics-operator%2Fchangelog%2F%230682)\n\n- bump version of VM components to [v1.157.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0)\n- bump `victoria-metrics-k8s-stack` dependency from `0.95.*` to `0.98.*`",
-      "prerelease": false,
-      "publishedAt": "2026-11-23T13:24:20Z",
-      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-distributed-0.51.0",
-      "version": "victoria-metrics-distributed-0.51.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 455460474,
-      "name": "victoria-metrics-cluster-0.56.0",
-      "notes": "# Release notes for version 0.56.0\n\n**Release date:** 23 Nov 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.157.0](https://img.shields.io/badge/v1.157.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11570)\n\n- bump version of VM components to [v1.157.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0)",
-      "prerelease": false,
-      "publishedAt": "2026-11-23T13:24:18Z",
-      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-cluster-0.56.0",
-      "version": "victoria-metrics-cluster-0.56.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 455460441,
-      "name": "victoria-metrics-auth-0.47.0",
-      "notes": "# Release notes for version 0.47.0\n\n**Release date:** 23 Nov 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.157.0](https://img.shields.io/badge/v1.157.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11570)\n\n- bump version of VM components to [v1.157.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0)",
-      "prerelease": false,
-      "publishedAt": "2026-11-23T13:24:16Z",
-      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-auth-0.47.0",
-      "version": "victoria-metrics-auth-0.47.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 455460391,
-      "name": "victoria-metrics-alert-0.54.0",
-      "notes": "# Release notes for version 0.54.0\n\n**Release date:** 23 Nov 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.157.0](https://img.shields.io/badge/v1.157.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11570)\n\n- bump version of VM components to [v1.157.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0)\n- bump version of alertmanager to [v0.35.0](https://github.com/prometheus/alertmanager/releases/tag/v0.35.0)",
-      "prerelease": false,
-      "publishedAt": "2026-11-23T13:24:13Z",
-      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-alert-0.54.0",
-      "version": "victoria-metrics-alert-0.54.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 455460345,
-      "name": "victoria-metrics-agent-0.53.0",
-      "notes": "# Release notes for version 0.53.0\n\n**Release date:** 23 Nov 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.157.0](https://img.shields.io/badge/v1.157.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11570)\n\n- bump version of VM components to [v1.157.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0)",
-      "prerelease": false,
-      "publishedAt": "2026-11-23T13:24:11Z",
-      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-agent-0.53.0",
-      "version": "victoria-metrics-agent-0.53.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 444307886,
-      "name": "victoria-logs-single-0.13.13",
-      "notes": "# Release notes for version 0.13.13\n\n**Release date:** 13 Nov 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.54.0](https://img.shields.io/badge/v1.54.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictorialogs%2Fchangelog%2F%23v1540)\n\n- bump VictoriaLogs version to [v1.54.0](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.54.0).",
-      "prerelease": false,
-      "publishedAt": "2026-11-13T14:10:23Z",
-      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-logs-single-0.13.13",
-      "version": "victoria-logs-single-0.13.13"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 444307850,
-      "name": "victoria-logs-multilevel-0.2.11",
-      "notes": "# Release notes for version 0.2.11\n\n**Release date:** 13 Nov 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.54.0](https://img.shields.io/badge/v1.54.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictorialogs%2Fchangelog%2F%23v1540)\n\n- bump VictoriaLogs version to [v1.54.0](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.54.0).\n- bump vmauth version to [v1.156.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.156.0).",
-      "prerelease": false,
-      "publishedAt": "2026-11-13T14:10:21Z",
-      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-logs-multilevel-0.2.11",
-      "version": "victoria-logs-multilevel-0.2.11"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 444307811,
-      "name": "victoria-logs-collector-0.3.9",
-      "notes": "# Release notes for version 0.3.9\n\n**Release date:** 13 Nov 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.54.0](https://img.shields.io/badge/v1.54.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictorialogs%2Fchangelog%2F%23v1540)\n\n- bump vlagent version to [v1.54.0](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.54.0).",
-      "prerelease": false,
-      "publishedAt": "2026-11-13T14:10:18Z",
-      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-logs-collector-0.3.9",
-      "version": "victoria-logs-collector-0.3.9"
     }
   ],
   "schemaVersion": 1,

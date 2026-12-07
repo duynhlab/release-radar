@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T16:32:27.188Z",
+  "generatedAt": "2026-12-07T15:37:25.022Z",
   "releases": [
     {
       "channel": "stable",
       "draft": false,
       "id": 466367003,
       "name": "v1.17.3",
-      "notes": "## 1.17.3 (December 2, 2026)",
+      "notes": "## 1.17.3 (December 2, 2026)\r\n\r\nNOTES:\r\n\r\nThis patch release contains dependency bumps ([#39564](https://github.com/hashicorp/terraform/pull/39564)) and upgrades the version of Go used to build the Terraform binary to Go 1.26.11 ([#39540](https://github.com/hashicorp/terraform/pull/39540)).",
       "prerelease": false,
       "publishedAt": "2026-12-02T13:43:10Z",
       "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
