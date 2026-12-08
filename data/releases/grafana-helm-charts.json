@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-06T21:52:12.258Z",
+  "generatedAt": "2026-12-08T03:32:00.740Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 472878744,
+      "name": "cloudcost-exporter-1.1.20",
+      "notes": "Cloud Cost Exporter exports cloud provider agnostic cost metrics to Prometheus.\n\nSource commit: https://github.com/grafana/cloudcost-exporter/commit/041817458bbddc2da7724978778c1a98d92a412e\n\nTag on source: https://github.com/grafana/cloudcost-exporter/releases/tag/cloudcost-exporter-1.1.20",
+      "prerelease": false,
+      "publishedAt": "2026-12-07T20:56:22Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/cloudcost-exporter-1.1.20",
+      "version": "cloudcost-exporter-1.1.20"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-11-16T06:32:24Z",
       "url": "https://github.com/grafana/helm-charts/releases/tag/grafana-operator-5.26.0",
       "version": "grafana-operator-5.26.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 444799281,
-      "name": "k8s-monitoring-4.6.1",
-      "notes": "Capture all telemetry data from your Kubernetes cluster.\n\nSource commit: https://github.com/grafana/k8s-monitoring-helm/commit/b0e3c11a1e8eb79c068c3c43aa52405202b06569\n\nTag on source: https://github.com/grafana/k8s-monitoring-helm/releases/tag/k8s-monitoring-4.6.1",
-      "prerelease": false,
-      "publishedAt": "2026-11-13T22:22:46Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/k8s-monitoring-4.6.1",
-      "version": "k8s-monitoring-4.6.1"
     }
   ],
   "schemaVersion": 1,

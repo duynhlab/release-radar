@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-02T05:32:58.395Z",
+  "generatedAt": "2026-12-08T03:32:10.332Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 472924629,
+      "name": "sentry: v37.0.1",
+      "notes": "## [37.0.1](https://github.com/sentry-kubernetes/charts/compare/sentry-v37.0.0...sentry-v37.0.1) (2026-12-07)\n\n\n### Bug Fixes\n\n* **nginx:** match server config ConfigMap name in parent and subchart ([#2338](https://github.com/sentry-kubernetes/charts/issues/2338)) ([4d2535e](https://github.com/sentry-kubernetes/charts/commit/4d2535eecce9adc19bb078e24c15084bfee67793))\n* **sentry:** apply metrics.service.labels to the metrics Service ([#2343](https://github.com/sentry-kubernetes/charts/issues/2343)) ([2e7499b](https://github.com/sentry-kubernetes/charts/commit/2e7499b250cff92687890074c65ab95257bc26c6))\n* **sentry:** render cleanerfs.containerSecurityContext on the cleanerfs container ([#2342](https://github.com/sentry-kubernetes/charts/issues/2342)) ([cf4a66b](https://github.com/sentry-kubernetes/charts/commit/cf4a66b195f408754452115890b4d002da77472d))",
+      "prerelease": false,
+      "publishedAt": "2026-12-07T21:39:22Z",
+      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.0.1",
+      "version": "sentry-v37.0.1"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-07-23T11:07:21Z",
       "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v33.0.0",
       "version": "sentry-v33.0.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 358511893,
-      "name": "sentry: v32.3.0",
-      "notes": "## [32.3.0](https://github.com/sentry-kubernetes/charts/compare/sentry-v32.2.0...sentry-v32.3.0) (2026-07-13)\n\n\n### Features\n\n* charts/sentry: add configurable PagerDuty integration ([#2252](https://github.com/sentry-kubernetes/charts/issues/2252)) ([45ef34b](https://github.com/sentry-kubernetes/charts/commit/45ef34ba393bf371281402df38e6e335ac64766b))\n\n\n### Bug Fixes\n\n* add relay.asHook for rolling updates ([#2256](https://github.com/sentry-kubernetes/charts/issues/2256)) ([4f027e7](https://github.com/sentry-kubernetes/charts/commit/4f027e761ebf7b714d5b23bd63625a2310c36ef3))\n* charts/sentry: render volumeMounts key for global.volumeMounts ([#2253](https://github.com/sentry-kubernetes/charts/issues/2253)) ([6338bc7](https://github.com/sentry-kubernetes/charts/commit/6338bc71339a5273ed2caf5031023066eda8bfd4))\n* make relay config-render initContainer image configurable ([#2242](https://github.com/sentry-kubernetes/charts/issues/2242)) ([#2255](https://github.com/sentry-kubernetes/charts/issues/2255)) ([855caa6](https://github.com/sentry-kubernetes/charts/commit/855caa64766a309813c8501fe40eec2ce273166d))\n* make S3 access_key/secret_key conditional for IRSA/Pod Identity support ([#2062](https://github.com/sentry-kubernetes/charts/issues/2062)) ([dcae06f](https://github.com/sentry-kubernetes/charts/commit/dcae06f0859486cdd65a5ad3c6502adb9484ee4d))",
-      "prerelease": false,
-      "publishedAt": "2026-07-23T07:12:47Z",
-      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v32.3.0",
-      "version": "sentry-v32.3.0"
     }
   ],
   "schemaVersion": 1,
