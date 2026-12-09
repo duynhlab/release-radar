@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:32:26.854Z",
+  "generatedAt": "2026-12-09T00:42:38.214Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -11,17 +11,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 458264961,
-        "name": "v1.35.11",
+        "id": 474518068,
+        "name": "v1.35.12",
         "prerelease": false,
-        "publishedAt": "2026-11-25T14:57:49Z",
-        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.11",
-        "version": "v1.35.11"
+        "publishedAt": "2026-12-09T00:35:58Z",
+        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.12",
+        "version": "v1.35.12"
       },
       "name": "Kubernetes",
       "previous": {
-        "publishedAt": "2026-11-25T14:57:06Z",
-        "version": "v1.36.7"
+        "publishedAt": "2026-12-09T00:35:03Z",
+        "version": "v1.36.8"
       },
       "releaseCount": 20,
       "repository": "kubernetes/kubernetes",
@@ -362,17 +362,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 457138299,
-        "name": "13.3.2",
+        "id": 473940594,
+        "name": "13.4.0",
         "prerelease": false,
-        "publishedAt": "2026-11-24T17:58:42Z",
-        "url": "https://github.com/grafana/grafana/releases/tag/v13.3.2",
-        "version": "v13.3.2"
+        "publishedAt": "2026-12-08T15:30:18Z",
+        "url": "https://github.com/grafana/grafana/releases/tag/v13.4.0",
+        "version": "v13.4.0"
       },
       "name": "Grafana",
       "previous": {
-        "publishedAt": "2026-11-24T17:55:58Z",
-        "version": "v13.0.14"
+        "publishedAt": "2026-12-08T15:26:47Z",
+        "version": "v13.3.3"
       },
       "releaseCount": 20,
       "repository": "grafana/grafana",
@@ -641,17 +641,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 472274906,
-        "name": "victoria-metrics-single-0.53.0",
+        "id": 473556472,
+        "name": "victoria-metrics-k8s-stack-0.100.1",
         "prerelease": false,
-        "publishedAt": "2026-12-07T12:36:09Z",
-        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-single-0.53.0",
-        "version": "victoria-metrics-single-0.53.0"
+        "publishedAt": "2026-12-08T10:21:40Z",
+        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-k8s-stack-0.100.1",
+        "version": "victoria-metrics-k8s-stack-0.100.1"
       },
       "name": "VictoriaMetrics Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-07T12:36:07Z",
-        "version": "victoria-metrics-k8s-stack-0.100.0"
+        "publishedAt": "2026-12-08T09:51:36Z",
+        "version": "victoria-metrics-common-0.4.7"
       },
       "releaseCount": 20,
       "repository": "VictoriaMetrics/helm-charts",
@@ -1085,19 +1085,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 433044170,
-        "name": "temporal-1.8.0",
+        "id": 473198320,
+        "name": "temporal-1.9.0",
         "prerelease": false,
-        "publishedAt": "2026-11-03T18:00:29Z",
-        "url": "https://github.com/temporalio/helm-charts/releases/tag/temporal-1.8.0",
-        "version": "temporal-1.8.0"
+        "publishedAt": "2026-12-08T03:31:51Z",
+        "url": "https://github.com/temporalio/helm-charts/releases/tag/temporal-1.9.0",
+        "version": "temporal-1.9.0"
       },
       "name": "Temporal Helm Charts",
       "previous": {
-        "publishedAt": "2026-09-12T01:21:05Z",
-        "version": "temporal-1.7.0"
+        "publishedAt": "2026-11-03T18:00:29Z",
+        "version": "temporal-1.8.0"
       },
-      "releaseCount": 10,
+      "releaseCount": 11,
       "repository": "temporalio/helm-charts",
       "tags": [
         "workflow",
@@ -1650,17 +1650,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 466814911,
-        "name": "v2.5.0",
+        "id": 473888296,
+        "name": "v2.6.0",
         "prerelease": false,
-        "publishedAt": "2026-12-02T19:58:58Z",
-        "url": "https://github.com/grafana/mcp-grafana/releases/tag/v2.5.0",
-        "version": "v2.5.0"
+        "publishedAt": "2026-12-08T14:52:09Z",
+        "url": "https://github.com/grafana/mcp-grafana/releases/tag/v2.6.0",
+        "version": "v2.6.0"
       },
       "name": "Grafana MCP Server",
       "previous": {
-        "publishedAt": "2026-11-24T10:01:47Z",
-        "version": "v2.4.0"
+        "publishedAt": "2026-12-02T19:58:58Z",
+        "version": "v2.5.0"
       },
       "releaseCount": 20,
       "repository": "grafana/mcp-grafana",
@@ -1681,17 +1681,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 472878744,
-        "name": "cloudcost-exporter-1.1.20",
+        "id": 474360946,
+        "name": "k8s-monitoring-4.6.3",
         "prerelease": false,
-        "publishedAt": "2026-12-07T20:56:22Z",
-        "url": "https://github.com/grafana/helm-charts/releases/tag/cloudcost-exporter-1.1.20",
-        "version": "cloudcost-exporter-1.1.20"
+        "publishedAt": "2026-12-08T21:31:11Z",
+        "url": "https://github.com/grafana/helm-charts/releases/tag/k8s-monitoring-4.6.3",
+        "version": "k8s-monitoring-4.6.3"
       },
       "name": "Grafana Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-06T12:21:19Z",
-        "version": "beyla-1.16.22"
+        "publishedAt": "2026-12-07T20:56:22Z",
+        "version": "cloudcost-exporter-1.1.20"
       },
       "releaseCount": 20,
       "repository": "grafana/helm-charts",
@@ -1712,17 +1712,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 469945226,
-        "name": "loki-21.6.6",
+        "id": 474328359,
+        "name": "tempo-distributed-4.5.0",
         "prerelease": false,
-        "publishedAt": "2026-12-05T02:14:14Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-21.6.6",
-        "version": "loki-21.6.6"
+        "publishedAt": "2026-12-08T21:00:29Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/tempo-distributed-4.5.0",
+        "version": "tempo-distributed-4.5.0"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-05T02:08:29Z",
-        "version": "tempo-distributed-4.4.1"
+        "publishedAt": "2026-12-08T16:19:18Z",
+        "version": "grafana-mcp-0.43.0"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
@@ -2610,16 +2610,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 449060066,
-        "name": "v3.0.0",
+        "id": 473977001,
+        "name": "v3.0.1",
         "prerelease": false,
-        "publishedAt": "2026-11-17T18:52:58Z",
-        "url": "https://github.com/enix/kube-image-keeper/releases/tag/v3.0.0",
-        "version": "v3.0.0"
+        "publishedAt": "2026-12-08T15:58:43Z",
+        "url": "https://github.com/enix/kube-image-keeper/releases/tag/v3.0.1",
+        "version": "v3.0.1"
       },
       "name": "kube-image-keeper",
-      "previous": null,
-      "releaseCount": 1,
+      "previous": {
+        "publishedAt": "2026-11-17T18:52:58Z",
+        "version": "v3.0.0"
+      },
+      "releaseCount": 2,
       "repository": "enix/kube-image-keeper",
       "tags": [
         "kubernetes",
@@ -2639,17 +2642,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 453132643,
-        "name": "Release v1.17.5",
+        "id": 474287538,
+        "name": "Release v1.17.6",
         "prerelease": false,
-        "publishedAt": "2026-11-20T20:25:04Z",
-        "url": "https://github.com/bootc-dev/bootc/releases/tag/v1.17.5",
-        "version": "v1.17.5"
+        "publishedAt": "2026-12-08T20:31:10Z",
+        "url": "https://github.com/bootc-dev/bootc/releases/tag/v1.17.6",
+        "version": "v1.17.6"
       },
       "name": "bootc",
       "previous": {
-        "publishedAt": "2026-11-04T20:31:44Z",
-        "version": "v1.17.4"
+        "publishedAt": "2026-11-20T20:25:04Z",
+        "version": "v1.17.5"
       },
       "releaseCount": 20,
       "repository": "bootc-dev/bootc",

@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-04T13:43:26.391Z",
+  "generatedAt": "2026-12-09T00:42:31.535Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 473977001,
+      "name": "v3.0.1",
+      "notes": "Routing, mirroring, observability and chart fixes.\n\n**No breaking change in this release.**\n\n## 📋 Changelog\n\nChanges since [3.0.0](https://github.com/enix/kube-image-keeper/releases/tag/v3.0.0).\n\n### Features\n\nNone in this release.\n\n### Fixes\n\n**Routing**\n\n- A new webhook replica is ready only once its server accepts connections. (#900)\n- `tracked` and `untouched` count only the containers a resource can act on. (#916)\n\n**Mirroring**\n\n- An image the cleanup deleted is copied again as soon as a pod uses it. (#883)\n- A tag deletion refused with 401 or 403 sets `Ready` to `False` with the new reason `RegistryDeleteUnauthorized`. (#906)\n- An ImageMirror keeps its truncated lists and counts across a reconciler restart. (#878)\n\n**Observability**\n\n- The alerts and the Grafana dashboard use the new metrics and leave the retained images out. (#922)\n- `KuikConfigReloadFailed` and the \"Config rejected\" panel keep firing while the config stays refused. (#896)\n- New gauge `kuik_config_last_reload_successful`. (#896)\n- New gauge `kuik_reconcile_failing_items`. (#915)\n- New gauge `kuik_registry_request_interval_seconds`. (#898)\n- New counter `kuik_registry_copy_windows_total`. (#908)\n- New counter `kuik_registry_http_requests_total`; `kuik_registry_requests_total` is deprecated. (#912)\n- `kuik_images_checked` carries the verdict in a new `availability` label, and `state` now means what it means on the other image series. (#921)\n- `kuik_image_origin_unavailable` and `kuik_image_alternative_unavailable` carry a `state` label. (#905)\n- `kuik_mirror_self_checked_timestamp_seconds` is exported right after a restart. (#879)\n\n**Chart**\n\n- The chart can create an ImageMonitor (`imageMonitor.enabled`, off by default). (#922)\n- A PodDisruptionBudget per process (`podDisruptionBudget.enabled`, on by default). (#900)\n- The webhook follows the root `replicas`. (#899)\n- The install notes no longer call kuik a beta. (#890)",
+      "prerelease": false,
+      "publishedAt": "2026-12-08T15:58:43Z",
+      "url": "https://github.com/enix/kube-image-keeper/releases/tag/v3.0.1",
+      "version": "v3.0.1"
+    },
     {
       "channel": "stable",
       "draft": false,

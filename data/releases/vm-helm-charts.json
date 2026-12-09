@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-07T15:37:49.703Z",
+  "generatedAt": "2026-12-09T00:41:50.640Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 473556472,
+      "name": "victoria-metrics-k8s-stack-0.100.1",
+      "notes": "# Release notes for version 0.100.1\n\n**Release date:** 08 Dec 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.158.0](https://img.shields.io/badge/v1.158.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11580) ![VM Operator: 0.69.0](https://img.shields.io/badge/VM_Operator-0.69.0-success?logo=kubernetes&logoColor=7B3FE4&labelColor=white&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fhelm%2Fvictoria-metrics-operator%2Fchangelog%2F%230690)\n\n- do not render `image.variant` into custom resource specs. The variant is still appended to the default image tag, so it can be used without pinning `image.tag`. See [#3377](https://github.com/VictoriaMetrics/helm-charts/issues/3377).\n- added `global.license.acceptEULA`, which is passed to `spec.license.acceptEULA` of all custom resources and selects the enterprise image without a license key. `eula: true` in a component's `spec.extraArgs` selects the enterprise image as well.\n- fixed VMCluster and VMDistributed `clusterVersion` being derived from `vmalert.spec.image` when vmalert is enabled.\n- VMAlertmanager, its config Secret and template ConfigMaps now consistently use the Alertmanager version in the `app.kubernetes.io/version` label.\n- bump common chart version 0.4.5 -> 0.4.7",
+      "prerelease": false,
+      "publishedAt": "2026-12-08T10:21:40Z",
+      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-k8s-stack-0.100.1",
+      "version": "victoria-metrics-k8s-stack-0.100.1"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 473520100,
+      "name": "victoria-metrics-common-0.4.7",
+      "notes": "# Release notes for version 0.4.7\n\n**Release date:** 08 Dec 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0)\n\n- added `vm.enterprise.enabled`.\n- added an optional `appVersion` argument to `vm.image.tag`, `vm.image` and `vm.cr.image` to override the chart `appVersion`.\n- added `vm.pdb`, `vm.hpa`, `vm.vpa`, `vm.networkPolicy`, `vm.serviceAccount`, `vm.ingress` and `vm.route` templates for rendering shared objects\n- added `vm.service.port`.",
+      "prerelease": false,
+      "publishedAt": "2026-12-08T09:51:36Z",
+      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-common-0.4.7",
+      "version": "victoria-metrics-common-0.4.7"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 473365944,
+      "name": "victoria-metrics-common-0.4.6",
+      "notes": "# Release notes for version 0.4.6\n\n**Release date:** 08 Dec 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0)\n\n- added `license.acceptEULA` and `global.license.acceptEULA`, which pass the `-eula` flag and select the enterprise image without a license key. `eula: true` in a component's `extraArgs` selects the enterprise image as well. See [#3377](https://github.com/VictoriaMetrics/helm-charts/issues/3377).\n- added `vm.cr.image` helper, which renders the `image` of a VictoriaMetrics operator custom resource: the computed tag, without `variant` and `registry`, which custom resources don't support.\n- removed the `vm.operator.*` helpers that rendered VictoriaMetrics operator custom resources from chart values, and the `operator.enabled` handling in `vm.useLegacyNaming`. Use [helm-converter](https://docs.victoriametrics.com/operator/helm-converter/) to generate custom resources from chart values.",
+      "prerelease": false,
+      "publishedAt": "2026-12-08T07:21:25Z",
+      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-common-0.4.6",
+      "version": "victoria-metrics-common-0.4.6"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -187,39 +220,6 @@
       "publishedAt": "2026-11-24T20:06:36Z",
       "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-mcp-0.5.0",
       "version": "victoria-metrics-mcp-0.5.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 455460644,
-      "name": "victoria-metrics-single-0.52.0",
-      "notes": "# Release notes for version 0.52.0\n\n**Release date:** 23 Nov 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.157.0](https://img.shields.io/badge/v1.157.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11570)\n\n- bump version of VM components to [v1.157.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0)",
-      "prerelease": false,
-      "publishedAt": "2026-11-23T13:24:27Z",
-      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-single-0.52.0",
-      "version": "victoria-metrics-single-0.52.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 455460597,
-      "name": "victoria-metrics-k8s-stack-0.99.0",
-      "notes": "# Release notes for version 0.99.0\n\n**Release date:** 23 Nov 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.157.0](https://img.shields.io/badge/v1.157.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11570) ![VM Operator: 0.68.2](https://img.shields.io/badge/VM_Operator-0.68.2-success?logo=kubernetes&logoColor=7B3FE4&labelColor=white&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fhelm%2Fvictoria-metrics-operator%2Fchangelog%2F%230682)\n\n**Update note 1**: if `prometheus-node-exporter.containerSecurityContext` sets `privileged: true` or adds `SYS_ADMIN` capability (e.g. for the `perf` collector), also set `allowPrivilegeEscalation: true` there, otherwise the API server rejects the node exporter DaemonSet. Set the new security context keys to `null` to restore the previous behaviour.\n\n- bump version of VM components to [v1.157.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0)\n- bump version of VL components to [v1.54.0](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.54.0)\n- bump kube-state-metrics dependency chart to version 9.0.1. Its pod now has `nodeSelector: kubernetes.io/os: linux` by default; set `kube-state-metrics.nodeSelector: null` to remove it.\n- bump prometheus-node-exporter dependency chart to version 5.1.0. Node exporter and kube-rbac-proxy containers now run with `allowPrivilegeEscalation: false`, all capabilities dropped and `seccompProfile.type: RuntimeDefault`; liveness and readiness probe timeouts are raised from 1s to 5s.\n- bump grafana dependency chart to version 14.4.1 (Grafana 13.3.0). The chart now validates `grafana` values against a schema, so wrongly typed values (e.g. a numeric `image.tag` or label value, a quoted `service.port`) fail the install or upgrade. Grafana pods no longer have the `helm.sh/chart` label.\n- bump version of alertmanager to [v0.35.0](https://github.com/prometheus/alertmanager/releases/tag/v0.35.0)\n- add `vmalert.notifierConfig` with settings added to every generated alertmanager notifier, e.g. `tlsConfig` for a TLS-enabled alertmanager. See [#3352](https://github.com/VictoriaMetrics/helm-charts/issues/3352).",
-      "prerelease": false,
-      "publishedAt": "2026-11-23T13:24:25Z",
-      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-k8s-stack-0.99.0",
-      "version": "victoria-metrics-k8s-stack-0.99.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 455460553,
-      "name": "victoria-metrics-gateway-0.44.0",
-      "notes": "# Release notes for version 0.44.0\n\n**Release date:** 23 Nov 2026\n\n![Helm: v3](https://img.shields.io/badge/Helm-v3.14%2B-informational?color=informational&logo=helm&link=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv3.14.0) ![AppVersion: v1.157.0](https://img.shields.io/badge/v1.157.0-success?logo=VictoriaMetrics&labelColor=gray&link=https%3A%2F%2Fdocs.victoriametrics.com%2Fvictoriametrics%2Fchangelog%2F%23v11570)\n\n- bump version of VM components to [v1.157.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0)",
-      "prerelease": false,
-      "publishedAt": "2026-11-23T13:24:22Z",
-      "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-gateway-0.44.0",
-      "version": "victoria-metrics-gateway-0.44.0"
     }
   ],
   "schemaVersion": 1,
