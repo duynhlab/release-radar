@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-24T23:29:40.742Z",
+  "generatedAt": "2026-12-09T14:49:47.958Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 474524781,
+      "name": "v1.16.0",
+      "notes": "## What's Changed\n* Replay WRT allowed-kinds validation at reconcile time by @eniko-dif in https://github.com/temporalio/temporal-worker-controller/pull/708\n* Support WPA metricSelector matchLabels injection in WorkerResourceTemplates by @eniko-dif in https://github.com/temporalio/temporal-worker-controller/pull/710\n* docs(changelog): update changelog for v1.15.0 by @worker-controller-auto-changelog[bot] in https://github.com/temporalio/temporal-worker-controller/pull/707\n* Add WithControllerIdentity option to inject controller identity explicitly by @eniko-dif in https://github.com/temporalio/temporal-worker-controller/pull/711\n* Self-detect deprecated CRD kinds instead of probing in main by @eniko-dif in https://github.com/temporalio/temporal-worker-controller/pull/712\n* chore(deps): bump actions/setup-go from 7.0.0 to 7.1.0 by @dependabot[bot] in https://github.com/temporalio/temporal-worker-controller/pull/715\n* chore(deps): bump actions/create-github-app-token from 3.3.0 to 3.4.0 by @dependabot[bot] in https://github.com/temporalio/temporal-worker-controller/pull/714\n* uplift Go and golang.org/x/net by @jaypipes in https://github.com/temporalio/temporal-worker-controller/pull/716\n* feat: Configurable webhook port and hostNetwork in helm by @josh-ferrell in https://github.com/temporalio/temporal-worker-controller/pull/681\n* feat(planner): make the rollback-detection window configurable by @blaketsk in https://github.com/temporalio/temporal-worker-controller/pull/709\n* feat(config): add a controller-wide default rollback detection window by @blaketsk in https://github.com/temporalio/temporal-worker-controller/pull/713\n* test(webhook): wait for RBAC grants to take effect in WRT webhook integration tests by @blaketsk in https://github.com/temporalio/temporal-worker-controller/pull/719\n* fix(planner): leave draining versions at 0 for autoscalers that scale… by @tomba7 in https://github.com/temporalio/temporal-worker-controller/pull/718\n\n## New Contributors\n* @josh-ferrell made their first contribution in https://github.com/temporalio/temporal-worker-controller/pull/681\n* @blaketsk made their first contribution in https://github.com/temporalio/temporal-worker-controller/pull/709\n\n**Full Changelog**: https://github.com/temporalio/temporal-worker-controller/compare/v1.15.0...v1.16.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-09T00:45:24Z",
+      "url": "https://github.com/temporalio/temporal-worker-controller/releases/tag/v1.16.0",
+      "version": "v1.16.0"
+    },
     {
       "channel": "stable",
       "draft": false,

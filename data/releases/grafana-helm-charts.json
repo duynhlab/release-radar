@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-09T00:42:12.182Z",
+  "generatedAt": "2026-12-09T14:49:22.938Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 474957197,
+      "name": "synthetic-monitoring-agent-2.0.3",
+      "notes": "Grafana Synthetic Monitoring agent, to run private probes on Kubernetes.\n\nSource commit: https://github.com/grafana/synthetic-monitoring-agent/commit/a245dc4144c8870cb856c7fda74361635e8c3683\n\nTag on source: https://github.com/grafana/synthetic-monitoring-agent/releases/tag/synthetic-monitoring-agent-2.0.3",
+      "prerelease": false,
+      "publishedAt": "2026-12-09T09:41:49Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.3",
+      "version": "synthetic-monitoring-agent-2.0.3"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-11-18T19:38:43Z",
       "url": "https://github.com/grafana/helm-charts/releases/tag/cloudcost-exporter-1.1.18",
       "version": "cloudcost-exporter-1.1.18"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 448903465,
-      "name": "beyla-1.16.19",
-      "notes": "eBPF-based autoinstrumentation HTTP, HTTP2 and gRPC services, as well as network metrics.\n\nSource commit: https://github.com/grafana/beyla/commit/120c689fb40ffed238975afd5a510d5a1073d854\n\nTag on source: https://github.com/grafana/beyla/releases/tag/beyla-1.16.19",
-      "prerelease": false,
-      "publishedAt": "2026-11-17T16:30:15Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.19",
-      "version": "beyla-1.16.19"
     }
   ],
   "schemaVersion": 1,

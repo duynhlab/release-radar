@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:42:38.214Z",
+  "generatedAt": "2026-12-09T14:49:53.356Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -986,19 +986,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 378149694,
-        "name": "v3.23.1",
+        "id": 474723491,
+        "name": "v3.24.0",
         "prerelease": false,
-        "publishedAt": "2026-08-27T22:03:10Z",
-        "url": "https://github.com/open-policy-agent/gatekeeper/releases/tag/v3.23.1",
-        "version": "v3.23.1"
+        "publishedAt": "2026-12-09T05:27:02Z",
+        "url": "https://github.com/open-policy-agent/gatekeeper/releases/tag/v3.24.0",
+        "version": "v3.24.0"
       },
       "name": "Gatekeeper",
       "previous": {
-        "publishedAt": "2026-07-09T03:05:48Z",
-        "version": "v3.23.0"
+        "publishedAt": "2026-08-27T22:03:10Z",
+        "version": "v3.23.1"
       },
-      "releaseCount": 6,
+      "releaseCount": 7,
       "repository": "open-policy-agent/gatekeeper",
       "tags": [
         "kubernetes",
@@ -1681,17 +1681,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 474360946,
-        "name": "k8s-monitoring-4.6.3",
+        "id": 474957197,
+        "name": "synthetic-monitoring-agent-2.0.3",
         "prerelease": false,
-        "publishedAt": "2026-12-08T21:31:11Z",
-        "url": "https://github.com/grafana/helm-charts/releases/tag/k8s-monitoring-4.6.3",
-        "version": "k8s-monitoring-4.6.3"
+        "publishedAt": "2026-12-09T09:41:49Z",
+        "url": "https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.3",
+        "version": "synthetic-monitoring-agent-2.0.3"
       },
       "name": "Grafana Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-07T20:56:22Z",
-        "version": "cloudcost-exporter-1.1.20"
+        "publishedAt": "2026-12-08T21:31:11Z",
+        "version": "k8s-monitoring-4.6.3"
       },
       "releaseCount": 20,
       "repository": "grafana/helm-charts",
@@ -2737,19 +2737,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 457442942,
-        "name": "v1.15.0",
+        "id": 474524781,
+        "name": "v1.16.0",
         "prerelease": false,
-        "publishedAt": "2026-11-24T23:09:08Z",
-        "url": "https://github.com/temporalio/temporal-worker-controller/releases/tag/v1.15.0",
-        "version": "v1.15.0"
+        "publishedAt": "2026-12-09T00:45:24Z",
+        "url": "https://github.com/temporalio/temporal-worker-controller/releases/tag/v1.16.0",
+        "version": "v1.16.0"
       },
       "name": "Temporal Worker Controller",
       "previous": {
-        "publishedAt": "2026-10-27T22:21:23Z",
-        "version": "v1.14.0"
+        "publishedAt": "2026-11-24T23:09:08Z",
+        "version": "v1.15.0"
       },
-      "releaseCount": 18,
+      "releaseCount": 19,
       "repository": "temporalio/temporal-worker-controller",
       "tags": [
         "workflow",
