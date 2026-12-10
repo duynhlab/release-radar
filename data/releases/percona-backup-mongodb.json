@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-10-15T18:17:47.708Z",
+  "generatedAt": "2026-12-10T16:50:56.582Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 476830113,
+      "name": "v2.17.1",
+      "notes": "## Release highlights\r\nPBM 2.17.1 updates dependencies to address security issues identified in PBM’s packaged binaries.\r\n\r\n## Changelog\r\nFor more details, please check out the full list of improvements\r\nhttps://docs.percona.com/percona-backup-mongodb/latest/release-notes/2.17.1.html\r\n\r\n## Contact Us\r\non [Forums](https://forums.percona.com/) \r\nby [Email](mailto:mongodb-backup@percona.com)\r\nor [Professional Support](https://www.percona.com/services/support)",
+      "prerelease": false,
+      "publishedAt": "2026-12-10T14:48:39Z",
+      "url": "https://github.com/percona/percona-backup-mongodb/releases/tag/v2.17.1",
+      "version": "v2.17.1"
+    },
     {
       "channel": "stable",
       "draft": false,

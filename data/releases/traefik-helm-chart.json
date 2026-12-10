@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-05T10:40:13.247Z",
+  "generatedAt": "2026-12-10T16:50:12.111Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 476967368,
+      "name": "v43.2.0",
+      "notes": "# [v43.2.0](https://github.com/traefik/traefik-helm-chart/compare/v43.1.0...v43.2.0) (2026-12-10)\r\n\r\n\r\n> [!IMPORTANT]\r\n> **Upgrade Notes**\r\n>\r\n> This release includes a CRD update. See chart [UPGRADING](https://github.com/traefik/traefik-helm-chart?tab=readme-ov-file#upgrading) instructions. ([#2161](https://github.com/traefik/traefik-helm-chart/pull/2161))\r\n\r\n## :rocket: Features\r\n\r\n- feat(deps): update ghcr.io/traefik/hub-manager docker tag to v0.47.1 #2150 by @renovate-with-github-actions[bot]\r\n- feat(plugins): support envs, mounts and fileMapping settings #2156 by @mloiseleur\r\n- feat(deps): update traefik docker tag to v3.8.1 #2153 by @renovate-with-github-actions[bot]\r\n- feat(CRDs): ✨ add TLS options to ServersTransport and ServersTransportTCP #2161 by @mloiseleur\r\n- feat(hub): 🚀 support traefik hub v3.21.15 #2162 by @mloiseleur\r\n- feat(plugins): support experimental.defaultRuntimeVersion #2155 by @mloiseleur\r\n\r\n## :package: Others\r\n\r\n- docs(rbac): IngressClass limit with namespaced RBAC #2144 by @mloiseleur\r\n- chore(deps): update jnorwood/helm-docs docker tag to v1.15.1 #2151 by @renovate-with-github-actions[bot]\r\n- chore(deps): update github actions #2149 by @renovate-with-github-actions[bot]\r\n- docs(gateway): fix ListenerTLSConfig link in values #2154 by @pratyushdeosingh\r\n- docs(providers): document how to reject all cross-provider references #2158 by @mloiseleur\r\n- docs(examples): add a post-quantum curve to the TLS options example #2157 by @mloiseleur\r\n- chore(release): 🚀 publish 43.2.0 #2163 by @mloiseleur\r\n\r\n## 👌 Traefik version support\r\n\r\n* Traefik Proxy: v3.7.0 -> v3.8.1 (default)\r\n* Traefik Hub: v3.21.0 -> v3.21.15",
+      "prerelease": false,
+      "publishedAt": "2026-12-10T16:24:36Z",
+      "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v43.2.0",
+      "version": "v43.2.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-09-16T13:42:31Z",
       "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v41.6.0",
       "version": "v41.6.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 383968977,
-      "name": "v41.5.0",
-      "notes": "# [v41.5.0](https://github.com/traefik/traefik-helm-chart/compare/v41.4.0...v41.5.0) (2026-09-07)\r\n\r\n> [!IMPORTANT]\r\n> This release includes a CRD update. See chart [UPGRADING](https://github.com/traefik/traefik-helm-chart?tab=readme-ov-file#upgrading) instructions and upstream [migration guide](https://doc.traefik.io/traefik/v3.7/migrate/v3/#v3710).\r\n\r\n## :rocket: Features\r\n\r\n- feat(CRDs): update Traefik Hub to v1.34.0 #1992 by @traefiker\r\n- feat(deps): update traefik docker tag to v3.7.13 #1995 by @renovate-with-github-actions[bot]\r\n- feat(deps): update ghcr.io/traefik/traefik-hub docker tag to v3.20.13 #1994 by @renovate-with-github-actions[bot]\r\n\r\n## :bug: Bug fixes\r\n\r\n- fix: grant ConfigMap write verbs to namespaced role #1998 by @jspdown\r\n\r\n## :package: Others\r\n\r\n- docs: 📚️ update gateway api instructions to current supported version #1990 by @mloiseleur\r\n- chore(deps): update github actions #1986 by @renovate-with-github-actions[bot]\r\n- chore(deps): update github actions #1996 by @renovate-with-github-actions[bot]\r\n- chore(release): 🚀 publish 41.5.0 #1997 by @darkweaver87\r\n\r\n## 👌 Traefik version support\r\n\r\n* Traefik Proxy: v3.6.0 -> v3.7.13 (default)\r\n* Traefik Hub: v3.19.3 -> v3.20.13",
-      "prerelease": false,
-      "publishedAt": "2026-09-07T09:26:27Z",
-      "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v41.5.0",
-      "version": "v41.5.0"
     }
   ],
   "schemaVersion": 1,

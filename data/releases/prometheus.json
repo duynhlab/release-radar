@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-03T16:32:32.711Z",
+  "generatedAt": "2026-12-10T16:50:07.048Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 475556285,
+      "name": "3.13.7 / 2026-12-09",
+      "notes": "- [BUGFIX] Container images: Set `--platform` on per-arch Docker builds so non-amd64 images build and publish properly. #19437",
+      "prerelease": false,
+      "publishedAt": "2026-12-09T17:47:15Z",
+      "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.7",
+      "version": "v3.13.7"
+    },
     {
       "channel": "stable",
       "draft": false,

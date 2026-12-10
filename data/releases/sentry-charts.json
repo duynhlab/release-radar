@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-08T03:32:10.332Z",
+  "generatedAt": "2026-12-10T16:50:55.229Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 475670155,
+      "name": "sentry: v37.0.2",
+      "notes": "## [37.0.2](https://github.com/sentry-kubernetes/charts/compare/sentry-v37.0.1...sentry-v37.0.2) (2026-12-09)\n\n\n### Bug Fixes\n\n* **sentry:** mount the profiles existingClaim in vroom ([#2348](https://github.com/sentry-kubernetes/charts/issues/2348)) ([77764b8](https://github.com/sentry-kubernetes/charts/commit/77764b859d60100d09d6b90f8f727f6b02583858))\n* **sentry:** render relay.init.volumes on the relay pod ([#2349](https://github.com/sentry-kubernetes/charts/issues/2349)) ([c224364](https://github.com/sentry-kubernetes/charts/commit/c22436420eee83d6b77c69f6233f0e4a2a560480))",
+      "prerelease": false,
+      "publishedAt": "2026-12-09T18:54:45Z",
+      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.0.2",
+      "version": "sentry-v37.0.2"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-07-27T05:02:13Z",
       "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v33.1.0",
       "version": "sentry-v33.1.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 358626345,
-      "name": "sentry: v33.0.0",
-      "notes": "## [33.0.0](https://github.com/sentry-kubernetes/charts/compare/sentry-v32.3.0...sentry-v33.0.0) (2026-07-23)\n\n\n### ⚠ BREAKING CHANGES\n\n* upgrade sentry to v26.7.0 ([#2257](https://github.com/sentry-kubernetes/charts/issues/2257))\n\n### Features\n\n* charts/sentry: add maxPollIntervalMs for snuba eapItemsConsumer ([#2259](https://github.com/sentry-kubernetes/charts/issues/2259)) ([bdbbb72](https://github.com/sentry-kubernetes/charts/commit/bdbbb729cd3c1a2d8772605727c1a2b812ca5c72))\n* upgrade sentry to v26.7.0 ([#2257](https://github.com/sentry-kubernetes/charts/issues/2257)) ([4743524](https://github.com/sentry-kubernetes/charts/commit/47435240145991bf7c4d85df554c875cdad9619c))",
-      "prerelease": false,
-      "publishedAt": "2026-07-23T11:07:21Z",
-      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v33.0.0",
-      "version": "sentry-v33.0.0"
     }
   ],
   "schemaVersion": 1,
