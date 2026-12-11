@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-10T16:50:55.229Z",
+  "generatedAt": "2026-12-11T18:08:02.740Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 477304663,
+      "name": "sentry: v37.1.0",
+      "notes": "## [37.1.0](https://github.com/sentry-kubernetes/charts/compare/sentry-v37.0.2...sentry-v37.1.0) (2026-12-09)\n\n\n### Features\n\n* **sentry:** ship a console-only log4j2.yaml for Kafka 4.x ([#2351](https://github.com/sentry-kubernetes/charts/issues/2351)) ([a2f46d8](https://github.com/sentry-kubernetes/charts/commit/a2f46d8c668a682c8e1f852c03c7e04d25e46934))\n\n\n### Bug Fixes\n\n* **postgresql:** document externalPostgresql keys and scope sslMode to external server ([#2341](https://github.com/sentry-kubernetes/charts/issues/2341)) ([86fa67f](https://github.com/sentry-kubernetes/charts/commit/86fa67fa21f55d9e12192f05b267264f0fcb1e61))",
+      "prerelease": false,
+      "publishedAt": "2026-12-10T20:50:06Z",
+      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.1.0",
+      "version": "sentry-v37.1.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-08-10T06:51:20Z",
       "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v33.2.0",
       "version": "sentry-v33.2.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 360211248,
-      "name": "sentry: v33.1.0",
-      "notes": "## [33.1.0](https://github.com/sentry-kubernetes/charts/compare/sentry-v33.0.0...sentry-v33.1.0) (2026-07-26)\n\n\n### Features\n\n* upgrade sentry to v26.7.1 ([#2263](https://github.com/sentry-kubernetes/charts/issues/2263)) ([d02cfb5](https://github.com/sentry-kubernetes/charts/commit/d02cfb51bac385935082a0cc458cbe83bca8fd02))\n\n\n### Bug Fixes\n\n* use Recreate strategy for single-partition Kafka consumers ([#2258](https://github.com/sentry-kubernetes/charts/issues/2258)) ([c261d9f](https://github.com/sentry-kubernetes/charts/commit/c261d9fe5d6d12279a49a863b4e5265d387a2cae))",
-      "prerelease": false,
-      "publishedAt": "2026-07-27T05:02:13Z",
-      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v33.1.0",
-      "version": "sentry-v33.1.0"
     }
   ],
   "schemaVersion": 1,

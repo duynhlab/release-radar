@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:51:15.188Z",
+  "generatedAt": "2026-12-11T18:08:19.689Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -330,19 +330,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 475556285,
-        "name": "3.13.7 / 2026-12-09",
+        "id": 477911082,
+        "name": "3.17.0 / 2026-12-10",
         "prerelease": false,
-        "publishedAt": "2026-12-09T17:47:15Z",
-        "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.7",
-        "version": "v3.13.7"
+        "publishedAt": "2026-12-11T09:08:54Z",
+        "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0",
+        "version": "v3.17.0"
       },
       "name": "Prometheus",
       "previous": {
-        "publishedAt": "2026-12-03T09:50:22Z",
-        "version": "v3.13.6"
+        "publishedAt": "2026-12-09T17:47:15Z",
+        "version": "v3.13.7"
       },
-      "releaseCount": 17,
+      "releaseCount": 18,
       "repository": "prometheus/prometheus",
       "tags": [
         "metrics",
@@ -395,19 +395,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 457473018,
-        "name": "v0.166.0",
+        "id": 477614215,
+        "name": "v0.167.0",
         "prerelease": false,
-        "publishedAt": "2026-11-24T23:51:22Z",
-        "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.166.0",
-        "version": "v0.166.0"
+        "publishedAt": "2026-12-11T03:03:31Z",
+        "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0",
+        "version": "v0.167.0"
       },
       "name": "OpenTelemetry Collector",
       "previous": {
-        "publishedAt": "2026-11-07T05:02:43Z",
-        "version": "v0.165.0"
+        "publishedAt": "2026-11-24T23:51:22Z",
+        "version": "v0.166.0"
       },
-      "releaseCount": 15,
+      "releaseCount": 16,
       "repository": "open-telemetry/opentelemetry-collector-releases",
       "tags": [
         "metrics",
@@ -579,19 +579,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 460215731,
-        "name": "v1.52.3",
+        "id": 477681808,
+        "name": "v1.52.4",
         "prerelease": false,
-        "publishedAt": "2026-11-27T06:00:19Z",
-        "url": "https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.52.3",
-        "version": "v1.52.3"
+        "publishedAt": "2026-12-11T04:44:33Z",
+        "url": "https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.52.4",
+        "version": "v1.52.4"
       },
       "name": "VictoriaLogs",
       "previous": {
-        "publishedAt": "2026-11-27T03:45:06Z",
-        "version": "v1.55.0"
+        "publishedAt": "2026-12-11T03:26:39Z",
+        "version": "v1.56.0"
       },
-      "releaseCount": 17,
+      "releaseCount": 19,
       "repository": "VictoriaMetrics/VictoriaLogs",
       "tags": [
         "logs"
@@ -641,17 +641,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 473556472,
-        "name": "victoria-metrics-k8s-stack-0.100.1",
+        "id": 477722858,
+        "name": "victoria-metrics-k8s-stack-0.100.2",
         "prerelease": false,
-        "publishedAt": "2026-12-08T10:21:40Z",
-        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-k8s-stack-0.100.1",
-        "version": "victoria-metrics-k8s-stack-0.100.1"
+        "publishedAt": "2026-12-11T05:37:30Z",
+        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-k8s-stack-0.100.2",
+        "version": "victoria-metrics-k8s-stack-0.100.2"
       },
       "name": "VictoriaMetrics Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-08T09:51:36Z",
-        "version": "victoria-metrics-common-0.4.7"
+        "publishedAt": "2026-12-11T05:37:28Z",
+        "version": "victoria-logs-single-0.13.15"
       },
       "releaseCount": 20,
       "repository": "VictoriaMetrics/helm-charts",
@@ -1151,19 +1151,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 396781415,
-        "name": "v0.0.8",
+        "id": 477017841,
+        "name": "v0.0.9",
         "prerelease": false,
-        "publishedAt": "2026-09-25T17:09:10Z",
-        "url": "https://github.com/ClickHouse/clickhouse-operator/releases/tag/v0.0.8",
-        "version": "v0.0.8"
+        "publishedAt": "2026-12-10T17:24:32Z",
+        "url": "https://github.com/ClickHouse/clickhouse-operator/releases/tag/v0.0.9",
+        "version": "v0.0.9"
       },
       "name": "ClickHouse Operator",
       "previous": {
-        "publishedAt": "2026-07-20T17:10:35Z",
-        "version": "v0.0.7"
+        "publishedAt": "2026-09-25T17:09:10Z",
+        "version": "v0.0.8"
       },
-      "releaseCount": 8,
+      "releaseCount": 9,
       "repository": "ClickHouse/clickhouse-operator",
       "tags": [
         "clickhouse",
@@ -1183,19 +1183,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 456938241,
-        "name": "v0.6.1",
+        "id": 478107230,
+        "name": "v1.0.0",
         "prerelease": false,
-        "publishedAt": "2026-11-24T15:14:19Z",
-        "url": "https://github.com/ClickHouse/clickhousectl/releases/tag/v0.6.1",
-        "version": "v0.6.1"
+        "publishedAt": "2026-12-11T11:58:29Z",
+        "url": "https://github.com/ClickHouse/clickhousectl/releases/tag/v1.0.0",
+        "version": "v1.0.0"
       },
       "name": "clickhousectl",
       "previous": {
-        "publishedAt": "2026-11-19T17:47:14Z",
-        "version": "v0.6.0"
+        "publishedAt": "2026-11-24T15:14:19Z",
+        "version": "v0.6.1"
       },
-      "releaseCount": 14,
+      "releaseCount": 15,
       "repository": "ClickHouse/clickhousectl",
       "tags": [
         "clickhouse",
@@ -1618,19 +1618,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 414185695,
-        "name": "v1.7.0",
+        "id": 477086859,
+        "name": "v1.8.0",
         "prerelease": false,
-        "publishedAt": "2026-10-15T19:46:40Z",
-        "url": "https://github.com/grafana/k6-operator/releases/tag/v1.7.0",
-        "version": "v1.7.0"
+        "publishedAt": "2026-12-10T18:17:18Z",
+        "url": "https://github.com/grafana/k6-operator/releases/tag/v1.8.0",
+        "version": "v1.8.0"
       },
       "name": "k6 Operator",
       "previous": {
-        "publishedAt": "2026-08-18T09:51:46Z",
-        "version": "v1.6.0"
+        "publishedAt": "2026-10-15T19:46:40Z",
+        "version": "v1.7.0"
       },
-      "releaseCount": 12,
+      "releaseCount": 13,
       "repository": "grafana/k6-operator",
       "tags": [
         "testing",
@@ -1681,17 +1681,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 476114823,
-        "name": "alloy-1.16.1",
+        "id": 478639340,
+        "name": "cloudcost-exporter-1.1.21",
         "prerelease": false,
-        "publishedAt": "2026-12-10T03:06:16Z",
-        "url": "https://github.com/grafana/helm-charts/releases/tag/alloy-1.16.1",
-        "version": "alloy-1.16.1"
+        "publishedAt": "2026-12-11T18:05:42Z",
+        "url": "https://github.com/grafana/helm-charts/releases/tag/cloudcost-exporter-1.1.21",
+        "version": "cloudcost-exporter-1.1.21"
       },
       "name": "Grafana Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-09T09:41:49Z",
-        "version": "synthetic-monitoring-agent-2.0.3"
+        "publishedAt": "2026-12-10T22:34:52Z",
+        "version": "synthetic-monitoring-agent-2.0.4"
       },
       "releaseCount": 20,
       "repository": "grafana/helm-charts",
@@ -1712,17 +1712,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 476893909,
-        "name": "tempo-distributed-4.5.2",
+        "id": 477852065,
+        "name": "loki-22.0.1",
         "prerelease": false,
-        "publishedAt": "2026-12-10T15:32:09Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/tempo-distributed-4.5.2",
-        "version": "tempo-distributed-4.5.2"
+        "publishedAt": "2026-12-11T08:04:30Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.0.1",
+        "version": "loki-22.0.1"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-10T15:25:27Z",
-        "version": "tempo-vulture-0.17.2"
+        "publishedAt": "2026-12-11T01:11:34Z",
+        "version": "tempo-3.2.2"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
@@ -2173,17 +2173,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 475670155,
-        "name": "sentry: v37.0.2",
+        "id": 477304663,
+        "name": "sentry: v37.1.0",
         "prerelease": false,
-        "publishedAt": "2026-12-09T18:54:45Z",
-        "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.0.2",
-        "version": "sentry-v37.0.2"
+        "publishedAt": "2026-12-10T20:50:06Z",
+        "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.1.0",
+        "version": "sentry-v37.1.0"
       },
       "name": "Sentry Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-07T21:39:22Z",
-        "version": "sentry-v37.0.1"
+        "publishedAt": "2026-12-09T18:54:45Z",
+        "version": "sentry-v37.0.2"
       },
       "releaseCount": 20,
       "repository": "sentry-kubernetes/charts",
@@ -2704,17 +2704,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 467980870,
-        "name": "v0.1.67",
+        "id": 477147664,
+        "name": "v0.1.68",
         "prerelease": false,
-        "publishedAt": "2026-12-03T15:53:06Z",
-        "url": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.67",
-        "version": "v0.1.67"
+        "publishedAt": "2026-12-10T18:53:31Z",
+        "url": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.68",
+        "version": "v0.1.68"
       },
       "name": "PgDog",
       "previous": {
-        "publishedAt": "2026-11-19T21:13:03Z",
-        "version": "v0.1.66"
+        "publishedAt": "2026-12-03T15:53:06Z",
+        "version": "v0.1.67"
       },
       "releaseCount": 20,
       "repository": "pgdogdev/pgdog",

@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-25T11:15:51.008Z",
+  "generatedAt": "2026-12-11T18:07:25.141Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 477614215,
+      "name": "v0.167.0",
+      "notes": "Check the [v0.167.0 contrib changelog](https://github.com/open-telemetry/opentelemetry-collector-contrib/releases/tag/v0.167.0) and the [v0.167.0 core changelog](https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.167.0) for changelogs on specific components.\r\n\r\n## v0.167.0\r\n\r\n### 🛑 Breaking changes 🛑\r\n\r\n- `otelcol`: Remove the attributes processor, resource processor and span processor from the core distribution. (#1784)\r\n  These components have been superseded by the transform processor. Use it instead.\r\n  These components remain available in the contrib distribution and for custom distributions.\r\n  \r\n- `otelcol`: Remove the Jaeger receiver, Zipkin receiver and Zipkin exporter from the core distribution. (#1683)\r\n  These components remain available in the contrib distribution and for custom distributions.\r\n  \r\n\r\n### 💡 Enhancements 💡\r\n\r\n- `all`: Reduce the size of the generated schemas by minifying and removing duplication. (#1774)\r\n- `otelcol-contrib`: Upgrade go.opentelemetry.io/obi to v1.0.1 (#1790)\r\n\r\n\r\n## Changelog\r\n* 6b458ff43ed600e20b4583b65b3f1743927299b0 Update version to 0.167.0 (#1793)\r\n* 031bfdf33cc952d4c44b69341df49fd86dcaea8c Update OpenTelemetry Collector Components to v0.167.0 (#1790)",
+      "prerelease": false,
+      "publishedAt": "2026-12-11T03:03:31Z",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0",
+      "version": "v0.167.0"
+    },
     {
       "channel": "stable",
       "draft": false,

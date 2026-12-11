@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-10T16:50:43.215Z",
+  "generatedAt": "2026-12-11T18:07:52.752Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 478639340,
+      "name": "cloudcost-exporter-1.1.21",
+      "notes": "Cloud Cost Exporter exports cloud provider agnostic cost metrics to Prometheus.\n\nSource commit: https://github.com/grafana/cloudcost-exporter/commit/eb3b7bcfc6c2bd6cb4eb5ed2db1af93278d4c379\n\nTag on source: https://github.com/grafana/cloudcost-exporter/releases/tag/cloudcost-exporter-1.1.21",
+      "prerelease": false,
+      "publishedAt": "2026-12-11T18:05:42Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/cloudcost-exporter-1.1.21",
+      "version": "cloudcost-exporter-1.1.21"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 477413899,
+      "name": "synthetic-monitoring-agent-2.0.4",
+      "notes": "Grafana Synthetic Monitoring agent, to run private probes on Kubernetes.\n\nSource commit: https://github.com/grafana/synthetic-monitoring-agent/commit/2cc4f252ce515eded52ac14d5deaebbbd7d1f6bd\n\nTag on source: https://github.com/grafana/synthetic-monitoring-agent/releases/tag/synthetic-monitoring-agent-2.0.4",
+      "prerelease": false,
+      "publishedAt": "2026-12-10T22:34:52Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.4",
+      "version": "synthetic-monitoring-agent-2.0.4"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 477089118,
+      "name": "helm-k6-operator-4.8.0",
+      "notes": "A Helm chart to install the k6-operator\n\nSource commit: https://github.com/grafana/k6-operator/commit/02ec6f55013f71c59268f9837f76200eb086f899\n\nTag on source: https://github.com/grafana/k6-operator/releases/tag/helm-k6-operator-4.8.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-10T18:07:06Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/helm-k6-operator-4.8.0",
+      "version": "helm-k6-operator-4.8.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -187,39 +220,6 @@
       "publishedAt": "2026-11-20T21:49:33Z",
       "url": "https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.4.4",
       "version": "pyroscope-2.4.4"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 452444097,
-      "name": "synthetic-monitoring-agent-2.0.1",
-      "notes": "Grafana Synthetic Monitoring agent, to run private probes on Kubernetes.\n\nSource commit: https://github.com/grafana/synthetic-monitoring-agent/commit/0160ba54b92d3e9c439b9baae2abd4409b8be003\n\nTag on source: https://github.com/grafana/synthetic-monitoring-agent/releases/tag/synthetic-monitoring-agent-2.0.1",
-      "prerelease": false,
-      "publishedAt": "2026-11-20T08:38:40Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.1",
-      "version": "synthetic-monitoring-agent-2.0.1"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 451414866,
-      "name": "cloudcost-exporter-1.1.19",
-      "notes": "Cloud Cost Exporter exports cloud provider agnostic cost metrics to Prometheus.\n\nSource commit: https://github.com/grafana/cloudcost-exporter/commit/a1f348cf35a67cb6931902b281c1863ea68ecb6c\n\nTag on source: https://github.com/grafana/cloudcost-exporter/releases/tag/cloudcost-exporter-1.1.19",
-      "prerelease": false,
-      "publishedAt": "2026-11-19T13:54:04Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/cloudcost-exporter-1.1.19",
-      "version": "cloudcost-exporter-1.1.19"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 450743534,
-      "name": "helm-loki-7.7.0",
-      "notes": "Helm chart for Grafana Enterprise Logs supporting monolithic, simple scalable, and microservices modes.\n\nSource commit: https://github.com/grafana/loki/commit/bc819ef10b93a0c7ca51b12a2569edf85c352923\n\nTag on source: https://github.com/grafana/loki/releases/tag/helm-loki-7.7.0",
-      "prerelease": false,
-      "publishedAt": "2026-11-19T00:56:24Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/helm-loki-7.7.0",
-      "version": "helm-loki-7.7.0"
     }
   ],
   "schemaVersion": 1,

@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-03T16:33:38.099Z",
+  "generatedAt": "2026-12-11T18:08:14.401Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 477147664,
+      "name": "v0.1.68",
+      "notes": "## Bug fixes\r\n* Allow non-ASCII characters in user, database and session parameters @mdacach\r\n* Draining pools during shutdown should close connections immediately after check-in @levkk\r\n* Schema sync would incorrectly add our internal sharded sequence to sharding keys that are part of a compound primary key @levkk \r\n* Passthrough auth will now use standalone connection for checking password, not wait for a connection pool checkout timeout to expire @amcfague\r\n* Sharding tables configuration specifying `schema` would not be correctly picked up @levkk \r\n* Schema sync would skip foreign key integer to bigint conversion if the parent key was bigint @levkk \r\n* Cross-shard connections wouldn't catch `FATAL` errors sent by Postgres when the connection is being terminated by an admin command @meskill \r\n\r\n## Features\r\n- Add `SHOW CONNECTED_CLIENTS` admin command to show how many clients are connected without counting potentially thousands of entries in `SHOW CLIENTS` @levkk \r\n\r\n## Code quality\r\n* Run unit tests faster @meskill\r\n\r\n**Full Changelog**: https://github.com/pgdogdev/pgdog/compare/v0.1.67...v0.1.68",
+      "prerelease": false,
+      "publishedAt": "2026-12-10T18:53:31Z",
+      "url": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.68",
+      "version": "v0.1.68"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-07-16T21:52:34Z",
       "url": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.49",
       "version": "v0.1.49"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 351595003,
-      "name": "v0.1.48",
-      "notes": "## What's Changed\r\n* feat: manual connection pinning using `SET pgdog.pin TO true; -- false / RESET to unpin`; useful to temporarily use session-level features in transaction mode\r\n* feat: Hashicorp Vault static role credentials @larrywax\r\n* feat: per-database query parser setting\r\n* fix(sharding): correctly handle pipelined cross-shard queries @sgrif\r\n* fix(replication): better cancellation handling during replication streaming @meskill\r\n* fix: don't re-create connections when password changes, allowing for faster reloads\r\n* chore: normalize configs for nextest and rust integration tests @meskill \r\n* refactor: ported several functions to new, much faster parser @sgrif \r\n\r\n\r\n**Full Changelog**: https://github.com/pgdogdev/pgdog/compare/v0.1.47...v0.1.48",
-      "prerelease": false,
-      "publishedAt": "2026-07-09T14:49:04Z",
-      "url": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.48",
-      "version": "v0.1.48"
     }
   ],
   "schemaVersion": 1,
