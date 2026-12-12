@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T18:08:19.689Z",
+  "generatedAt": "2026-12-12T16:53:39.517Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -1712,17 +1712,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 477852065,
-        "name": "loki-22.0.1",
+        "id": 478652319,
+        "name": "tempo-distributed-4.5.3",
         "prerelease": false,
-        "publishedAt": "2026-12-11T08:04:30Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.0.1",
-        "version": "loki-22.0.1"
+        "publishedAt": "2026-12-11T18:16:45Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/tempo-distributed-4.5.3",
+        "version": "tempo-distributed-4.5.3"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-11T01:11:34Z",
-        "version": "tempo-3.2.2"
+        "publishedAt": "2026-12-11T18:11:58Z",
+        "version": "grafana-mcp-0.45.0"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
@@ -2173,17 +2173,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 477304663,
-        "name": "sentry: v37.1.0",
+        "id": 479482449,
+        "name": "sentry: v37.1.1",
         "prerelease": false,
-        "publishedAt": "2026-12-10T20:50:06Z",
-        "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.1.0",
-        "version": "sentry-v37.1.0"
+        "publishedAt": "2026-12-12T13:07:27Z",
+        "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.1.1",
+        "version": "sentry-v37.1.1"
       },
       "name": "Sentry Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-09T18:54:45Z",
-        "version": "sentry-v37.0.2"
+        "publishedAt": "2026-12-10T20:50:06Z",
+        "version": "sentry-v37.1.0"
       },
       "releaseCount": 20,
       "repository": "sentry-kubernetes/charts",

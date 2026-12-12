@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-11T18:08:02.740Z",
+  "generatedAt": "2026-12-12T16:53:25.503Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 479482449,
+      "name": "sentry: v37.1.1",
+      "notes": "## [37.1.1](https://github.com/sentry-kubernetes/charts/compare/sentry-v37.1.0...sentry-v37.1.1) (2026-12-12)\n\n\n### Bug Fixes\n\n* **sentry:** apply sentry.podSecurityContext to cleanerfs, db-init and user-create ([#2357](https://github.com/sentry-kubernetes/charts/issues/2357)) ([5ad5761](https://github.com/sentry-kubernetes/charts/commit/5ad576184ee14951b4ae53c0ed9638ce37ad687d))\n* **sentry:** keep sentry.web.customCA.item out of the custom-ca volume ([#2355](https://github.com/sentry-kubernetes/charts/issues/2355)) ([c88aef0](https://github.com/sentry-kubernetes/charts/commit/c88aef0da3b2a33c4cc0d09fb29a3c5ccfb9ce87))\n* **sentry:** render priorityClassName correctly for web and the attachments consumer ([#2354](https://github.com/sentry-kubernetes/charts/issues/2354)) ([e9f7200](https://github.com/sentry-kubernetes/charts/commit/e9f7200d5fe02da5ec66a9aabce16ed9cb8aa745))\n* **sentry:** skip sentry-vroom-pvc when vroom mounts its existingClaim ([#2356](https://github.com/sentry-kubernetes/charts/issues/2356)) ([a7d237e](https://github.com/sentry-kubernetes/charts/commit/a7d237e59e46c8ae01022eae3fbde012e1afab7e))",
+      "prerelease": false,
+      "publishedAt": "2026-12-12T13:07:27Z",
+      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.1.1",
+      "version": "sentry-v37.1.1"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-08-10T11:22:34Z",
       "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v33.3.0",
       "version": "sentry-v33.3.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 367729412,
-      "name": "sentry: v33.2.0",
-      "notes": "## [33.2.0](https://github.com/sentry-kubernetes/charts/compare/sentry-v33.1.0...sentry-v33.2.0) (2026-07-31)\n\n\n### Features\n\n* charts/sentry: add maxPollIntervalMs for snuba replacer ([#2266](https://github.com/sentry-kubernetes/charts/issues/2266)) ([52c48ca](https://github.com/sentry-kubernetes/charts/commit/52c48cae85bd150b04e89ca6517e1147e9e55aef))\n\n\n### Bug Fixes\n\n* charts/sentry: add missing taskworker topics to default provisioning list ([#2267](https://github.com/sentry-kubernetes/charts/issues/2267)) ([7c5113e](https://github.com/sentry-kubernetes/charts/commit/7c5113e77f0559b82d4b19e1470ae74625e8a59e))\n* extend Recreate/RollingUpdate strategy to remaining Kafka consumer deployments ([#2238](https://github.com/sentry-kubernetes/charts/issues/2238)) ([#2269](https://github.com/sentry-kubernetes/charts/issues/2269)) ([e37c168](https://github.com/sentry-kubernetes/charts/commit/e37c168c55051a480a0a13df906a8db8863f4fa3))",
-      "prerelease": false,
-      "publishedAt": "2026-08-10T06:51:20Z",
-      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v33.2.0",
-      "version": "sentry-v33.2.0"
     }
   ],
   "schemaVersion": 1,
