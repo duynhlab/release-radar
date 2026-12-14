@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-11T18:07:52.752Z",
+  "generatedAt": "2026-12-14T05:54:59.426Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 481111278,
+      "name": "rollout-operator-0.57.0",
+      "notes": "Grafana rollout-operator\n\n## What's Changed\n* [rollout-operator] update for v0.43.0 by @andyasp in https://github.com/grafana/helm-charts/pull/4255\n\n\n**Full Changelog**: https://github.com/grafana/helm-charts/compare/alloy-1.16.1...rollout-operator-0.57.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-14T04:32:37Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/rollout-operator-0.57.0",
+      "version": "rollout-operator-0.57.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-11-23T07:34:05Z",
       "url": "https://github.com/grafana/helm-charts/releases/tag/rollout-operator-0.55.0",
       "version": "rollout-operator-0.55.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 453211818,
-      "name": "pyroscope-2.4.4",
-      "notes": "A horizontally scalable, highly available, multi-tenant continuous profiling database.\n\nSource commit: https://github.com/grafana/pyroscope/commit/8f3e69acc5465f2ac9f8365a46df69c2e9fdb36d\n\nTag on source: https://github.com/grafana/pyroscope/releases/tag/pyroscope-2.4.4",
-      "prerelease": false,
-      "publishedAt": "2026-11-20T21:49:33Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.4.4",
-      "version": "pyroscope-2.4.4"
     }
   ],
   "schemaVersion": 1,

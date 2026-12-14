@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-24T01:40:44.802Z",
+  "generatedAt": "2026-12-14T05:55:05.661Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 480944345,
+      "name": "pg_duckdb v1.2.3",
+      "notes": "## DuckDB version: v2.0.1\r\n\r\n## What's Changed\r\n* Fix use-after-free in EXPLAIN by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1153\r\n* Fix tuple slots of DuckDB threads with exec state by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1154\r\n* Dispatch Postgres scans from the main thread by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1155\r\n* Preserve precision when deparsing NUMERIC constants by @NotHimmel in https://github.com/duckdb/pg_duckdb/pull/1162\r\n* Type quoted NUMERIC constants like DuckDB does by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1165\r\n* Preserve SQLSTATE in DuckDB planning errors by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1166\r\n* Destroy the DuckDB instance when its initialization fails by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1167\r\n* Handle cancel and termination while DuckDB executes a query by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1168\r\n* Divide integers with DuckDB's // operator by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1170\r\n* Use MarkGUCPrefixReserved for duckdb prefix by @saygoodbyye in https://github.com/duckdb/pg_duckdb/pull/1171\r\n* Cast DuckDB result columns to Postgres types by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1172\r\n* Handle VARCHAR and CHAR typmods by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1173\r\n* Handle TIMESTAMP typmods by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1174\r\n* Rename duckdb.json to duckdb.any_json by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1175\r\n* Foreign Tables for managing external data by @YuweiXiao in https://github.com/duckdb/pg_duckdb/pull/1176\r\n* Add duckdb.ieee_floating_point_ops, allow functions in LIKE patterns by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1177\r\n* Create the DuckDB instance before the timeouts in interrupt tests by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1178\r\n* Add duckdb.async_threads setting by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1181\r\n* Fix read past the end of a token in secret redaction by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1182\r\n* Fail cleanly when DuckDB is used without the extension by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1183\r\n* Don't change utility statements of cached plans by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1184\r\n* Use byte ordering for optional text join bounds by @ItsM0rty in https://github.com/duckdb/pg_duckdb/pull/1186\r\n* Send DataChunks from Postgres parallel workers in batches by @JelteF in https://github.com/duckdb/pg_duckdb/pull/1187\r\n* Fix COPY of DuckDB tables with empty search_path by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1185\r\n* Leave the lock wait queue when catching a Postgres error by @JelteF in https://github.com/duckdb/pg_duckdb/pull/1188\r\n* Don't run queued Postgres code for a query that already failed by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1189\r\n* Release v1.2.3 by @staticlibs in https://github.com/duckdb/pg_duckdb/pull/1190\r\n\r\n**Full Changelog**: https://github.com/duckdb/pg_duckdb/compare/v1.2.2...v1.2.3",
+      "prerelease": false,
+      "publishedAt": "2026-12-14T00:31:13Z",
+      "url": "https://github.com/duckdb/pg_duckdb/releases/tag/v1.2.3",
+      "version": "v1.2.3"
+    },
     {
       "channel": "stable",
       "draft": false,
