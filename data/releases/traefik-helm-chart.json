@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-10T16:50:12.111Z",
+  "generatedAt": "2026-12-14T17:22:06.052Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 481463389,
+      "name": "v43.3.0",
+      "notes": "# [v43.3.0](https://github.com/traefik/traefik-helm-chart/compare/v43.2.0...v43.3.0) (2026-12-14)\n\n## :rocket: Features\n\n- feat(core): ✨ support strictHTTPServersTransport #2167 by @darkweaver87\n- feat(serversTransport): ✨ support TLS options for HTTP and TCP servers transports #2168 by @darkweaver87\n- feat(deps): update traefik docker tag to v3.8.2 #2165 by @renovate-with-github-actions[bot]\n\n## :package: Others\n\n- chore(release): 🚀 publish 43.3.0 #2169 by @darkweaver87\n\n## 👌 Traefik version support\n\n* Traefik Proxy: v3.7.0 -> v3.8.2 (default)\n* Traefik Hub: v3.21.0 -> v3.21.15",
+      "prerelease": false,
+      "publishedAt": "2026-12-14T10:30:49Z",
+      "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v43.3.0",
+      "version": "v43.3.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-09-30T15:12:57Z",
       "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v41.6.1",
       "version": "v41.6.1"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 389964321,
-      "name": "v41.6.0",
-      "notes": "# [v41.6.0](https://github.com/traefik/traefik-helm-chart/compare/v41.5.0...v41.6.0) (2026-09-16)\n\n## :rocket: Features\n\n- feat(hub): support transparency logs #1999 by @darkweaver87\n\n## :bug: Bug fixes\n\n- fix: use kubeversion to determine PDB apiVersion #2001 by @Koronei\n\n## :package: Others\n\n- chore(deps): update github actions #2002 by @renovate-with-github-actions[bot]\n- chore(release): 🚀 publish 41.6.0 #2003 by @darkweaver87\n\n## 👌 Traefik version support\n\n* Traefik Proxy: v3.6.0 -> v3.7.13 (default)\n* Traefik Hub: v3.19.3 -> v3.20.13",
-      "prerelease": false,
-      "publishedAt": "2026-09-16T13:42:31Z",
-      "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v41.6.0",
-      "version": "v41.6.0"
     }
   ],
   "schemaVersion": 1,

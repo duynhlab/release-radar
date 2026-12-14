@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-12T16:53:17.627Z",
+  "generatedAt": "2026-12-14T17:22:33.472Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 481595986,
+      "name": "loki-22.1.0",
+      "notes": "Helm chart for Grafana Loki supporting monolithic, simple scalable, and microservices modes.\n\n## What's Changed\n* [loki] Update rollout-operator Docker tag to v0.57.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1098\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/loki-22.0.1...loki-22.1.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-14T12:18:32Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.1.0",
+      "version": "loki-22.1.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 481595195,
+      "name": "tempo-distributed-4.6.0",
+      "notes": "Grafana Tempo in MicroService mode\n\n## What's Changed\n* [tempo-distributed] Update rollout-operator Docker tag to v0.57.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1099\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/tempo-distributed-4.5.3...tempo-distributed-4.6.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-14T12:17:52Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/tempo-distributed-4.6.0",
+      "version": "tempo-distributed-4.6.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -198,28 +220,6 @@
       "publishedAt": "2026-12-08T13:50:57Z",
       "url": "https://github.com/grafana-community/helm-charts/releases/tag/synthetic-monitoring-agent-1.26.1",
       "version": "synthetic-monitoring-agent-1.26.1"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 473805120,
-      "name": "tempo-distributed-4.4.2",
-      "notes": "Grafana Tempo in MicroService mode\n\n## What's Changed\n* [tempo-distributed] Qualify memcached image repository in tempo by @cmitri-harris in https://github.com/grafana-community/helm-charts/pull/1072\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/tempo-distributed-4.4.1...tempo-distributed-4.4.2",
-      "prerelease": false,
-      "publishedAt": "2026-12-08T13:50:22Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/tempo-distributed-4.4.2",
-      "version": "tempo-distributed-4.4.2"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 469945226,
-      "name": "loki-21.6.6",
-      "notes": "Helm chart for Grafana Loki supporting monolithic, simple scalable, and microservices modes.\n\n## What's Changed\n* [loki] Update docker.io/library/memcached Docker tag to v1.6.46 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1067\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/loki-21.6.5...loki-21.6.6",
-      "prerelease": false,
-      "publishedAt": "2026-12-05T02:14:14Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-21.6.6",
-      "version": "loki-21.6.6"
     }
   ],
   "schemaVersion": 1,

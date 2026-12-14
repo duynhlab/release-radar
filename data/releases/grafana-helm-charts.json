@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-14T05:54:59.426Z",
+  "generatedAt": "2026-12-14T17:22:32.857Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 481940743,
+      "name": "alloy-operator-0.11.0",
+      "notes": "Grafana Alloy Operator, providing innovative ways for creating instances of Grafana Alloy.\n\nSource commit: https://github.com/grafana/alloy-operator/commit/2a42d1fdf411466fa6beb32be8866b7d29c53994\n\nTag on source: https://github.com/grafana/alloy-operator/releases/tag/alloy-operator-0.11.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-14T16:22:03Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/alloy-operator-0.11.0",
+      "version": "alloy-operator-0.11.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 481604164,
+      "name": "alloy-1.17.0",
+      "notes": "Grafana Alloy\n\nSource commit: https://github.com/grafana/alloy/commit/79c9f9a8a312938a5652662fea82b92b7e69f752\n\nTag on source: https://github.com/grafana/alloy/releases/tag/helm-chart/1.17.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-14T12:25:11Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/alloy-1.17.0",
+      "version": "alloy-1.17.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -198,28 +220,6 @@
       "publishedAt": "2026-11-24T01:06:36Z",
       "url": "https://github.com/grafana/helm-charts/releases/tag/rollout-operator-0.56.0",
       "version": "rollout-operator-0.56.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 455910884,
-      "name": "k8s-injection-controller-0.4.0",
-      "notes": "Kubernetes admission controller for Grafana Beyla SDK auto-instrumentation.\n\nSource commit: https://github.com/grafana/k8s-injection-controller/commit/9ff8ae6ec81c6b6333d3e8793e5181fcf39eebcb\n\nTag on source: https://github.com/grafana/k8s-injection-controller/releases/tag/k8s-injection-controller-0.4.0",
-      "prerelease": false,
-      "publishedAt": "2026-11-23T19:46:21Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/k8s-injection-controller-0.4.0",
-      "version": "k8s-injection-controller-0.4.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 455108842,
-      "name": "rollout-operator-0.55.0",
-      "notes": "Grafana rollout-operator\n\n## What's Changed\n* [rollout-operator] put the common labels on the pod template by @DrFaust92 in https://github.com/grafana/helm-charts/pull/4235\n\n\n**Full Changelog**: https://github.com/grafana/helm-charts/compare/beyla-1.16.19...rollout-operator-0.55.0",
-      "prerelease": false,
-      "publishedAt": "2026-11-23T07:34:05Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/rollout-operator-0.55.0",
-      "version": "rollout-operator-0.55.0"
     }
   ],
   "schemaVersion": 1,
