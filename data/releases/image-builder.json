@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-07T05:44:59.825Z",
+  "generatedAt": "2026-12-15T21:39:07.035Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 483211968,
+      "name": "93.0.0",
+      "notes": "## Changes with 93.0.0\n  - Add configurable rootfs size multiplier for bootc images (#2871)\n    - Author: Dana Orr, Reviewers: Achilleas Koutsou, Simon de Vlieger\n  - RISCV-64 support for CentOS and RHEL Installers (HMS-11275) (#2886)\n    - Author: Simon de Vlieger, Reviewers: Brian C. Lane\n  - Update osbuild dependency commit ID (#2875)\n    - Author: SchutzBot, Reviewers: Achilleas Koutsou\n  - Update snapshots to 20261214 (#2900)\n    - Author: SchutzBot, Reviewers: Achilleas Koutsou, Gianluca Zuccarelli, Sanne Raymaekers\n  - add support for boot-gcp command (HMS-11558) (#2784)\n    - Author: src-up, Reviewers: Achilleas Koutsou, Brian C. Lane, Sanne Raymaekers\n  - boot-gcp: add --user-data (#2882)\n    - Author: rrakesh-gomid, Reviewers: Loris Fauster, Simon de Vlieger\n  - boot-oci: add user-data support (#2885)\n    - Author: src-up, Reviewers: Achilleas Koutsou\n  - ci: run gobump in a privileged job container (HMS-11734) (#2898)\n    - Author: Florian Schüller, Reviewers: Achilleas Koutsou\n  - eln: explicitly include `fedora-eln-release` (#2894)\n    - Author: Simon de Vlieger, Reviewers: Loris Fauster\n  - fedora: identity for `everything-network-installer` (#2892)\n    - Author: Simon de Vlieger, Reviewers: Brian C. Lane\n  - image-builder: add OCI upload support (HMS-11557) (#2884)\n    - Author: src-up, Reviewers: Achilleas Koutsou\n  - image-installer: propagate localization settings to kickstart (HMS-11151) (#2808)\n    - Author: Sanne Raymaekers, Reviewers: Brian C. Lane\n  - internal/common: Cleanup legacy/unused code (#2887)\n    - Author: Anna Vítová, Reviewers: Achilleas Koutsou, Loris Fauster, Simon de Vlieger\n  - many: CentOS Stream 11 and RHEL 11.0 preparation (HMS-11661) (#2883)\n    - Author: Simon de Vlieger, Reviewers: Achilleas Koutsou\n  - many: ability to create initramfs (#2854)\n    - Author: Simon de Vlieger, Reviewers: Sanne Raymaekers\n  - rhel-10: add ami-nvidia-xz image type (HMS-11680) (#2869)\n    - Author: Loris Fauster, Reviewers: Achilleas Koutsou, Simon de Vlieger\n\n— Somewhere on the Internet, 2026-12-15",
+      "prerelease": false,
+      "publishedAt": "2026-12-15T12:44:02Z",
+      "url": "https://github.com/osbuild/image-builder/releases/tag/v93.0.0",
+      "version": "v93.0.0"
+    },
     {
       "channel": "stable",
       "draft": false,

@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-11T18:07:42.808Z",
+  "generatedAt": "2026-12-15T21:38:40.329Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 483496859,
+      "name": "v1.0.1",
+      "notes": "## What's Changed\n* build(deps): bump ecdsa to 0.17.1 (#1603) by @balanza in https://github.com/ClickHouse/clickhousectl/pull/1604\n* feat(cloud): name a new warehouse with `cloud clickhouse create --data-warehouse-name` by @juliavallina in https://github.com/ClickHouse/clickhousectl/pull/1605\n* feat(cloud): page org, role and snapshot lists with --limit, --cursor and --all by @balanza in https://github.com/ClickHouse/clickhousectl/pull/1539\n* chore: bump version to 1.0.1 by @balanza in https://github.com/ClickHouse/clickhousectl/pull/1622\n\n## New Contributors\n* @juliavallina made their first contribution in https://github.com/ClickHouse/clickhousectl/pull/1605\n\n**Full Changelog**: https://github.com/ClickHouse/clickhousectl/compare/v1.0.0...v1.0.1",
+      "prerelease": false,
+      "publishedAt": "2026-12-15T16:01:04Z",
+      "url": "https://github.com/ClickHouse/clickhousectl/releases/tag/v1.0.1",
+      "version": "v1.0.1"
+    },
     {
       "channel": "stable",
       "draft": false,
