@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-14T17:22:32.857Z",
+  "generatedAt": "2026-12-15T03:46:23.698Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 482531029,
+      "name": "k8s-monitoring-4.6.4",
+      "notes": "Capture all telemetry data from your Kubernetes cluster.\n\nSource commit: https://github.com/grafana/k8s-monitoring-helm/commit/c8e46a4c2384a1db2e6c314a0f6842b63894cb04\n\nTag on source: https://github.com/grafana/k8s-monitoring-helm/releases/tag/k8s-monitoring-4.6.4",
+      "prerelease": false,
+      "publishedAt": "2026-12-15T01:19:44Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/k8s-monitoring-4.6.4",
+      "version": "k8s-monitoring-4.6.4"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-11-24T23:31:59Z",
       "url": "https://github.com/grafana/helm-charts/releases/tag/k8s-monitoring-4.6.2",
       "version": "k8s-monitoring-4.6.2"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 456185106,
-      "name": "rollout-operator-0.56.0",
-      "notes": "Grafana rollout-operator\n\n## What's Changed\n* [rollout-operator] default to a restricted security context by @DrFaust92 in https://github.com/grafana/helm-charts/pull/4236\n\n\n**Full Changelog**: https://github.com/grafana/helm-charts/compare/k8s-injection-controller-0.4.0...rollout-operator-0.56.0",
-      "prerelease": false,
-      "publishedAt": "2026-11-24T01:06:36Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/rollout-operator-0.56.0",
-      "version": "rollout-operator-0.56.0"
     }
   ],
   "schemaVersion": 1,

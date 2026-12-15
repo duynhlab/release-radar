@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-01T04:41:45.651Z",
+  "generatedAt": "2026-12-15T03:46:19.096Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 482148924,
+      "name": "vector-0.64.0",
+      "notes": "Helm chart for Vector, a lightweight, ultra-fast tool for building observability pipelines",
+      "prerelease": false,
+      "publishedAt": "2026-12-14T19:01:09Z",
+      "url": "https://github.com/vectordotdev/helm-charts/releases/tag/vector-0.64.0",
+      "version": "vector-0.64.0"
+    },
     {
       "channel": "stable",
       "draft": false,
