@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:39:14.079Z",
+  "generatedAt": "2026-12-16T13:28:20.601Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -641,17 +641,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 483422164,
-        "name": "victoria-traces-mcp-0.3.0",
+        "id": 484422245,
+        "name": "victoria-metrics-anomaly-mcp-0.1.0",
         "prerelease": false,
-        "publishedAt": "2026-12-15T15:10:15Z",
-        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-traces-mcp-0.3.0",
-        "version": "victoria-traces-mcp-0.3.0"
+        "publishedAt": "2026-12-16T07:39:51Z",
+        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-anomaly-mcp-0.1.0",
+        "version": "victoria-metrics-anomaly-mcp-0.1.0"
       },
       "name": "VictoriaMetrics Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-15T15:10:12Z",
-        "version": "victoria-logs-mcp-0.3.0"
+        "publishedAt": "2026-12-15T15:10:15Z",
+        "version": "victoria-traces-mcp-0.3.0"
       },
       "releaseCount": 20,
       "repository": "VictoriaMetrics/helm-charts",
@@ -702,19 +702,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 446458070,
-        "name": "v2.21.1",
+        "id": 484586302,
+        "name": "v2.21.2",
         "prerelease": false,
-        "publishedAt": "2026-11-15T23:50:50Z",
-        "url": "https://github.com/kedacore/keda/releases/tag/v2.21.1",
-        "version": "v2.21.1"
+        "publishedAt": "2026-12-16T10:14:37Z",
+        "url": "https://github.com/kedacore/keda/releases/tag/v2.21.2",
+        "version": "v2.21.2"
       },
       "name": "KEDA",
       "previous": {
-        "publishedAt": "2026-09-23T16:20:41Z",
-        "version": "v2.21.0"
+        "publishedAt": "2026-11-15T23:50:50Z",
+        "version": "v2.21.1"
       },
-      "releaseCount": 13,
+      "releaseCount": 14,
       "repository": "kedacore/keda",
       "tags": [
         "kubernetes",
@@ -2610,19 +2610,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 473977001,
-        "name": "v3.0.1",
+        "id": 484546106,
+        "name": "v2.3.2",
         "prerelease": false,
-        "publishedAt": "2026-12-08T15:58:43Z",
-        "url": "https://github.com/enix/kube-image-keeper/releases/tag/v3.0.1",
-        "version": "v3.0.1"
+        "publishedAt": "2026-12-16T09:32:18Z",
+        "url": "https://github.com/enix/kube-image-keeper/releases/tag/v2.3.2",
+        "version": "v2.3.2"
       },
       "name": "kube-image-keeper",
       "previous": {
-        "publishedAt": "2026-11-17T18:52:58Z",
-        "version": "v3.0.0"
+        "publishedAt": "2026-12-08T15:58:43Z",
+        "version": "v3.0.1"
       },
-      "releaseCount": 2,
+      "releaseCount": 3,
       "repository": "enix/kube-image-keeper",
       "tags": [
         "kubernetes",
