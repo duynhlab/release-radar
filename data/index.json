@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:28:20.601Z",
+  "generatedAt": "2026-12-16T22:12:50.674Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -11,17 +11,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 474518068,
-        "name": "v1.35.12",
+        "id": 485107642,
+        "name": "v1.38.0",
         "prerelease": false,
-        "publishedAt": "2026-12-09T00:35:58Z",
-        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.12",
-        "version": "v1.35.12"
+        "publishedAt": "2026-12-16T16:26:03Z",
+        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0",
+        "version": "v1.38.0"
       },
       "name": "Kubernetes",
       "previous": {
-        "publishedAt": "2026-12-09T00:35:03Z",
-        "version": "v1.36.8"
+        "publishedAt": "2026-12-09T00:35:58Z",
+        "version": "v1.35.12"
       },
       "releaseCount": 20,
       "repository": "kubernetes/kubernetes",
@@ -641,17 +641,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 484422245,
-        "name": "victoria-metrics-anomaly-mcp-0.1.0",
+        "id": 485526395,
+        "name": "victoria-metrics-anomaly-mcp-0.1.1",
         "prerelease": false,
-        "publishedAt": "2026-12-16T07:39:51Z",
-        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-anomaly-mcp-0.1.0",
-        "version": "victoria-metrics-anomaly-mcp-0.1.0"
+        "publishedAt": "2026-12-16T22:07:49Z",
+        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-anomaly-mcp-0.1.1",
+        "version": "victoria-metrics-anomaly-mcp-0.1.1"
       },
       "name": "VictoriaMetrics Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-15T15:10:15Z",
-        "version": "victoria-traces-mcp-0.3.0"
+        "publishedAt": "2026-12-16T22:07:46Z",
+        "version": "victoria-metrics-anomaly-1.12.23"
       },
       "releaseCount": 20,
       "repository": "VictoriaMetrics/helm-charts",
@@ -2299,17 +2299,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 467908163,
-        "name": "2026.12.0",
+        "id": 485369357,
+        "name": "2026.12.1",
         "prerelease": false,
-        "publishedAt": "2026-12-03T15:00:24Z",
-        "url": "https://github.com/cloudflare/cloudflared/releases/tag/2026.12.0",
-        "version": "2026.12.0"
+        "publishedAt": "2026-12-16T19:46:03Z",
+        "url": "https://github.com/cloudflare/cloudflared/releases/tag/2026.12.1",
+        "version": "2026.12.1"
       },
       "name": "cloudflared",
       "previous": {
-        "publishedAt": "2026-11-23T13:10:20Z",
-        "version": "2026.11.2"
+        "publishedAt": "2026-12-03T15:00:24Z",
+        "version": "2026.12.0"
       },
       "releaseCount": 20,
       "repository": "cloudflare/cloudflared",
@@ -2501,17 +2501,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 447546201,
-        "name": "v1.57.2",
+        "id": 485359994,
+        "name": "v1.58.0",
         "prerelease": false,
-        "publishedAt": "2026-11-16T20:05:41Z",
-        "url": "https://github.com/anchore/syft/releases/tag/v1.57.2",
-        "version": "v1.57.2"
+        "publishedAt": "2026-12-16T19:39:57Z",
+        "url": "https://github.com/anchore/syft/releases/tag/v1.58.0",
+        "version": "v1.58.0"
       },
       "name": "Syft",
       "previous": {
-        "publishedAt": "2026-11-09T14:39:42Z",
-        "version": "v1.57.1"
+        "publishedAt": "2026-11-16T20:05:41Z",
+        "version": "v1.57.2"
       },
       "releaseCount": 20,
       "repository": "anchore/syft",

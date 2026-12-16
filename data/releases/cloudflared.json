@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-03T16:33:27.042Z",
+  "generatedAt": "2026-12-16T22:12:36.637Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 485369357,
+      "name": "2026.12.1",
+      "notes": "### SHA256 Checksums:\n```\ncloudflared-amd64.pkg: 76acb1c5a9bf90e86e04c7b49fc7a1879c3960a47a2e64ca226223f4e093c4c0\ncloudflared-arm64.pkg: 9d2d74dcdc90ff2aa2d55d06e6e0cd13c097c6bb1cc5c186765b23a0e8b8e2ed\ncloudflared-darwin-amd64.tgz: 74334170b013434334d5575d868b82006fed7a69ce8de14639382a6c4608b43e\ncloudflared-darwin-arm64.tgz: 872ccacd4f19360dd8a96f24b80bdae766ed7a8771cf3b8d69dbad864d6da079\ncloudflared-fips-linux-amd64: 88e234a2709e33b622b186d6a3cba0628721545a5b2ea9c7aa88a1156f27c57a\ncloudflared-fips-linux-amd64.deb: d6ca9c82b81280eb236ccf4b4d8d2a647f6acf1124a2d5db80c3e7992d376cdc\ncloudflared-fips-linux-x86_64.rpm: b30d59ed6ccfa0b4dbf892ebe1c929a02ec08ebf3d475691b4317264b47e381d\ncloudflared-linux-386: a711879d71ec90d60e6fa2b45bad9855292f14201372a1e0ed6d60cdbb23e5fa\ncloudflared-linux-386.deb: cfe358c4d0fdfb24dcb70215405363bd54d3deaecf37db50a2d4795322566bfd\ncloudflared-linux-386.rpm: 37c9938d49c9490baf747aacb2bdf780830b92bb01a9e72ae6be7d4d7bd60d61\ncloudflared-linux-aarch64.rpm: 46cf0a31e441728939e13667b656fa20ef359753ffc150233d6e2b6b8bf1c91d\ncloudflared-linux-amd64: 0b11d07d65a43a66da5f9a883a8defe8aa5da0d69b4cfcf461601cd32cbf7657\ncloudflared-linux-amd64.deb: cccb00ab64ad6363f43acad755f37a167dd4942e7fe51de6e9d35f2d1afa1be0\ncloudflared-linux-arm: 9abbc69b4a2474653c057f92f03ab2cb02e026ceb85231cba2461877290225e1\ncloudflared-linux-arm.deb: 8300f9916d5661c50e1f817d797aef2c94077a8ff331b4346f65f65932e25c19\ncloudflared-linux-arm.rpm: 04c28f451f7470852270f4b10633e19bdec976a249d99b7d33561e14a6049f2b\ncloudflared-linux-arm64: b577984c074b37547753266775915340caf31b43893d26f62093bec172b89ae9\ncloudflared-linux-arm64.deb: 12eb7da7d26b901eb3034352b0d13a70368dabf85fdce53373d26e008d49dd05\ncloudflared-linux-armhf: c9d42486f30350fe2ab6317438315f5316478c97e6369d9bae80bfa23f7c1c42\ncloudflared-linux-armhf.deb: 77c6d8fff405a36aa457be0bd858b096c45b5ba96495c65c38ec82283fa87bb2\ncloudflared-linux-armhf.rpm: 87740ea874f06cfcbb0f26306ba135ae67a2c3dda12d05a155a390b630ee4d23\ncloudflared-linux-x86_64.rpm: 0d7e78f67e45442d63ce4d4589799b2e57e1802a12c5024a284bdc6ee0f80730\ncloudflared-windows-386.exe: a0ced322915f9daf6ec94d17c0873ee1b50a02a1f5a78768231bb0fdf7e0e34e\ncloudflared-windows-386.msi: 293b56d2aa2f34fb92f1bf82cd7d2f8a5a892764d1c79fccd35ef3f65d7ad3c9\ncloudflared-windows-amd64.exe: a2d069c637a199e208a83fc38247ae7cccd128d90d2335ed74f31224cb83db3b\ncloudflared-windows-amd64.msi: c41c317b8f1d88feb365ebefcc459a72cbd1e8e485e082b2a91e76ff2e1c6665\n```",
+      "prerelease": false,
+      "publishedAt": "2026-12-16T19:46:03Z",
+      "url": "https://github.com/cloudflare/cloudflared/releases/tag/2026.12.1",
+      "version": "2026.12.1"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-08-13T15:52:41Z",
       "url": "https://github.com/cloudflare/cloudflared/releases/tag/2026.8.1",
       "version": "2026.8.1"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 369818643,
-      "name": "2026.8.0",
-      "notes": "> [!WARNING]\r\n> Known issue: This release strips trailing slashes from requests sent to HTTP origins, which can cause redirect loops for applications that require canonical trailing-slash URLs, such as WordPress. Do not use this version; upgrade to [2026.8.2](https://github.com/cloudflare/cloudflared/releases/tag/2026.8.2) or later. See https://github.com/cloudflare/cloudflared/issues/1717.\r\n\r\n### SHA256 Checksums:\r\n```\r\ncloudflared-amd64.pkg: d7e11466bacadb0a082d792d2d24f276ed33d012e1975282bab945729df15892\r\ncloudflared-arm64.pkg: d00a471abaa65d1425a8696a8f4a9b6bce11afee9c6679fd86a825990d09f910\r\ncloudflared-darwin-amd64.tgz: 8719803e89e2cbec3196a285abdc3f9fa5d5aac916d5890fd6b252470a584092\r\ncloudflared-darwin-arm64.tgz: 145790f4f8a6413f69ce08800c401bc15a2a18afcc3b5ffea0a861623566c0a9\r\ncloudflared-fips-linux-amd64: ecebd9fba5a2ebfb05de740bab2d78f734f23c6641d244948eabd97d7dd31623\r\ncloudflared-fips-linux-amd64.deb: 9c28c2d5ef3801353374fe7798a4accdc6872dd28d5900f410dd0d03a286747d\r\ncloudflared-fips-linux-x86_64.rpm: 4de81d3aed2e3807cc41d514038f9c2fd9882a8b1b9311aa2f4e390ebb08b02b\r\ncloudflared-linux-386: 2e156c495fa7e1badbdf99cf0a91825453cb8bcb47d773572f466ce1d6114b5b\r\ncloudflared-linux-386.deb: 20707c2a6a69747d5ad467fdf8175b8e9bffc2e912571c1dbb7f10fce5476272\r\ncloudflared-linux-386.rpm: bb881d9dfea1a1bbd1ff72987ccebf25f54afb858820f88c0c98bca7ad41e43a\r\ncloudflared-linux-aarch64.rpm: ae718ca4b79b94a03891b130bc91fdead991462cf9e7c67cf3a1a4899d45bfc3\r\ncloudflared-linux-amd64: 14ecae0dd17ba74f8055e22b8f5b5acc3cbb5a9c3be4e7d6507fe1c4eadaea95\r\ncloudflared-linux-amd64.deb: 81b5cd625beae2b64e025073402a69c0e8571aeda45a1f4726e33adab3e5824d\r\ncloudflared-linux-arm: e5853ce169323c10be2fff3fc810e860ead5ab8ee36b8b77268e6c6fbc9ba738\r\ncloudflared-linux-arm.deb: fb88281753b5ff40f39098d6477771e6c3b60f3ed06afa82faabeb5e7e9e32b4\r\ncloudflared-linux-arm.rpm: 6539ff302af568aa13ed4eacac1c9e736e0dbb40b7f64557b62f133092ed4890\r\ncloudflared-linux-arm64: d2b49df8dbb3a36e743ce00b091c180e0942a0b67487257c573a631db001796c\r\ncloudflared-linux-arm64.deb: d84438ebce2badd4662dd92099769ca07b7b4337ab29cbeef65e621e9ef2de33\r\ncloudflared-linux-armhf: e730601634b2428f19cb4eb20256585321fc2791824038f629146b1556d8ee67\r\ncloudflared-linux-armhf.deb: 32131fadf4a339eeed50b4d491485c8048cac52bd1b3832027d949b9f3c080b1\r\ncloudflared-linux-armhf.rpm: a3452299221ddad31219f6f083e7ac09716e15322af6631e60bf8b76f69be2b7\r\ncloudflared-linux-x86_64.rpm: 31092f77696b077e99861d6a12ef098c913d773788f4560192d48804cc8234c8\r\ncloudflared-windows-386.exe: 988c01bab27e824285573306a92af7b47600854e96e1140ba78077a267c18e53\r\ncloudflared-windows-386.msi: c5411ca092702b963fbdcb8aa73c480ec5be2dce5830d2508c7f2fb4fdd513e1\r\ncloudflared-windows-amd64.exe: 82781b3ba8cb66c0f8fbc7d34974bc4bd8eb1fcc76f27badb97eb4cc7060f5ad\r\ncloudflared-windows-amd64.msi: e4666555e36a40f40231de0f577444a44969169956fbcb7e652d38e6418dd9a2\r\n```",
-      "prerelease": false,
-      "publishedAt": "2026-08-13T10:05:08Z",
-      "url": "https://github.com/cloudflare/cloudflared/releases/tag/2026.8.0",
-      "version": "2026.8.0"
     }
   ],
   "schemaVersion": 1,

@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-09T00:41:33.977Z",
+  "generatedAt": "2026-12-16T22:11:46.318Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 485107642,
+      "name": "v1.38.0",
+      "notes": "See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-announce). Additional binary downloads are linked in the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.38.md).\n\nSee the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.38.md) for more details.",
+      "prerelease": false,
+      "publishedAt": "2026-12-16T16:26:03Z",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0",
+      "version": "v1.38.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-07-23T00:35:52Z",
       "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.36.3",
       "version": "v1.36.3"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 358358619,
-      "name": "v1.35.7",
-      "notes": "See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-announce). Additional binary downloads are linked in the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.35.md).\n\nSee the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.35.md) for more details.",
-      "prerelease": false,
-      "publishedAt": "2026-07-22T22:28:35Z",
-      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.7",
-      "version": "v1.35.7"
     }
   ],
   "schemaVersion": 1,
