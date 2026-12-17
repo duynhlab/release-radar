@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-03T16:33:31.335Z",
+  "generatedAt": "2026-12-17T19:00:39.697Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 486746755,
+      "name": "v3.1.7",
+      "notes": "The main goal of this release is to support ECDSA P-384 keys, so that future versions of Sigstore's public good instance infrastructure can move to those keys.\r\n\r\nSee below for a list of the ECDSA P-384 support, along with other features.\r\n\r\n## Changelog\r\n* b885999ed48e497e2d8992e9bb89a3b69eedf687 Update sigstore-go to v1.4.2 for ECDSA P-384 support (#5323)\r\n* 811786eae9a7c8b273496b6d14ea31ca7309186c Support ECDSA P-384 in legacy VerifySET (#5324)\r\n* 45533eacee92401b101f6e196ad0d1bdd8e3d567 Backporting pkcs11 ECDSA P-384 to release-3.1 (#5327)\r\n* 29d31b0d6847bb287ecb216fe984aeffb72c5a62 Backport Azure credential helper fix to 3.1\r\n* aa37fb51f5eb5a04426270218d5919062b38b04c [release-3.1] Add --rekor-threshold and --timestamp-threshold verify flags (#5230)\r\n\r\n### Thanks to all contributors!",
+      "prerelease": false,
+      "publishedAt": "2026-12-17T18:32:50Z",
+      "url": "https://github.com/sigstore/cosign/releases/tag/v3.1.7",
+      "version": "v3.1.7"
+    },
     {
       "channel": "stable",
       "draft": false,

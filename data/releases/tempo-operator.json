@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-07T16:00:17.004Z",
+  "generatedAt": "2026-12-17T19:00:13.670Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 486670981,
+      "name": "Release v0.25.0",
+      "notes": "### 🛑 Breaking changes 🛑\n\n- `operator`: The Tempo Operator repository moved from `grafana/tempo-operator` to `grafana-community/tempo-operator`. (#1721)\n  New container images will be published under `ghcr.io/grafana-community/tempo-operator`. Previously published images are available at their original location.\n  If you pin the operator's `main` image, update the reference to `ghcr.io/grafana-community/tempo-operator/tempo-operator:main`.\n  If you import the Go module, update your imports to `github.com/grafana-community/tempo-operator`.\n  \n\n### 🚩 Deprecations 🚩\n\n- `operator`: Deprecate the `tempo.tlsCurvePreferences` feature gate. Curve preferences of the TLS profile are now always applied to Tempo HTTP/gRPC servers. (#1782)\n  The feature gate and the `featureGates.tempo.tlsCurvePreferences` config setting are ignored\n  and will be removed in a future release.\n  \n\n### 💡 Enhancements 💡\n\n- `tempostack, tempomonolithic`: Scope the cloud permissions requested in the token-cco credential mode to the bucket of the Tempo instance (#1783)\n  The CredentialsRequest created in the `token-cco` credential mode requested S3 permissions on\n  `arn:<partition>:s3:*:*:*`, i.e. on every bucket of the AWS account. It now requests them on the\n  bucket of the Tempo instance only, which is read from the storage secret.\n  \n  As a consequence the CredentialsRequest is created after the storage configuration of the\n  instance has been resolved and validated, instead of before.\n  \n  The requested policy now matches the minimal permissions documented by Tempo:\n  `s3:GetObjectTagging` and `s3:PutObjectTagging` were added to the set of actions.\n  \n  The `bucket` field of the storage secret of the `token` and `token-cco` credential modes is now\n  validated against the S3 bucket naming rules, so that it cannot widen the requested permissions\n  beyond the bucket of the instance. The `static` credential mode is unaffected, it is also used\n  with S3 compatible storage which does not necessarily follow those rules.\n  \n- `tempostack, tempomonolithic`: Update Tempo to 2.10.11 (#6080)\n\n### 🧰 Bug fixes 🧰\n\n- `tempostack, tempomonolithic`: Require permission to create GrafanaDatasources to enable the Grafana data source (#1786)\n  When the Grafana data source is enabled, the operator creates a `GrafanaDatasource` on behalf of the\n  user. The validating webhook now rejects the `TempoStack` or `TempoMonolithic` unless the user\n  creating or modifying it may create `GrafanaDatasources` in that namespace themselves.\n  \n- `tempostack, tempomonolithic`: Require permission to create CredentialsRequests to select the token-cco credential mode (#1785)\n  In the `token-cco` credential mode the operator creates a `CredentialsRequest` on behalf of the\n  user, which makes the cloud-credential-operator provision cloud credentials into the namespace of\n  the instance. The validating webhook now rejects the `TempoStack` or `TempoMonolithic` unless the\n  user creating or modifying it may create `CredentialsRequests` in that namespace themselves.\n  \n\n### Components\n- Tempo: [v2.10.11](https://github.com/grafana/tempo/releases/tag/v2.10.11)\n\n### Support\nThis release supports Kubernetes 1.25 to 1.37.",
+      "prerelease": false,
+      "publishedAt": "2026-12-17T16:26:11Z",
+      "url": "https://github.com/grafana-community/tempo-operator/releases/tag/v0.25.0",
+      "version": "v0.25.0"
+    },
     {
       "channel": "stable",
       "draft": false,

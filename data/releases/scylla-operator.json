@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-03T20:30:56.512Z",
+  "generatedAt": "2026-12-17T19:00:26.636Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 486667526,
+      "name": "v1.24.0",
+      "notes": "## Docker Image\n\n```\ndocker.io/scylladb/scylla-operator:1.24.0\n```\n\n## Changelog\n\nhttps://github.com/scylladb/scylla-operator/blob/master/CHANGELOG.md#1240",
+      "prerelease": false,
+      "publishedAt": "2026-12-17T16:23:54Z",
+      "url": "https://github.com/scylladb/scylla-operator/releases/tag/v1.24.0",
+      "version": "v1.24.0"
+    },
     {
       "channel": "stable",
       "draft": false,
