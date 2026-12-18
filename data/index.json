@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:13:11.669Z",
+  "generatedAt": "2026-12-18T09:09:49.643Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -1004,6 +1004,37 @@
         "kubernetes",
         "policy",
         "opa"
+      ]
+    },
+    {
+      "category": "security",
+      "description": "OPA-based external authorization plugin for Envoy Proxy",
+      "documentation": "https://github.com/open-policy-agent/opa-envoy-plugin#readme",
+      "homepage": "https://github.com/open-policy-agent/opa-envoy-plugin",
+      "id": "opa-envoy-plugin",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 486735961,
+        "name": "v1.23.3-envoy",
+        "prerelease": false,
+        "publishedAt": "2026-12-17T17:13:32Z",
+        "url": "https://github.com/open-policy-agent/opa-envoy-plugin/releases/tag/v1.23.3-envoy",
+        "version": "v1.23.3-envoy"
+      },
+      "name": "OPA Envoy Plugin",
+      "previous": {
+        "publishedAt": "2026-12-02T12:48:28Z",
+        "version": "v1.23.0-envoy-1"
+      },
+      "releaseCount": 10,
+      "repository": "open-policy-agent/opa-envoy-plugin",
+      "tags": [
+        "opa",
+        "policy",
+        "envoy",
+        "proxy",
+        "authorization"
       ]
     },
     {
