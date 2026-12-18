@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-09T00:42:00.308Z",
+  "generatedAt": "2026-12-18T08:12:34.765Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 487209157,
+      "name": "temporal-1.10.0",
+      "notes": "Temporal is a distributed, scalable, durable, and highly available orchestration engine to execute asynchronous long-running business logic in a scalable and resilient way.",
+      "prerelease": false,
+      "publishedAt": "2026-12-18T00:17:16Z",
+      "url": "https://github.com/temporalio/helm-charts/releases/tag/temporal-1.10.0",
+      "version": "temporal-1.10.0"
+    },
     {
       "channel": "stable",
       "draft": false,

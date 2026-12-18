@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:00:51.495Z",
+  "generatedAt": "2026-12-18T08:13:11.669Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -1085,19 +1085,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 473198320,
-        "name": "temporal-1.9.0",
+        "id": 487209157,
+        "name": "temporal-1.10.0",
         "prerelease": false,
-        "publishedAt": "2026-12-08T03:31:51Z",
-        "url": "https://github.com/temporalio/helm-charts/releases/tag/temporal-1.9.0",
-        "version": "temporal-1.9.0"
+        "publishedAt": "2026-12-18T00:17:16Z",
+        "url": "https://github.com/temporalio/helm-charts/releases/tag/temporal-1.10.0",
+        "version": "temporal-1.10.0"
       },
       "name": "Temporal Helm Charts",
       "previous": {
-        "publishedAt": "2026-11-03T18:00:29Z",
-        "version": "temporal-1.8.0"
+        "publishedAt": "2026-12-08T03:31:51Z",
+        "version": "temporal-1.9.0"
       },
-      "releaseCount": 11,
+      "releaseCount": 12,
       "repository": "temporalio/helm-charts",
       "tags": [
         "workflow",
@@ -1492,17 +1492,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 451859860,
-        "name": "openbao-0.30.8",
+        "id": 487091127,
+        "name": "openbao-0.30.9",
         "prerelease": false,
-        "publishedAt": "2026-11-19T19:57:39Z",
-        "url": "https://github.com/openbao/openbao-helm/releases/tag/openbao-0.30.8",
-        "version": "openbao-0.30.8"
+        "publishedAt": "2026-12-17T22:03:11Z",
+        "url": "https://github.com/openbao/openbao-helm/releases/tag/openbao-0.30.9",
+        "version": "openbao-0.30.9"
       },
       "name": "OpenBao Helm Chart",
       "previous": {
-        "publishedAt": "2026-11-06T06:36:48Z",
-        "version": "openbao-0.30.7"
+        "publishedAt": "2026-11-19T19:57:39Z",
+        "version": "openbao-0.30.8"
       },
       "releaseCount": 20,
       "repository": "openbao/openbao-helm",
@@ -1803,17 +1803,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 466303610,
-        "name": "v4.25.0",
+        "id": 487367397,
+        "name": "v4.26.0",
         "prerelease": false,
-        "publishedAt": "2026-12-02T12:52:54Z",
-        "url": "https://github.com/grafana/clickhouse-datasource/releases/tag/v4.25.0",
-        "version": "v4.25.0"
+        "publishedAt": "2026-12-18T03:52:08Z",
+        "url": "https://github.com/grafana/clickhouse-datasource/releases/tag/v4.26.0",
+        "version": "v4.26.0"
       },
       "name": "ClickHouse Datasource",
       "previous": {
-        "publishedAt": "2026-11-24T17:36:39Z",
-        "version": "v4.24.0"
+        "publishedAt": "2026-12-02T12:52:54Z",
+        "version": "v4.25.0"
       },
       "releaseCount": 20,
       "repository": "grafana/clickhouse-datasource",
@@ -2704,17 +2704,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 477147664,
-        "name": "v0.1.68",
+        "id": 487277757,
+        "name": "v0.1.69",
         "prerelease": false,
-        "publishedAt": "2026-12-10T18:53:31Z",
-        "url": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.68",
-        "version": "v0.1.68"
+        "publishedAt": "2026-12-18T01:49:49Z",
+        "url": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.69",
+        "version": "v0.1.69"
       },
       "name": "PgDog",
       "previous": {
-        "publishedAt": "2026-12-03T15:53:06Z",
-        "version": "v0.1.67"
+        "publishedAt": "2026-12-10T18:53:31Z",
+        "version": "v0.1.68"
       },
       "releaseCount": 20,
       "repository": "pgdogdev/pgdog",
@@ -2860,19 +2860,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 461070617,
-        "name": "runc v1.6.0 -- \"All's well that ends well.\"",
+        "id": 487418418,
+        "name": "runc v1.6.1 -- \"I took the wrong road that led to the wrong tendencies.\"",
         "prerelease": false,
-        "publishedAt": "2026-11-27T21:17:46Z",
-        "url": "https://github.com/opencontainers/runc/releases/tag/v1.6.0",
-        "version": "v1.6.0"
+        "publishedAt": "2026-12-18T06:46:04Z",
+        "url": "https://github.com/opencontainers/runc/releases/tag/v1.6.1",
+        "version": "v1.6.1"
       },
       "name": "runc",
       "previous": {
-        "publishedAt": "2026-11-12T09:30:30Z",
-        "version": "v1.5.3"
+        "publishedAt": "2026-12-18T06:46:02Z",
+        "version": "v1.5.4"
       },
-      "releaseCount": 7,
+      "releaseCount": 10,
       "repository": "opencontainers/runc",
       "tags": [
         "containers",
@@ -2914,19 +2914,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 480704388,
-        "name": "2.8.4",
+        "id": 486964746,
+        "name": "2.8.5",
         "prerelease": false,
-        "publishedAt": "2026-12-14T03:03:01Z",
-        "url": "https://github.com/Altinity/clickhouse-backup/releases/tag/v2.8.4",
-        "version": "v2.8.4"
+        "publishedAt": "2026-12-18T02:45:11Z",
+        "url": "https://github.com/Altinity/clickhouse-backup/releases/tag/v2.8.5",
+        "version": "v2.8.5"
       },
       "name": "clickhouse-backup",
       "previous": {
-        "publishedAt": "2026-10-30T16:32:26Z",
-        "version": "v2.8.3"
+        "publishedAt": "2026-12-14T03:03:01Z",
+        "version": "v2.8.4"
       },
-      "releaseCount": 11,
+      "releaseCount": 12,
       "repository": "Altinity/clickhouse-backup",
       "tags": [
         "clickhouse",
