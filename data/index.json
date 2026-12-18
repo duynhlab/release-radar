@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:09:49.643Z",
+  "generatedAt": "2026-12-18T18:53:29.317Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -1681,17 +1681,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 475342139,
-        "name": "v2.7.0",
+        "id": 487949322,
+        "name": "v2.10.0",
         "prerelease": false,
-        "publishedAt": "2026-12-09T15:01:02Z",
-        "url": "https://github.com/grafana/mcp-grafana/releases/tag/v2.7.0",
-        "version": "v2.7.0"
+        "publishedAt": "2026-12-18T13:53:10Z",
+        "url": "https://github.com/grafana/mcp-grafana/releases/tag/v2.10.0",
+        "version": "v2.10.0"
       },
       "name": "Grafana MCP Server",
       "previous": {
-        "publishedAt": "2026-12-08T14:52:09Z",
-        "version": "v2.6.0"
+        "publishedAt": "2026-12-18T10:55:57Z",
+        "version": "v2.9.0"
       },
       "releaseCount": 20,
       "repository": "grafana/mcp-grafana",
@@ -1743,17 +1743,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 486873714,
-        "name": "loki-22.4.0",
+        "id": 488298562,
+        "name": "grafana-mcp-0.47.0",
         "prerelease": false,
-        "publishedAt": "2026-12-17T18:57:37Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.4.0",
-        "version": "loki-22.4.0"
+        "publishedAt": "2026-12-18T18:17:45Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-mcp-0.47.0",
+        "version": "grafana-mcp-0.47.0"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-17T18:49:39Z",
-        "version": "grafana-15.4.0"
+        "publishedAt": "2026-12-18T18:11:06Z",
+        "version": "tempo-distributed-4.6.3"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
