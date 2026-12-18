@@ -565,6 +565,24 @@ tools:
       includePrerelease: false
       tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
 
+  - id: opa-envoy-plugin
+    name: OPA Envoy Plugin
+    category: security
+    repository: open-policy-agent/opa-envoy-plugin
+    description: OPA-based external authorization plugin for Envoy Proxy
+    homepage: https://github.com/open-policy-agent/opa-envoy-plugin
+    documentation: https://github.com/open-policy-agent/opa-envoy-plugin#readme
+    tags:
+      - opa
+      - policy
+      - envoy
+      - proxy
+      - authorization
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+(-envoy)?(-\\d+)?$"
+
   - id: flux-operator
     name: Flux Operator
     category: gitops
