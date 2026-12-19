@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:53:29.317Z",
+  "generatedAt": "2026-12-19T07:53:02.238Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -814,19 +814,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 428217969,
-        "name": "v1.7.0",
+        "id": 488394452,
+        "name": "v1.7.1",
         "prerelease": false,
-        "publishedAt": "2026-10-29T18:19:26Z",
-        "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.0",
-        "version": "v1.7.0"
+        "publishedAt": "2026-12-18T19:49:23Z",
+        "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.1",
+        "version": "v1.7.1"
       },
       "name": "Gateway API",
       "previous": {
-        "publishedAt": "2026-10-06T20:35:29Z",
-        "version": "v1.6.3"
+        "publishedAt": "2026-10-29T18:19:26Z",
+        "version": "v1.7.0"
       },
-      "releaseCount": 7,
+      "releaseCount": 8,
       "repository": "kubernetes-sigs/gateway-api",
       "tags": [
         "kubernetes",
@@ -1743,17 +1743,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 488298562,
-        "name": "grafana-mcp-0.47.0",
+        "id": 488719312,
+        "name": "loki-22.6.0",
         "prerelease": false,
-        "publishedAt": "2026-12-18T18:17:45Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-mcp-0.47.0",
-        "version": "grafana-mcp-0.47.0"
+        "publishedAt": "2026-12-19T02:50:50Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.6.0",
+        "version": "loki-22.6.0"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-18T18:11:06Z",
-        "version": "tempo-distributed-4.6.3"
+        "publishedAt": "2026-12-18T18:17:45Z",
+        "version": "grafana-mcp-0.47.0"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
@@ -2858,19 +2858,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 457222783,
-        "name": "v1.14.0",
+        "id": 488433024,
+        "name": "v1.14.1",
         "prerelease": false,
-        "publishedAt": "2026-11-24T19:17:13Z",
-        "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.14.0",
-        "version": "v1.14.0"
+        "publishedAt": "2026-12-18T20:24:05Z",
+        "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.14.1",
+        "version": "v1.14.1"
       },
       "name": "AWS PCA Issuer",
       "previous": {
-        "publishedAt": "2026-11-24T14:23:58Z",
-        "version": "v1.13.0"
+        "publishedAt": "2026-11-24T19:17:13Z",
+        "version": "v1.14.0"
       },
-      "releaseCount": 10,
+      "releaseCount": 11,
       "repository": "cert-manager/aws-privateca-issuer",
       "tags": [
         "certificates",

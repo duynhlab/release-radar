@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-10-29T19:37:38.217Z",
+  "generatedAt": "2026-12-19T07:52:24.553Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 488394452,
+      "name": "v1.7.1",
+      "notes": "## What's Changed\r\n* [release-1.7] fix: typo in BackendTLSPolicy conformance test by @k8s-infra-cherrypick-robot in https://github.com/kubernetes-sigs/gateway-api/pull/5477\r\n* fix: backport ExternalAuth security fixes to release-1.7 by @ericdbishop in https://github.com/kubernetes-sigs/gateway-api/pull/5560\r\n\r\n\r\n**Full Changelog**: https://github.com/kubernetes-sigs/gateway-api/compare/v1.7.0...v1.7.1",
+      "prerelease": false,
+      "publishedAt": "2026-12-18T19:49:23Z",
+      "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.1",
+      "version": "v1.7.1"
+    },
     {
       "channel": "stable",
       "draft": false,

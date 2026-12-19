@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-07T15:39:22.483Z",
+  "generatedAt": "2026-12-19T07:53:00.273Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 488433024,
+      "name": "v1.14.1",
+      "notes": "## [1.14.1](https://github.com/cert-manager/aws-privateca-issuer/compare/v1.14.0...v1.14.1) (2026-12-18)\n\n\n### Bug Fixes\n\n* **deps:** bump Go to 1.27.5 and golang.org/x/net to v0.65.0 ([d6aeb18](https://github.com/cert-manager/aws-privateca-issuer/commit/d6aeb1832205d8259f7c7e89bda968775d700222))",
+      "prerelease": false,
+      "publishedAt": "2026-12-18T20:24:05Z",
+      "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.14.1",
+      "version": "v1.14.1"
+    },
     {
       "channel": "stable",
       "draft": false,
