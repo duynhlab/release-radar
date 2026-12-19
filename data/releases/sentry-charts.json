@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-12T16:53:25.503Z",
+  "generatedAt": "2026-12-19T18:24:28.549Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 488998831,
+      "name": "sentry: v37.2.0",
+      "notes": "## [37.2.0](https://github.com/sentry-kubernetes/charts/compare/sentry-v37.1.1...sentry-v37.2.0) (2026-12-18)\n\n\n### Features\n\n* upgrade to sentry v26.12.1 ([#2363](https://github.com/sentry-kubernetes/charts/issues/2363)) ([88be3ad](https://github.com/sentry-kubernetes/charts/commit/88be3ad40d5422a0f6a918f542c2c73ebeb3f4df))",
+      "prerelease": false,
+      "publishedAt": "2026-12-19T10:44:20Z",
+      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.2.0",
+      "version": "sentry-v37.2.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-08-18T07:37:24Z",
       "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v33.3.1",
       "version": "sentry-v33.3.1"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 367860045,
-      "name": "sentry: v33.3.0",
-      "notes": "## [33.3.0](https://github.com/sentry-kubernetes/charts/compare/sentry-v33.2.0...sentry-v33.3.0) (2026-08-10)\n\n\n### Features\n\n* upgrade to v26.7.2 ([#2276](https://github.com/sentry-kubernetes/charts/issues/2276)) ([4fc47a7](https://github.com/sentry-kubernetes/charts/commit/4fc47a780d22ca5e73f544298e1d85ff8cd6918c))\n\n\n### Bug Fixes\n\n* charts/sentry: support TLS in ClickHouse cleanup ([#2274](https://github.com/sentry-kubernetes/charts/issues/2274)) ([58ec7f9](https://github.com/sentry-kubernetes/charts/commit/58ec7f9b5d5318afd740a69d9441fdb7a7c1e9a4))",
-      "prerelease": false,
-      "publishedAt": "2026-08-10T11:22:34Z",
-      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v33.3.0",
-      "version": "sentry-v33.3.0"
     }
   ],
   "schemaVersion": 1,

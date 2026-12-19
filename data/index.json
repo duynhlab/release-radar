@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:53:02.238Z",
+  "generatedAt": "2026-12-19T18:24:43.161Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -2204,17 +2204,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 479482449,
-        "name": "sentry: v37.1.1",
+        "id": 488998831,
+        "name": "sentry: v37.2.0",
         "prerelease": false,
-        "publishedAt": "2026-12-12T13:07:27Z",
-        "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.1.1",
-        "version": "sentry-v37.1.1"
+        "publishedAt": "2026-12-19T10:44:20Z",
+        "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.2.0",
+        "version": "sentry-v37.2.0"
       },
       "name": "Sentry Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-10T20:50:06Z",
-        "version": "sentry-v37.1.0"
+        "publishedAt": "2026-12-12T13:07:27Z",
+        "version": "sentry-v37.1.1"
       },
       "releaseCount": 20,
       "repository": "sentry-kubernetes/charts",
