@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:24:43.161Z",
+  "generatedAt": "2026-12-21T08:52:22.492Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -2416,19 +2416,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 483425223,
-        "name": "26.8.3",
+        "id": 490864980,
+        "name": "26.8.4",
         "prerelease": false,
-        "publishedAt": "2026-12-15T15:53:20Z",
-        "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.3",
-        "version": "26.8.3"
+        "publishedAt": "2026-12-21T08:32:23Z",
+        "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.4",
+        "version": "26.8.4"
       },
       "name": "Keycloak",
       "previous": {
-        "publishedAt": "2026-11-05T16:00:19Z",
-        "version": "26.8.2"
+        "publishedAt": "2026-12-15T15:53:20Z",
+        "version": "26.8.3"
       },
-      "releaseCount": 17,
+      "releaseCount": 18,
       "repository": "keycloak/keycloak",
       "tags": [
         "identity",
