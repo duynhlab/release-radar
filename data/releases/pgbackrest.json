@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-16T23:24:09.986Z",
+  "generatedAt": "2026-12-21T22:04:17.835Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 491404916,
+      "name": "v2.60.2: Archive Push and Expire Fixes",
+      "notes": "**Bug Fixes**:\n\n- Fix async archive-push not pushing to healthy repositories after a repository error. (Reviewed by Douglas J Hunley, Stefan Fercot, Jorge B. Reported by Jorge B.)\n- Fix restore when target-timeline is the timeline of the backup. (Reviewed by Stefan Fercot, Douglas J Hunley. Reported by Stefan Fercot.)\n- Fix expire removing backup history manifests of unexpired backups. (Reviewed by Stefan Fercot.)\n- Fix backup history expiration with multiple repositories. (Reviewed by Stefan Fercot.)\n- Fix check timeout after a concurrent WAL switch on PostgreSQL >= 17. (Fixed by Stefan Fercot. Reviewed by David Steele. Reported by mogadanielmk5.)\n- Fix assertion in async archive-push and archive-get with multiple repositories. (Reviewed by Douglas J Hunley, Stefan Fercot. Reported by c0m4r.)\n- Fix protocol session cleanup after a protocol error. (Reviewed by Douglas J Hunley, Stefan Fercot. Reported by Qinru Yao, Stefan Fercot.)\n- Fix possible block incremental offset overflow on 32-bit platforms. (Reviewed by Stefan Fercot, Douglas J Hunley.)\n\n**Documentation Improvements**:\n\n- Fix typos and grammar in the reference and user guide.\n- Update PostgreSQL versions in the user guides.",
+      "prerelease": false,
+      "publishedAt": "2026-12-21T15:20:10Z",
+      "url": "https://github.com/pgbackrest/pgbackrest/releases/tag/release/2.60.2",
+      "version": "release/2.60.2"
+    },
     {
       "channel": "stable",
       "draft": false,

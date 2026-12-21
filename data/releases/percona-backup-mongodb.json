@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-10T16:50:56.582Z",
+  "generatedAt": "2026-12-21T22:04:18.308Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 491404189,
+      "name": "v2.18.0",
+      "notes": "## Release highlights\r\n### Full logical restores remove existing data\r\n> [!WARNING]\r\n> Before a full logical restore, back up any destination data you need to keep. PBM now drops databases and collections even if the backup does not contain them.\r\n\r\nOn replica sets and sharded clusters, PBM drops destination databases other than `admin`, `config`, and `local` before restoring the backup. This also applies to full logical PITR.\r\n\r\nFor a selective restore, PBM drops only the databases or collections you select by name. If you renamed a collection after the backup, restoring it under its original name can cause a UUID conflict. Preserve any data you need, then drop the renamed collection before restoring the original collection.\r\n\r\n### Restore selected databases and collections on sharded clusters\r\nYou can now restore selected databases or collections in a sharded cluster to a specific point in time from a logical backup. PBM replays chunk splits, merges, and moves for the selected collections.\r\n\r\nPBM does not support selective PITR on sharded clusters running version 9.0. For details and limitations, see [Selective point-in-time recovery](https://docs.percona.com/percona-backup-mongodb/latest/usage/pitr-selective.html)\r\n\r\n### Logical restores replay oplog chunks in order\r\nWhen a logical backup contains multiple oplog chunks, PBM now replays them in chronological order. Previously, an older operation could overwrite a more recent change even when PBM reported a successful restore.\r\n\r\n### Go keyless with Azure Blob Storage backups\r\nPBM can now authenticate to Azure Blob Storage through Microsoft Entra ID. You no longer need to store a storage account key in the PBM configuration. On Azure virtual machines, `pbm-agent` uses the VM's system-assigned managed identity. On Azure Kubernetes Service (AKS), it uses Microsoft Entra Workload ID with a Kubernetes service account.\r\n\r\n### Use custom OCI Object Storage endpoints\r\nFor Oracle Alloy and other custom Oracle Cloud Infrastructure (OCI) regions, set `storage.oci.endpointUrl` to the Object Storage endpoint and keep `storage.oci.region` set to the bucket's region. If the OCI SDK does not recognize the region, provide the region metadata. On OCI Compute instances, set `storage.oci.enableIMDS` to `true` to discover metadata for the instance's own region.\r\n\r\n## Changelog\r\nFor more details, please check out the full list of improvements\r\nhttps://docs.percona.com/percona-backup-mongodb/latest/release-notes/2.18.0.html\r\n\r\n## Contact Us\r\non [Forums](https://forums.percona.com/) \r\nby [Email](mailto:mongodb-backup@percona.com)\r\nor [Professional Support](https://www.percona.com/services/support)",
+      "prerelease": false,
+      "publishedAt": "2026-12-21T15:13:47Z",
+      "url": "https://github.com/percona/percona-backup-mongodb/releases/tag/v2.18.0",
+      "version": "v2.18.0"
+    },
     {
       "channel": "stable",
       "draft": false,

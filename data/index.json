@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:52:22.492Z",
+  "generatedAt": "2026-12-21T22:04:34.802Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -513,17 +513,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 469348058,
-        "name": "v1.158.0",
+        "id": 487926889,
+        "name": "v1.159.0",
         "prerelease": false,
-        "publishedAt": "2026-12-07T11:00:07Z",
-        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0",
-        "version": "v1.158.0"
+        "publishedAt": "2026-12-21T08:56:59Z",
+        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.159.0",
+        "version": "v1.159.0"
       },
       "name": "VictoriaMetrics",
       "previous": {
-        "publishedAt": "2026-11-23T12:36:45Z",
-        "version": "v1.157.0"
+        "publishedAt": "2026-12-07T11:00:07Z",
+        "version": "v1.158.0"
       },
       "releaseCount": 20,
       "repository": "VictoriaMetrics/VictoriaMetrics",
@@ -641,17 +641,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 485526395,
-        "name": "victoria-metrics-anomaly-mcp-0.1.1",
+        "id": 491726970,
+        "name": "victoria-metrics-estimator-0.3.0",
         "prerelease": false,
-        "publishedAt": "2026-12-16T22:07:49Z",
-        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-anomaly-mcp-0.1.1",
-        "version": "victoria-metrics-anomaly-mcp-0.1.1"
+        "publishedAt": "2026-12-21T19:28:59Z",
+        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-estimator-0.3.0",
+        "version": "victoria-metrics-estimator-0.3.0"
       },
       "name": "VictoriaMetrics Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-16T22:07:46Z",
-        "version": "victoria-metrics-anomaly-1.12.23"
+        "publishedAt": "2026-12-21T10:48:12Z",
+        "version": "victoria-metrics-single-0.54.0"
       },
       "releaseCount": 20,
       "repository": "VictoriaMetrics/helm-charts",
@@ -1556,17 +1556,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 460731924,
-        "name": "v3.7.11",
+        "id": 491423054,
+        "name": "v3.6.24",
         "prerelease": false,
-        "publishedAt": "2026-11-27T15:03:37Z",
-        "url": "https://github.com/grafana/loki/releases/tag/v3.7.11",
-        "version": "v3.7.11"
+        "publishedAt": "2026-12-21T15:35:38Z",
+        "url": "https://github.com/grafana/loki/releases/tag/v3.6.24",
+        "version": "v3.6.24"
       },
       "name": "Loki",
       "previous": {
-        "publishedAt": "2026-11-27T15:01:21Z",
-        "version": "v3.6.23"
+        "publishedAt": "2026-11-27T15:03:37Z",
+        "version": "v3.7.11"
       },
       "releaseCount": 20,
       "repository": "grafana/loki",
@@ -2237,19 +2237,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 447017981,
-        "name": "v2.60.1: Annotate and SFTP Fixes",
+        "id": 491404916,
+        "name": "v2.60.2: Archive Push and Expire Fixes",
         "prerelease": false,
-        "publishedAt": "2026-11-16T12:46:11Z",
-        "url": "https://github.com/pgbackrest/pgbackrest/releases/tag/release/2.60.1",
-        "version": "release/2.60.1"
+        "publishedAt": "2026-12-21T15:20:10Z",
+        "url": "https://github.com/pgbackrest/pgbackrest/releases/tag/release/2.60.2",
+        "version": "release/2.60.2"
       },
       "name": "pgBackRest",
       "previous": {
-        "publishedAt": "2026-10-18T08:57:02Z",
-        "version": "release/2.60.0"
+        "publishedAt": "2026-11-16T12:46:11Z",
+        "version": "release/2.60.1"
       },
-      "releaseCount": 15,
+      "releaseCount": 16,
       "repository": "pgbackrest/pgbackrest",
       "tags": [
         "postgresql",
@@ -2269,19 +2269,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 476830113,
-        "name": "v2.17.1",
+        "id": 491404189,
+        "name": "v2.18.0",
         "prerelease": false,
-        "publishedAt": "2026-12-10T14:48:39Z",
-        "url": "https://github.com/percona/percona-backup-mongodb/releases/tag/v2.17.1",
-        "version": "v2.17.1"
+        "publishedAt": "2026-12-21T15:13:47Z",
+        "url": "https://github.com/percona/percona-backup-mongodb/releases/tag/v2.18.0",
+        "version": "v2.18.0"
       },
       "name": "Percona Backup for MongoDB",
       "previous": {
-        "publishedAt": "2026-10-15T08:09:00Z",
-        "version": "v2.17.0"
+        "publishedAt": "2026-12-10T14:48:39Z",
+        "version": "v2.17.1"
       },
-      "releaseCount": 13,
+      "releaseCount": 14,
       "repository": "percona/percona-backup-mongodb",
       "tags": [
         "mongodb",
@@ -2673,17 +2673,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 474287538,
-        "name": "Release v1.17.6",
+        "id": 491271522,
+        "name": "Release v1.17.7",
         "prerelease": false,
-        "publishedAt": "2026-12-08T20:31:10Z",
-        "url": "https://github.com/bootc-dev/bootc/releases/tag/v1.17.6",
-        "version": "v1.17.6"
+        "publishedAt": "2026-12-21T14:49:56Z",
+        "url": "https://github.com/bootc-dev/bootc/releases/tag/v1.17.7",
+        "version": "v1.17.7"
       },
       "name": "bootc",
       "previous": {
-        "publishedAt": "2026-11-20T20:25:04Z",
-        "version": "v1.17.5"
+        "publishedAt": "2026-12-08T20:31:10Z",
+        "version": "v1.17.6"
       },
       "releaseCount": 20,
       "repository": "bootc-dev/bootc",
