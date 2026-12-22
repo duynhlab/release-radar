@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-17T18:59:48.299Z",
+  "generatedAt": "2026-12-22T20:25:27.446Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 493037139,
+      "name": "v1.13.13",
+      "notes": "## SECURITY ADVISORIES:\r\n- Resolved [GHSA-3mc8-9hxh-qf8w](https://github.com/opentofu/opentofu/security/advisories/GHSA-3mc8-9hxh-qf8w)\r\n\r\n\r\n**Full Changelog**: https://github.com/opentofu/opentofu/compare/v1.13.12...v1.13.13",
+      "prerelease": false,
+      "publishedAt": "2026-12-22T15:08:45Z",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.13",
+      "version": "v1.13.13"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 493021657,
+      "name": "v1.12.15",
+      "notes": "## SECURITY ADVISORIES:\r\n- Resolved [GHSA-3mc8-9hxh-qf8w](https://github.com/opentofu/opentofu/security/advisories/GHSA-3mc8-9hxh-qf8w)\r\n\r\n\r\n**Full Changelog**: https://github.com/opentofu/opentofu/compare/v1.12.14...v1.12.15",
+      "prerelease": false,
+      "publishedAt": "2026-12-22T14:56:10Z",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.15",
+      "version": "v1.12.15"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -198,28 +220,6 @@
       "publishedAt": "2026-07-21T11:39:19Z",
       "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.5",
       "version": "v1.12.5"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 357286756,
-      "name": "v1.11.13",
-      "notes": "SECURITY ADVISORIES:\r\n\r\n* Previous releases in the v1.11 series could be affected by several vulnerabilities:\r\n  * The Encrypted Client Hello implementation (which is used by OpenTofu through the go stdlib) would leak the pre-shared key identities during the handshake, \r\n    allowing a passive network observer who can collect handshakes to de-anonymize the hostname of the server, even when ECH was being used.\r\n\r\n  This is fixed now by ([#4363](https://github.com/opentofu/opentofu/pull/4363))\r\n\r\nBUG FIXES:\r\n- Fixed bug where implicit moves and provider address changes would incorrectly cause providers.MovedResourceState to be used in place of providers.UpgradeResourceState ([#4375](https://github.com/opentofu/opentofu/pull/4375))\r\n\r\n\r\n**Full Changelog**: https://github.com/opentofu/opentofu/compare/v1.11.12...v1.11.13",
-      "prerelease": false,
-      "publishedAt": "2026-07-21T11:39:02Z",
-      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.11.13",
-      "version": "v1.11.13"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 353272309,
-      "name": "v1.12.4",
-      "notes": "BUG FIXES:\r\n\r\n- `tofu plan -out` no longer fails when the plan includes a resource with `lifecycle { destroy = false }` that needs replacement, which previously errored with `invalid change action ForgetThenCreate`. ([#4324](https://github.com/opentofu/opentofu/issues/4324))\r\n- Moved block now correctly compares provider source addresses. (#4280)[https://github.com/opentofu/opentofu/pull/4280]\r\n- Correct Source Provider Address now passed into Provider MoveResource requests. (#4355)[https://github.com/opentofu/opentofu/pull/4355]\r\n\r\n\r\n**Full Changelog**: https://github.com/opentofu/opentofu/compare/v1.12.3...v1.12.4",
-      "prerelease": false,
-      "publishedAt": "2026-07-13T16:07:42Z",
-      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.4",
-      "version": "v1.12.4"
     }
   ],
   "schemaVersion": 1,

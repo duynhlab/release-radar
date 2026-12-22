@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:52:03.199Z",
+  "generatedAt": "2026-12-22T20:26:27.199Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -211,17 +211,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 486441800,
-        "name": "v1.13.12",
+        "id": 493037139,
+        "name": "v1.13.13",
         "prerelease": false,
-        "publishedAt": "2026-12-17T14:19:14Z",
-        "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.12",
-        "version": "v1.13.12"
+        "publishedAt": "2026-12-22T15:08:45Z",
+        "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.13",
+        "version": "v1.13.13"
       },
       "name": "OpenTofu",
       "previous": {
-        "publishedAt": "2026-12-17T14:18:57Z",
-        "version": "v1.12.14"
+        "publishedAt": "2026-12-22T14:56:10Z",
+        "version": "v1.12.15"
       },
       "releaseCount": 20,
       "repository": "opentofu/opentofu",
@@ -362,17 +362,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 473940594,
-        "name": "13.4.0",
+        "id": 493300414,
+        "name": "13.1.13",
         "prerelease": false,
-        "publishedAt": "2026-12-08T15:30:18Z",
-        "url": "https://github.com/grafana/grafana/releases/tag/v13.4.0",
-        "version": "v13.4.0"
+        "publishedAt": "2026-12-22T18:05:42Z",
+        "url": "https://github.com/grafana/grafana/releases/tag/v13.1.13",
+        "version": "v13.1.13"
       },
       "name": "Grafana",
       "previous": {
-        "publishedAt": "2026-12-08T15:26:47Z",
-        "version": "v13.3.3"
+        "publishedAt": "2026-12-22T14:37:02Z",
+        "version": "v13.3.4"
       },
       "releaseCount": 20,
       "repository": "grafana/grafana",
@@ -1743,17 +1743,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 492029668,
-        "name": "grafana-15.5.1",
+        "id": 492586524,
+        "name": "grafana-15.5.2",
         "prerelease": false,
-        "publishedAt": "2026-12-21T23:55:43Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.5.1",
-        "version": "grafana-15.5.1"
+        "publishedAt": "2026-12-22T09:56:39Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.5.2",
+        "version": "grafana-15.5.2"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-19T02:50:50Z",
-        "version": "loki-22.6.0"
+        "publishedAt": "2026-12-21T23:55:43Z",
+        "version": "grafana-15.5.1"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
@@ -2978,19 +2978,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 455355947,
-        "name": "v0.8.0",
+        "id": 492689264,
+        "name": "v0.9.0",
         "prerelease": false,
-        "publishedAt": "2026-11-23T11:54:27Z",
-        "url": "https://github.com/youki-dev/youki/releases/tag/v0.8.0",
-        "version": "v0.8.0"
+        "publishedAt": "2026-12-22T11:15:59Z",
+        "url": "https://github.com/youki-dev/youki/releases/tag/v0.9.0",
+        "version": "v0.9.0"
       },
       "name": "youki",
       "previous": {
-        "publishedAt": "2026-07-25T14:47:59Z",
-        "version": "v0.7.0"
+        "publishedAt": "2026-11-23T11:54:27Z",
+        "version": "v0.8.0"
       },
-      "releaseCount": 10,
+      "releaseCount": 11,
       "repository": "youki-dev/youki",
       "tags": [
         "containers",
