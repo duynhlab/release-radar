@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-19T07:52:40.491Z",
+  "generatedAt": "2026-12-22T08:51:38.870Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 492029668,
+      "name": "grafana-15.5.1",
+      "notes": "The leading tool for querying and visualizing time series and metrics.\n\n## What's Changed\n* [grafana] Give each loader sidecar its own health port by @alexander-zimmermann in https://github.com/grafana-community/helm-charts/pull/1095\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-15.5.0...grafana-15.5.1",
+      "prerelease": false,
+      "publishedAt": "2026-12-21T23:55:43Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.5.1",
+      "version": "grafana-15.5.1"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-12-15T00:01:43Z",
       "url": "https://github.com/grafana-community/helm-charts/releases/tag/synthetic-monitoring-agent-1.27.0",
       "version": "synthetic-monitoring-agent-1.27.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 481595986,
-      "name": "loki-22.1.0",
-      "notes": "Helm chart for Grafana Loki supporting monolithic, simple scalable, and microservices modes.\n\n## What's Changed\n* [loki] Update rollout-operator Docker tag to v0.57.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1098\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/loki-22.0.1...loki-22.1.0",
-      "prerelease": false,
-      "publishedAt": "2026-12-14T12:18:32Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.1.0",
-      "version": "loki-22.1.0"
     }
   ],
   "schemaVersion": 1,

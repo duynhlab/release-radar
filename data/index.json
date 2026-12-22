@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:04:34.802Z",
+  "generatedAt": "2026-12-22T08:52:03.199Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -1743,17 +1743,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 488719312,
-        "name": "loki-22.6.0",
+        "id": 492029668,
+        "name": "grafana-15.5.1",
         "prerelease": false,
-        "publishedAt": "2026-12-19T02:50:50Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.6.0",
-        "version": "loki-22.6.0"
+        "publishedAt": "2026-12-21T23:55:43Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.5.1",
+        "version": "grafana-15.5.1"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-18T18:17:45Z",
-        "version": "grafana-mcp-0.47.0"
+        "publishedAt": "2026-12-19T02:50:50Z",
+        "version": "loki-22.6.0"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
@@ -2387,19 +2387,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 414164197,
-        "name": "0.46.0",
+        "id": 491940370,
+        "name": "0.47.0",
         "prerelease": false,
-        "publishedAt": "2026-10-15T23:14:36Z",
-        "url": "https://github.com/kubernetes-sigs/headlamp/releases/tag/v0.46.0",
-        "version": "v0.46.0"
+        "publishedAt": "2026-12-21T23:10:52Z",
+        "url": "https://github.com/kubernetes-sigs/headlamp/releases/tag/v0.47.0",
+        "version": "v0.47.0"
       },
       "name": "Headlamp",
       "previous": {
-        "publishedAt": "2026-08-20T23:55:46Z",
-        "version": "v0.45.0"
+        "publishedAt": "2026-10-15T23:14:36Z",
+        "version": "v0.46.0"
       },
-      "releaseCount": 6,
+      "releaseCount": 7,
       "repository": "kubernetes-sigs/headlamp",
       "tags": [
         "kubernetes",
