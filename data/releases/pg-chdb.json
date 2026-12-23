@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-25T23:05:42.769Z",
+  "generatedAt": "2026-12-23T08:45:57.541Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 493523968,
+      "name": "Release v0.1.5",
+      "notes": "### ⚡ Improvements\n\n*   Switched from configuring a connection using a ClickHouse SQL `SET` command to passing them as options to libchdb on connection. Requires dropping support for libchdb v26.7.0. ([#117])\n\n### ⬆️ Dependencies\n\n*   Dropped support for libchdb v26.7.0.\n*   Added testing for chDB v26.12.0 ([#119])\n\n### 🏗️ Build Setup\n\n*   Added the `NO_FILE_ACCESS` option to `make`. When set, chdb and chdb_hook will use the `--restrict_local_filesystem_access` option added to chdb v26.12.0 to disable all access to the file system. It will also build chdb_hook without support for the `file://` scheme, just as `NO_FILE_SCHEME` does ([#120]).\n\n  [#117]: https://github.com/ClickHouse/pg_chdb/pull/117\n    \"ClickHouse/pg_chdb#119 Set settings on connect rather than via `SET`\"\n  [#119]: https://github.com/ClickHouse/pg_chdb/pull/119\n    \"ClickHouse/pg_chdb#119 Test chdb v26.12.0\"\n  [#120]: https://github.com/ClickHouse/pg_chdb/pull/120\n    \"ClickHouse/pg_chdb#120 Add the `NO_FILE_ACCESS` option\"\n\n---\n\n🆚 For more detail compare [changes since v0.1.4](https://github.com/ClickHouse/pg_chdb/compare/v0.1.4...v0.1.5).",
+      "prerelease": false,
+      "publishedAt": "2026-12-22T20:56:44Z",
+      "url": "https://github.com/ClickHouse/pg_chdb/releases/tag/v0.1.5",
+      "version": "v0.1.5"
+    },
     {
       "channel": "stable",
       "draft": false,

@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-07-30T02:52:46.395Z",
+  "generatedAt": "2026-12-23T08:46:00.880Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 493901008,
+      "name": "kong-3.4.2",
+      "notes": "The Cloud-Native Ingress and API-management",
+      "prerelease": false,
+      "publishedAt": "2026-12-23T02:20:51Z",
+      "url": "https://github.com/Kong/charts/releases/tag/kong-3.4.2",
+      "version": "kong-3.4.2"
+    },
     {
       "channel": "stable",
       "draft": false,

@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-22T20:26:01.275Z",
+  "generatedAt": "2026-12-23T08:46:07.253Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 493904006,
+      "name": "grafana-15.5.3",
+      "notes": "The leading tool for querying and visualizing time series and metrics.\n\n## What's Changed\n* [grafana] Update docker.io/grafana/grafana Docker tag to v13.4.1 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1130\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-15.5.2...grafana-15.5.3",
+      "prerelease": false,
+      "publishedAt": "2026-12-23T02:24:16Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.5.3",
+      "version": "grafana-15.5.3"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 493899646,
+      "name": "grafana-mcp-0.47.1",
+      "notes": "MCP server for Grafana.\n\n## What's Changed\n* [loki] Update docker.io/rustfs/rustfs Docker tag to v1.1.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1122\n* [grafana] Give each loader sidecar its own health port by @alexander-zimmermann in https://github.com/grafana-community/helm-charts/pull/1095\n* [CI] Exempt frozen pull requests from stale workflow by @maxsxu in https://github.com/grafana-community/helm-charts/pull/1127\n* [grafana] Hash the stored admin password in checksum/secret by @lbarrosby in https://github.com/grafana-community/helm-charts/pull/998\n* [grafana-mcp] Update docker.io/grafana/grafana Docker tag to v13.4.1 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1129\n\n## New Contributors\n* @alexander-zimmermann made their first contribution in https://github.com/grafana-community/helm-charts/pull/1095\n* @lbarrosby made their first contribution in https://github.com/grafana-community/helm-charts/pull/998\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-mcp-0.47.0...grafana-mcp-0.47.1",
+      "prerelease": false,
+      "publishedAt": "2026-12-23T02:19:28Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-mcp-0.47.1",
+      "version": "grafana-mcp-0.47.1"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -198,28 +220,6 @@
       "publishedAt": "2026-12-15T21:11:01Z",
       "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.1.0",
       "version": "grafana-15.1.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 482700225,
-      "name": "loki-22.1.1",
-      "notes": "Helm chart for Grafana Loki supporting monolithic, simple scalable, and microservices modes.\n\n## What's Changed\n* [loki] Update loki dependency non-major updates by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1102\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/loki-22.1.0...loki-22.1.1",
-      "prerelease": false,
-      "publishedAt": "2026-12-15T04:58:57Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.1.1",
-      "version": "loki-22.1.1"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 482695589,
-      "name": "tempo-distributed-4.6.1",
-      "notes": "Grafana Tempo in MicroService mode\n\n## What's Changed\n* [tempo-distributed] Update memcached Docker tag to v1.6.47 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1103\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/tempo-distributed-4.6.0...tempo-distributed-4.6.1",
-      "prerelease": false,
-      "publishedAt": "2026-12-15T04:52:23Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/tempo-distributed-4.6.1",
-      "version": "tempo-distributed-4.6.1"
     }
   ],
   "schemaVersion": 1,
