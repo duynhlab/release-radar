@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-23T08:46:07.253Z",
+  "generatedAt": "2026-12-23T19:58:33.820Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 495135128,
+      "name": "loki-22.6.1",
+      "notes": "Helm chart for Grafana Loki supporting monolithic, simple scalable, and microservices modes.\n\n## What's Changed\n* [loki] Update docker.io/kiwigrid/k8s-sidecar Docker tag to v2.18.1 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1132\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/loki-22.6.0...loki-22.6.1",
+      "prerelease": false,
+      "publishedAt": "2026-12-23T19:42:28Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.6.1",
+      "version": "loki-22.6.1"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 495126099,
+      "name": "grafana-15.5.4",
+      "notes": "The leading tool for querying and visualizing time series and metrics.\n\n## What's Changed\n* [grafana] Update quay.io/kiwigrid/k8s-sidecar Docker tag to v2.18.1 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1131\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-15.5.3...grafana-15.5.4",
+      "prerelease": false,
+      "publishedAt": "2026-12-23T19:35:02Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.5.4",
+      "version": "grafana-15.5.4"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -198,28 +220,6 @@
       "publishedAt": "2026-12-16T23:00:57Z",
       "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.2.0",
       "version": "grafana-15.2.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 485569063,
-      "name": "tempo-distributed-4.6.2",
-      "notes": "Grafana Tempo in MicroService mode\n\n## What's Changed\n* [tempo-distributed] Raise the gRPC server message sizes to Tempo's 16 MiB default by @DrFaust92 in https://github.com/grafana-community/helm-charts/pull/1094\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/tempo-distributed-4.6.1...tempo-distributed-4.6.2",
-      "prerelease": false,
-      "publishedAt": "2026-12-16T22:52:22Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/tempo-distributed-4.6.2",
-      "version": "tempo-distributed-4.6.2"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 483890813,
-      "name": "grafana-15.1.0",
-      "notes": "The leading tool for querying and visualizing time series and metrics.\n\n## What's Changed\n* [grafana] template parentRef and listeners of listenerSet by @wanddynosios in https://github.com/grafana-community/helm-charts/pull/1079\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-15.0.0...grafana-15.1.0",
-      "prerelease": false,
-      "publishedAt": "2026-12-15T21:11:01Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.1.0",
-      "version": "grafana-15.1.0"
     }
   ],
   "schemaVersion": 1,

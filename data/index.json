@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:46:32.225Z",
+  "generatedAt": "2026-12-23T19:58:57.731Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -1743,17 +1743,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 493904006,
-        "name": "grafana-15.5.3",
+        "id": 495135128,
+        "name": "loki-22.6.1",
         "prerelease": false,
-        "publishedAt": "2026-12-23T02:24:16Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.5.3",
-        "version": "grafana-15.5.3"
+        "publishedAt": "2026-12-23T19:42:28Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.6.1",
+        "version": "loki-22.6.1"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-23T02:19:28Z",
-        "version": "grafana-mcp-0.47.1"
+        "publishedAt": "2026-12-23T19:35:02Z",
+        "version": "grafana-15.5.4"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
@@ -2587,19 +2587,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 482991114,
-        "name": "v2.4.4",
+        "id": 494705576,
+        "name": "v2.4.5",
         "prerelease": false,
-        "publishedAt": "2026-12-15T10:00:55Z",
-        "url": "https://github.com/containerd/nerdctl/releases/tag/v2.4.4",
-        "version": "v2.4.4"
+        "publishedAt": "2026-12-23T15:36:28Z",
+        "url": "https://github.com/containerd/nerdctl/releases/tag/v2.4.5",
+        "version": "v2.4.5"
       },
       "name": "nerdctl",
       "previous": {
-        "publishedAt": "2026-12-04T09:35:20Z",
-        "version": "v2.4.3"
+        "publishedAt": "2026-12-15T10:00:55Z",
+        "version": "v2.4.4"
       },
-      "releaseCount": 14,
+      "releaseCount": 15,
       "repository": "containerd/nerdctl",
       "tags": [
         "containers",
