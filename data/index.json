@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:58:57.731Z",
+  "generatedAt": "2026-12-24T08:49:51.906Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -39,19 +39,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 483765638,
-        "name": "v1.14.5",
+        "id": 495739279,
+        "name": "v1.16.0",
         "prerelease": false,
-        "publishedAt": "2026-12-15T19:25:49Z",
-        "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.5",
-        "version": "v1.14.5"
+        "publishedAt": "2026-12-24T06:54:45Z",
+        "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.16.0",
+        "version": "v1.16.0"
       },
       "name": "Karpenter",
       "previous": {
-        "publishedAt": "2026-12-15T00:10:45Z",
-        "version": "v1.15.3"
+        "publishedAt": "2026-12-15T19:25:49Z",
+        "version": "v1.14.5"
       },
-      "releaseCount": 19,
+      "releaseCount": 20,
       "repository": "kubernetes-sigs/karpenter",
       "tags": [
         "kubernetes",
@@ -1712,17 +1712,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 482531029,
-        "name": "k8s-monitoring-4.6.4",
+        "id": 495350987,
+        "name": "helm-loki-7.8.0",
         "prerelease": false,
-        "publishedAt": "2026-12-15T01:19:44Z",
-        "url": "https://github.com/grafana/helm-charts/releases/tag/k8s-monitoring-4.6.4",
-        "version": "k8s-monitoring-4.6.4"
+        "publishedAt": "2026-12-23T23:03:19Z",
+        "url": "https://github.com/grafana/helm-charts/releases/tag/helm-loki-7.8.0",
+        "version": "helm-loki-7.8.0"
       },
       "name": "Grafana Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-14T16:22:03Z",
-        "version": "alloy-operator-0.11.0"
+        "publishedAt": "2026-12-15T01:19:44Z",
+        "version": "k8s-monitoring-4.6.4"
       },
       "releaseCount": 20,
       "repository": "grafana/helm-charts",
@@ -1773,19 +1773,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 469461770,
-        "name": "loki v13.2.6",
+        "id": 495315040,
+        "name": "loki v13.2.7",
         "prerelease": false,
-        "publishedAt": "2026-12-04T17:03:18Z",
-        "url": "https://github.com/grafana/grafana-loki-datasource/releases/tag/v13.2.6",
-        "version": "v13.2.6"
+        "publishedAt": "2026-12-23T22:25:43Z",
+        "url": "https://github.com/grafana/grafana-loki-datasource/releases/tag/v13.2.7",
+        "version": "v13.2.7"
       },
       "name": "Loki Datasource",
       "previous": {
-        "publishedAt": "2026-10-29T19:04:34Z",
-        "version": "v13.2.5"
+        "publishedAt": "2026-12-04T17:03:18Z",
+        "version": "v13.2.6"
       },
-      "releaseCount": 12,
+      "releaseCount": 13,
       "repository": "grafana/grafana-loki-datasource",
       "tags": [
         "logs",
