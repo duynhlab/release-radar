@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-23T19:58:33.820Z",
+  "generatedAt": "2026-12-24T19:59:00.082Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 496454095,
+      "name": "grafana-mcp-0.47.2",
+      "notes": "MCP server for Grafana.\n\n## What's Changed\n* [grafana-mcp] Regenerate values schema with helm-values-schema-json v3 by @jkroepke in https://github.com/grafana-community/helm-charts/pull/1138\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-mcp-0.47.1...grafana-mcp-0.47.2",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T18:07:07Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-mcp-0.47.2",
+      "version": "grafana-mcp-0.47.2"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-12-16T23:07:19Z",
       "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.2.0",
       "version": "loki-22.2.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 485576940,
-      "name": "grafana-15.2.0",
-      "notes": "The leading tool for querying and visualizing time series and metrics.\n\n## What's Changed\n* [grafana] Update quay.io/kiwigrid/k8s-sidecar Docker tag to v2.15.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1107\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-15.1.0...grafana-15.2.0",
-      "prerelease": false,
-      "publishedAt": "2026-12-16T23:00:57Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.2.0",
-      "version": "grafana-15.2.0"
     }
   ],
   "schemaVersion": 1,

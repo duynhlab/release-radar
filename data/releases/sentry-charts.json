@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-19T18:24:28.549Z",
+  "generatedAt": "2026-12-24T19:59:08.078Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 496080530,
+      "name": "sentry: v37.3.0",
+      "notes": "## [37.3.0](https://github.com/sentry-kubernetes/charts/compare/sentry-v37.2.0...sentry-v37.3.0) (2026-12-23)\n\n\n### Features\n\n* upgrade to sentry v26.12.2 ([#2367](https://github.com/sentry-kubernetes/charts/issues/2367)) ([d34247e](https://github.com/sentry-kubernetes/charts/commit/d34247ee318fc4a13e14e91e8172254542b75480))",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T12:23:27Z",
+      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.3.0",
+      "version": "sentry-v37.3.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-08-19T04:58:32Z",
       "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v33.4.0",
       "version": "sentry-v33.4.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 372166312,
-      "name": "sentry: v33.3.1",
-      "notes": "## [33.3.1](https://github.com/sentry-kubernetes/charts/compare/sentry-v33.3.0...sentry-v33.3.1) (2026-08-18)\n\n\n### Bug Fixes\n\n* **sentry:** update clickhouse cleanup cronjob template ([#2270](https://github.com/sentry-kubernetes/charts/issues/2270)) ([74e9fc8](https://github.com/sentry-kubernetes/charts/commit/74e9fc861eeb3f63a38140bfb061a3b486c3f25d))",
-      "prerelease": false,
-      "publishedAt": "2026-08-18T07:37:24Z",
-      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v33.3.1",
-      "version": "sentry-v33.3.1"
     }
   ],
   "schemaVersion": 1,

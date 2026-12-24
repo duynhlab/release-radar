@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-17T18:59:54.918Z",
+  "generatedAt": "2026-12-24T19:58:36.953Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 496245282,
+      "name": "v43.4.0",
+      "notes": "# [v43.4.0](https://github.com/traefik/traefik-helm-chart/compare/v43.3.1...v43.4.0) (2026-12-24)\n\n## :rocket: Features\n\n- feat(deps): update traefik docker tag to v3.8.3 #2174 by @bpsoraggi\n- feat(CRDs): update Traefik Hub to v1.39.0 #2171 by @traefiker\n- feat(metrics): add spec to the dedicated metrics service #2097 by @sarankumar1325\n- feat(hub): ✨ support AI Gateway custom pricing file #2184 by @darkweaver87\n- feat(gateway): ✨ support TLS options on listeners #2183 by @darkweaver87\n\n## :bug: Bug fixes\n\n- fix(podtemplate): keep terminationGracePeriodSeconds when set to 0 #2176 by @lbarrosby\n- fix(hub): 🐛 support version@digest image tags with Traefik Hub #2185 by @darkweaver87\n- fix(ports): set hostIP on the http3 port #2187 by @Bungic\n- fix(hpa): keep minReplicas when set to 0 #2186 by @lbarrosby\n- fix(servicemonitor): scrape /metrics on the configured entry point #2190 by @Bungic\n- fix(providers): keep kubernetesIngressNGINX integer options when set to 0 #2191 by @lbarrosby\n\n## :package: Others\n\n- chore(deps): update github actions #2178 by @renovate-with-github-actions[bot]\n- chore(deps): update jnorwood/helm-docs docker tag to v1.16.1 #2179 by @renovate-with-github-actions[bot]\n- docs(readme): export the signing key to the keyring used for verification #2181 by @darkweaver87\n- ci(renovate): update helm-docs version in VALUES.md #2182 by @darkweaver87\n- docs(agents): 📚️ add the kind/upgrade-note label to the release process #2188 by @darkweaver87\n- chore(release): publish 43.4.0 #2193 by @bpsoraggi\n\n## 👌 Traefik version support\n\n* Traefik Proxy: v3.7.0 -> v3.8.3 (default)\n* Traefik Hub: v3.21.0 -> v3.21.16",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T14:50:34Z",
+      "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v43.4.0",
+      "version": "v43.4.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-10-09T13:30:35Z",
       "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v41.7.1",
       "version": "v41.7.1"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 406842451,
-      "name": "v41.7.0",
-      "notes": "# [v41.7.0](https://github.com/traefik/traefik-helm-chart/compare/v41.6.1...v41.7.0) (2026-10-08)\n\n## :rocket: Features\n\n- feat(deps): update traefik to v3.7.14 and traefik-hub to v3.21.1 #2015 by @darkweaver87\n- feat(deps): update ghcr.io/traefik/hub-manager docker tag to v0.45.3 #2006 by @renovate-with-github-actions[bot]\n- feat(gateway): support scoping the provider to specific Gateways #2016 by @darkweaver87\n\n## :package: Others\n\n- chore(deps): update github actions #2013 by @renovate-with-github-actions[bot]\n- chore(deps): update dawidd6/action-download-artifact action to v27 #2014 by @renovate-with-github-actions[bot]\n- chore(release): 🚀 publish 41.7.0 and hub-manager 1.0.1 #2019 by @darkweaver87\n\n## 👌 Traefik version support\n\n* Traefik Proxy: v3.6.0 -> v3.7.14 (default)\n* Traefik Hub: v3.19.3 -> v3.21.1",
-      "prerelease": false,
-      "publishedAt": "2026-10-08T13:10:15Z",
-      "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v41.7.0",
-      "version": "v41.7.0"
     }
   ],
   "schemaVersion": 1,
