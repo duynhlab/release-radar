@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:59:22.827Z",
+  "generatedAt": "2026-12-25T08:59:49.704Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -481,17 +481,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 496133279,
-        "name": "v1.2.0",
+        "id": 496637497,
+        "name": "v1.2.1",
         "prerelease": false,
-        "publishedAt": "2026-12-24T13:12:28Z",
-        "url": "https://github.com/charmbracelet/crush/releases/tag/v1.2.0",
-        "version": "v1.2.0"
+        "publishedAt": "2026-12-24T21:42:20Z",
+        "url": "https://github.com/charmbracelet/crush/releases/tag/v1.2.1",
+        "version": "v1.2.1"
       },
       "name": "Crush",
       "previous": {
-        "publishedAt": "2026-12-17T16:55:50Z",
-        "version": "v1.1.0"
+        "publishedAt": "2026-12-24T13:12:28Z",
+        "version": "v1.2.0"
       },
       "releaseCount": 20,
       "repository": "charmbracelet/crush",
