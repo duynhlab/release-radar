@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-24T19:59:00.082Z",
+  "generatedAt": "2026-12-25T19:49:57.709Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 497532487,
+      "name": "grafana-15.6.0",
+      "notes": "The leading tool for querying and visualizing time series and metrics.\n\n## What's Changed\n* [grafana] Update quay.io/kiwigrid/k8s-sidecar Docker tag to v2.19.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1136\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-15.5.5...grafana-15.6.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T17:00:40Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.6.0",
+      "version": "grafana-15.6.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 497528813,
+      "name": "grafana-15.5.5",
+      "notes": "The leading tool for querying and visualizing time series and metrics.\n\n## What's Changed\n* [grafana] Regenerate values schema with helm-values-schema-json v3 by @jkroepke in https://github.com/grafana-community/helm-charts/pull/1137\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-15.5.4...grafana-15.5.5",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T16:56:20Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.5.5",
+      "version": "grafana-15.5.5"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -198,28 +220,6 @@
       "publishedAt": "2026-12-17T07:47:36Z",
       "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.3.0",
       "version": "loki-22.3.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 485993482,
-      "name": "grafana-15.3.0",
-      "notes": "The leading tool for querying and visualizing time series and metrics.\n\n## What's Changed\n* [grafana] Update quay.io/kiwigrid/k8s-sidecar Docker tag to v2.16.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1109\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-15.2.0...grafana-15.3.0",
-      "prerelease": false,
-      "publishedAt": "2026-12-17T07:38:16Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.3.0",
-      "version": "grafana-15.3.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 485582614,
-      "name": "loki-22.2.0",
-      "notes": "Helm chart for Grafana Loki supporting monolithic, simple scalable, and microservices modes.\n\n## What's Changed\n* [loki] Update docker.io/kiwigrid/k8s-sidecar Docker tag to v2.15.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1108\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/loki-22.1.1...loki-22.2.0",
-      "prerelease": false,
-      "publishedAt": "2026-12-16T23:07:19Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.2.0",
-      "version": "loki-22.2.0"
     }
   ],
   "schemaVersion": 1,

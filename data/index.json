@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:59:49.704Z",
+  "generatedAt": "2026-12-25T19:50:19.701Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -579,19 +579,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 477681808,
-        "name": "v1.52.4",
+        "id": 497466808,
+        "name": "v1.52.5",
         "prerelease": false,
-        "publishedAt": "2026-12-11T04:44:33Z",
-        "url": "https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.52.4",
-        "version": "v1.52.4"
+        "publishedAt": "2026-12-25T15:49:08Z",
+        "url": "https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.52.5",
+        "version": "v1.52.5"
       },
       "name": "VictoriaLogs",
       "previous": {
-        "publishedAt": "2026-12-11T03:26:39Z",
-        "version": "v1.56.0"
+        "publishedAt": "2026-12-25T14:14:20Z",
+        "version": "v1.57.0"
       },
-      "releaseCount": 19,
+      "releaseCount": 20,
       "repository": "VictoriaMetrics/VictoriaLogs",
       "tags": [
         "logs"
@@ -1149,19 +1149,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 472236457,
-        "name": "release-0.28.0",
+        "id": 497394663,
+        "name": "release-0.28.1",
         "prerelease": false,
-        "publishedAt": "2026-12-07T12:02:28Z",
-        "url": "https://github.com/Altinity/helm-charts/releases/tag/release-0.28.0",
-        "version": "release-0.28.0"
+        "publishedAt": "2026-12-25T14:18:23Z",
+        "url": "https://github.com/Altinity/helm-charts/releases/tag/release-0.28.1",
+        "version": "release-0.28.1"
       },
       "name": "Altinity Helm Charts",
       "previous": {
-        "publishedAt": "2026-09-24T15:55:08Z",
-        "version": "release-0.27.4"
+        "publishedAt": "2026-12-07T12:02:28Z",
+        "version": "release-0.28.0"
       },
-      "releaseCount": 13,
+      "releaseCount": 14,
       "repository": "Altinity/helm-charts",
       "tags": [
         "clickhouse",
@@ -1743,17 +1743,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 496454095,
-        "name": "grafana-mcp-0.47.2",
+        "id": 497532487,
+        "name": "grafana-15.6.0",
         "prerelease": false,
-        "publishedAt": "2026-12-24T18:07:07Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-mcp-0.47.2",
-        "version": "grafana-mcp-0.47.2"
+        "publishedAt": "2026-12-25T17:00:40Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.6.0",
+        "version": "grafana-15.6.0"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-23T19:42:28Z",
-        "version": "loki-22.6.1"
+        "publishedAt": "2026-12-25T16:56:20Z",
+        "version": "grafana-15.5.5"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
