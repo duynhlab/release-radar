@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-25T19:49:57.709Z",
+  "generatedAt": "2026-12-26T08:38:16.277Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 498173578,
+      "name": "grafana-mcp-0.48.0",
+      "notes": "MCP server for Grafana.\n\n## What's Changed\n* [grafana-mcp] Allow enabled as dependency condition by @jkroepke in https://github.com/grafana-community/helm-charts/pull/1144\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-mcp-0.47.2...grafana-mcp-0.48.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-26T07:54:36Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-mcp-0.48.0",
+      "version": "grafana-mcp-0.48.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 497677667,
+      "name": "loki-22.7.0",
+      "notes": "Helm chart for Grafana Loki supporting monolithic, simple scalable, and microservices modes.\n\n## What's Changed\n* [loki] Update loki dependency non-major updates by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1140\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/loki-22.6.2...loki-22.7.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T20:02:41Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.7.0",
+      "version": "loki-22.7.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 497672245,
+      "name": "loki-22.6.2",
+      "notes": "Helm chart for Grafana Loki supporting monolithic, simple scalable, and microservices modes.\n\n## What's Changed\n* [loki] Drop ingester replica tests duplicated in zone_test by @DrFaust92 in https://github.com/grafana-community/helm-charts/pull/1118\n* [loki] Regenerate values schema with helm-values-schema-json v3 by @jkroepke in https://github.com/grafana-community/helm-charts/pull/1139\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/loki-22.6.1...loki-22.6.2",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T19:55:34Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.6.2",
+      "version": "loki-22.6.2"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -187,39 +220,6 @@
       "publishedAt": "2026-12-18T10:29:01Z",
       "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.4.1",
       "version": "grafana-15.4.1"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 486873714,
-      "name": "loki-22.4.0",
-      "notes": "Helm chart for Grafana Loki supporting monolithic, simple scalable, and microservices modes.\n\n## What's Changed\n* [loki] Update docker.io/kiwigrid/k8s-sidecar Docker tag to v2.18.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1112\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/loki-22.3.0...loki-22.4.0",
-      "prerelease": false,
-      "publishedAt": "2026-12-17T18:57:37Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.4.0",
-      "version": "loki-22.4.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 486864275,
-      "name": "grafana-15.4.0",
-      "notes": "The leading tool for querying and visualizing time series and metrics.\n\n## What's Changed\n* [grafana] Update quay.io/kiwigrid/k8s-sidecar Docker tag to v2.18.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1111\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-15.3.0...grafana-15.4.0",
-      "prerelease": false,
-      "publishedAt": "2026-12-17T18:49:39Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.4.0",
-      "version": "grafana-15.4.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 486002308,
-      "name": "loki-22.3.0",
-      "notes": "Helm chart for Grafana Loki supporting monolithic, simple scalable, and microservices modes.\n\n## What's Changed\n* [loki] Update docker.io/kiwigrid/k8s-sidecar Docker tag to v2.16.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1110\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/loki-22.2.0...loki-22.3.0",
-      "prerelease": false,
-      "publishedAt": "2026-12-17T07:47:36Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.3.0",
-      "version": "loki-22.3.0"
     }
   ],
   "schemaVersion": 1,
