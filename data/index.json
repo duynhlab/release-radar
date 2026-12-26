@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:38:37.794Z",
+  "generatedAt": "2026-12-26T18:52:13.572Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -641,17 +641,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 491726970,
-        "name": "victoria-metrics-estimator-0.3.0",
+        "id": 498352854,
+        "name": "victoria-metrics-k8s-stack-0.102.0",
         "prerelease": false,
-        "publishedAt": "2026-12-21T19:28:59Z",
-        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-estimator-0.3.0",
-        "version": "victoria-metrics-estimator-0.3.0"
+        "publishedAt": "2026-12-26T11:45:21Z",
+        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-k8s-stack-0.102.0",
+        "version": "victoria-metrics-k8s-stack-0.102.0"
       },
       "name": "VictoriaMetrics Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-21T10:48:12Z",
-        "version": "victoria-metrics-single-0.54.0"
+        "publishedAt": "2026-12-26T11:45:19Z",
+        "version": "victoria-logs-single-0.13.16"
       },
       "releaseCount": 20,
       "repository": "VictoriaMetrics/helm-charts",
@@ -1743,17 +1743,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 498173578,
-        "name": "grafana-mcp-0.48.0",
+        "id": 498491174,
+        "name": "loki-22.8.0",
         "prerelease": false,
-        "publishedAt": "2026-12-26T07:54:36Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-mcp-0.48.0",
-        "version": "grafana-mcp-0.48.0"
+        "publishedAt": "2026-12-26T14:18:40Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.8.0",
+        "version": "loki-22.8.0"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-25T20:02:41Z",
-        "version": "loki-22.7.0"
+        "publishedAt": "2026-12-26T14:11:55Z",
+        "version": "grafana-15.7.0"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",

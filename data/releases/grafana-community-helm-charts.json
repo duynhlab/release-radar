@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-26T08:38:16.277Z",
+  "generatedAt": "2026-12-26T18:51:49.019Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 498491174,
+      "name": "loki-22.8.0",
+      "notes": "Helm chart for Grafana Loki supporting monolithic, simple scalable, and microservices modes.\n\n## What's Changed\n* [loki] Update docker.io/kiwigrid/k8s-sidecar Docker tag to v2.20.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1146\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/loki-22.7.0...loki-22.8.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-26T14:18:40Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.8.0",
+      "version": "loki-22.8.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 498484686,
+      "name": "grafana-15.7.0",
+      "notes": "The leading tool for querying and visualizing time series and metrics.\n\n## What's Changed\n* [grafana] Update quay.io/kiwigrid/k8s-sidecar Docker tag to v2.20.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1145\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-15.6.0...grafana-15.7.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-26T14:11:55Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.7.0",
+      "version": "grafana-15.7.0"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -198,28 +220,6 @@
       "publishedAt": "2026-12-18T12:30:20Z",
       "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.5.0",
       "version": "grafana-15.5.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 487764037,
-      "name": "loki-22.4.1",
-      "notes": "Helm chart for Grafana Loki supporting monolithic, simple scalable, and microservices modes.\n\n## What's Changed\n* [loki] Compress query-frontend responses again by @DrFaust92 in https://github.com/grafana-community/helm-charts/pull/1093\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/loki-22.4.0...loki-22.4.1",
-      "prerelease": false,
-      "publishedAt": "2026-12-18T11:01:29Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.4.1",
-      "version": "loki-22.4.1"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 487727573,
-      "name": "grafana-15.4.1",
-      "notes": "The leading tool for querying and visualizing time series and metrics.\n\n## What's Changed\n* [grafana] Document reading the dashboard download auth header from a file by @heytrav in https://github.com/grafana-community/helm-charts/pull/1097\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-15.4.0...grafana-15.4.1",
-      "prerelease": false,
-      "publishedAt": "2026-12-18T10:29:01Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.4.1",
-      "version": "grafana-15.4.1"
     }
   ],
   "schemaVersion": 1,
