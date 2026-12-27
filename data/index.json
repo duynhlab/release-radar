@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:52:13.572Z",
+  "generatedAt": "2026-12-27T18:52:33.999Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -2020,19 +2020,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 392340646,
-        "name": "4.7.1",
+        "id": 499821427,
+        "name": "v4.8.0",
         "prerelease": false,
-        "publishedAt": "2026-09-20T06:51:49Z",
-        "url": "https://github.com/dbcli/pgcli/releases/tag/v4.7.1",
-        "version": "v4.7.1"
+        "publishedAt": "2026-12-27T17:35:12Z",
+        "url": "https://github.com/dbcli/pgcli/releases/tag/v4.8.0",
+        "version": "v4.8.0"
       },
       "name": "pgcli",
       "previous": {
-        "publishedAt": "2026-09-19T07:51:12Z",
-        "version": "v4.7.0"
+        "publishedAt": "2026-09-20T06:51:49Z",
+        "version": "v4.7.1"
       },
-      "releaseCount": 2,
+      "releaseCount": 3,
       "repository": "dbcli/pgcli",
       "tags": [
         "postgresql",
@@ -2797,19 +2797,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 449215589,
-        "name": "Release v4.16.9",
+        "id": 499364756,
+        "name": "Release v4.17.0",
         "prerelease": false,
-        "publishedAt": "2026-11-17T21:25:20Z",
-        "url": "https://github.com/tofuutils/tenv/releases/tag/v4.16.9",
-        "version": "v4.16.9"
+        "publishedAt": "2026-12-27T09:11:44Z",
+        "url": "https://github.com/tofuutils/tenv/releases/tag/v4.17.0",
+        "version": "v4.17.0"
       },
       "name": "tenv",
       "previous": {
-        "publishedAt": "2026-11-17T20:59:57Z",
-        "version": "v4.16.8"
+        "publishedAt": "2026-11-17T21:25:20Z",
+        "version": "v4.16.9"
       },
-      "releaseCount": 17,
+      "releaseCount": 18,
       "repository": "tofuutils/tenv",
       "tags": [
         "iac",
