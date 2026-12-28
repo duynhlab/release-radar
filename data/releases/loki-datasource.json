@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-24T08:49:29.199Z",
+  "generatedAt": "2026-12-28T23:49:17.774Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 501500928,
+      "name": "loki v13.2.8",
+      "notes": "## 13.2.8\n\n- Validate the path prefix for label suggestions requests to prevent path traversals.",
+      "prerelease": false,
+      "publishedAt": "2026-12-28T21:31:16Z",
+      "url": "https://github.com/grafana/grafana-loki-datasource/releases/tag/v13.2.8",
+      "version": "v13.2.8"
+    },
     {
       "channel": "stable",
       "draft": false,

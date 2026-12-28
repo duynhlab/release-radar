@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-24T08:49:28.173Z",
+  "generatedAt": "2026-12-28T23:49:16.587Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 500717568,
+      "name": "synthetic-monitoring-agent-2.0.5",
+      "notes": "Grafana Synthetic Monitoring agent, to run private probes on Kubernetes.\n\nSource commit: https://github.com/grafana/synthetic-monitoring-agent/commit/4a4ccf48cebd13d8d063a567700014f35e85f3d3\n\nTag on source: https://github.com/grafana/synthetic-monitoring-agent/releases/tag/synthetic-monitoring-agent-2.0.5",
+      "prerelease": false,
+      "publishedAt": "2026-12-28T10:51:38Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.5",
+      "version": "synthetic-monitoring-agent-2.0.5"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-11-30T18:13:48Z",
       "url": "https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.3",
       "version": "mimir-distributed-6.2.3"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 460609982,
-      "name": "beyla-1.16.21",
-      "notes": "eBPF-based autoinstrumentation HTTP, HTTP2 and gRPC services, as well as network metrics.\n\nSource commit: https://github.com/grafana/beyla/commit/f657a5e42a1caaa93fb3faca30e82ff6d3ae0dde\n\nTag on source: https://github.com/grafana/beyla/releases/tag/beyla-1.16.21",
-      "prerelease": false,
-      "publishedAt": "2026-11-27T13:03:52Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.21",
-      "version": "beyla-1.16.21"
     }
   ],
   "schemaVersion": 1,

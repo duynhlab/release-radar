@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T09:47:33.759Z",
+  "generatedAt": "2026-12-28T23:49:42.382Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -211,17 +211,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 493037139,
-        "name": "v1.13.13",
+        "id": 501256114,
+        "name": "v1.13.14",
         "prerelease": false,
-        "publishedAt": "2026-12-22T15:08:45Z",
-        "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.13",
-        "version": "v1.13.13"
+        "publishedAt": "2026-12-28T17:59:23Z",
+        "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.14",
+        "version": "v1.13.14"
       },
       "name": "OpenTofu",
       "previous": {
-        "publishedAt": "2026-12-22T14:56:10Z",
-        "version": "v1.12.15"
+        "publishedAt": "2026-12-28T17:47:58Z",
+        "version": "v1.12.16"
       },
       "releaseCount": 20,
       "repository": "opentofu/opentofu",
@@ -1712,17 +1712,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 495350987,
-        "name": "helm-loki-7.8.0",
+        "id": 500717568,
+        "name": "synthetic-monitoring-agent-2.0.5",
         "prerelease": false,
-        "publishedAt": "2026-12-23T23:03:19Z",
-        "url": "https://github.com/grafana/helm-charts/releases/tag/helm-loki-7.8.0",
-        "version": "helm-loki-7.8.0"
+        "publishedAt": "2026-12-28T10:51:38Z",
+        "url": "https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.5",
+        "version": "synthetic-monitoring-agent-2.0.5"
       },
       "name": "Grafana Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-15T01:19:44Z",
-        "version": "k8s-monitoring-4.6.4"
+        "publishedAt": "2026-12-23T23:03:19Z",
+        "version": "helm-loki-7.8.0"
       },
       "releaseCount": 20,
       "repository": "grafana/helm-charts",
@@ -1743,17 +1743,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 498491174,
-        "name": "loki-22.8.0",
+        "id": 501271636,
+        "name": "loki-22.8.1",
         "prerelease": false,
-        "publishedAt": "2026-12-26T14:18:40Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.8.0",
-        "version": "loki-22.8.0"
+        "publishedAt": "2026-12-28T18:09:24Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.8.1",
+        "version": "loki-22.8.1"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-26T14:11:55Z",
-        "version": "grafana-15.7.0"
+        "publishedAt": "2026-12-28T18:02:01Z",
+        "version": "grafana-15.7.1"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
@@ -1773,19 +1773,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 495315040,
-        "name": "loki v13.2.7",
+        "id": 501500928,
+        "name": "loki v13.2.8",
         "prerelease": false,
-        "publishedAt": "2026-12-23T22:25:43Z",
-        "url": "https://github.com/grafana/grafana-loki-datasource/releases/tag/v13.2.7",
-        "version": "v13.2.7"
+        "publishedAt": "2026-12-28T21:31:16Z",
+        "url": "https://github.com/grafana/grafana-loki-datasource/releases/tag/v13.2.8",
+        "version": "v13.2.8"
       },
       "name": "Loki Datasource",
       "previous": {
-        "publishedAt": "2026-12-04T17:03:18Z",
-        "version": "v13.2.6"
+        "publishedAt": "2026-12-23T22:25:43Z",
+        "version": "v13.2.7"
       },
-      "releaseCount": 13,
+      "releaseCount": 14,
       "repository": "grafana/grafana-loki-datasource",
       "tags": [
         "logs",
