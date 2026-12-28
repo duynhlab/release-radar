@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:52:33.999Z",
+  "generatedAt": "2026-12-28T09:47:33.759Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -2020,19 +2020,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 499821427,
-        "name": "v4.8.0",
+        "id": 500003199,
+        "name": "v4.8.1",
         "prerelease": false,
-        "publishedAt": "2026-12-27T17:35:12Z",
-        "url": "https://github.com/dbcli/pgcli/releases/tag/v4.8.0",
-        "version": "v4.8.0"
+        "publishedAt": "2026-12-27T21:01:42Z",
+        "url": "https://github.com/dbcli/pgcli/releases/tag/v4.8.1",
+        "version": "v4.8.1"
       },
       "name": "pgcli",
       "previous": {
-        "publishedAt": "2026-09-20T06:51:49Z",
-        "version": "v4.7.1"
+        "publishedAt": "2026-12-27T17:35:12Z",
+        "version": "v4.8.0"
       },
-      "releaseCount": 3,
+      "releaseCount": 4,
       "repository": "dbcli/pgcli",
       "tags": [
         "postgresql",

@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-27T18:52:19.304Z",
+  "generatedAt": "2026-12-28T09:47:15.348Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 500003199,
+      "name": "v4.8.1",
+      "notes": "## What's Changed\n* Add repository-wide agent instructions by @j-bennet in https://github.com/dbcli/pgcli/pull/1706\n* Enable Ruff import sorting (modernize) by @j-bennet in https://github.com/dbcli/pgcli/pull/1709\n* Fix pgcli --version reporting 4.7.1 in 4.8.0 by @tonycoder-hub in https://github.com/dbcli/pgcli/pull/1708\n* Bugfix release 4.8.1 by @j-bennet in https://github.com/dbcli/pgcli/pull/1711\n\n## New Contributors\n* @tonycoder-hub made their first contribution in https://github.com/dbcli/pgcli/pull/1708\n\n**Full Changelog**: https://github.com/dbcli/pgcli/compare/v4.8.0...v4.8.1",
+      "prerelease": false,
+      "publishedAt": "2026-12-27T21:01:42Z",
+      "url": "https://github.com/dbcli/pgcli/releases/tag/v4.8.1",
+      "version": "v4.8.1"
+    },
     {
       "channel": "stable",
       "draft": false,
