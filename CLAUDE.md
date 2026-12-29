@@ -108,7 +108,7 @@ policy. When it fires, pin the previous release rather than bypassing it.
 ## Testing
 
 ```bash
-pnpm test         # vitest: unit + dom + worker projects, 313 tests
+pnpm test         # vitest: unit + dom + worker projects, 317 tests
 ```
 
 Three projects in `vitest.config.ts`:

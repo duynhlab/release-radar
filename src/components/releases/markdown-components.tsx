@@ -1,6 +1,14 @@
 import type { MarkdownComponents } from "@tanstack/markdown/react";
-import type { ComponentPropsWithoutRef } from "react";
+import { createContext, useContext, type ComponentPropsWithoutRef } from "react";
 import { classifyNoteHref, isAllowedNoteImage } from "@/lib/note-links";
+
+/**
+ * True inside a rendered markdown link. A blocked image normally becomes a link
+ * to its source, but in `[![badge](img)](url)` that would put an anchor in an
+ * anchor: the browser's parser splits the two, the DOM no longer matches
+ * React's tree, and the whole page fails hydration with error #418.
+ */
+export const InsideLink = createContext(false);
 
 function NoteLink({ href, children, ...rest }: ComponentPropsWithoutRef<"a">) {
   const kind = classifyNoteHref(href);
@@ -15,16 +23,17 @@ function NoteLink({ href, children, ...rest }: ComponentPropsWithoutRef<"a">) {
   // is not.
   return kind === "external" ? (
     <a {...rest} href={href} target="_blank" rel="noopener noreferrer nofollow ugc">
-      {children}
+      <InsideLink value={true}>{children}</InsideLink>
     </a>
   ) : (
     <a {...rest} href={href}>
-      {children}
+      <InsideLink value={true}>{children}</InsideLink>
     </a>
   );
 }
 
 function NoteImage({ src, alt, title }: ComponentPropsWithoutRef<"img">) {
+  const insideLink = useContext(InsideLink);
   const source = typeof src === "string" ? src : "";
   if (isAllowedNoteImage(source)) {
     return (
@@ -41,7 +50,7 @@ function NoteImage({ src, alt, title }: ComponentPropsWithoutRef<"img">) {
   // Blocked: no network request, alt text preserved, and never <img src="">,
   // which would make the browser re-request the current document.
   const label = alt?.trim() || "image";
-  return classifyNoteHref(source) === "external" ? (
+  return !insideLink && classifyNoteHref(source) === "external" ? (
     <a
       href={source}
       target="_blank"

@@ -1,6 +1,10 @@
 import type { MarkdownComponents } from "@tanstack/markdown/react";
-import type { ComponentPropsWithoutRef } from "react";
-import { NotePre, NoteTable } from "@/components/releases/markdown-components";
+import { useContext, type ComponentPropsWithoutRef } from "react";
+import {
+  InsideLink,
+  NotePre,
+  NoteTable,
+} from "@/components/releases/markdown-components";
 import { isAllowedNoteImage } from "@/lib/note-links";
 import { resolveReadmeHref, resolveReadmeImageSrc } from "@/lib/readme-links";
 
@@ -37,7 +41,7 @@ function readmeLink(repository: string) {
         target="_blank"
         rel="noopener noreferrer nofollow ugc"
       >
-        {children}
+        <InsideLink value={true}>{children}</InsideLink>
       </a>
     );
   };
@@ -49,6 +53,7 @@ function readmeImage(repository: string) {
     alt,
     title,
   }: ComponentPropsWithoutRef<"img">) {
+    const insideLink = useContext(InsideLink);
     const source = typeof src === "string" ? src : "";
     const resolved = resolveReadmeImageSrc(source, repository);
     if (resolved && isAllowedNoteImage(resolved)) {
@@ -65,9 +70,10 @@ function readmeImage(repository: string) {
     }
     // Blocked: no network request, alt text preserved, and never <img src="">.
     // Unlike notes, a relative path still yields a useful link — the resolved
-    // raw.githubusercontent-backed URL shows the image on GitHub.
+    // raw.githubusercontent-backed URL shows the image on GitHub. Inside a link
+    // the outer anchor already goes somewhere, so only the label is rendered.
     const label = alt?.trim() || "image";
-    return resolved ? (
+    return resolved && !insideLink ? (
       <a
         href={resolved}
         target="_blank"
