@@ -1232,6 +1232,43 @@ tools:
       includePrerelease: false
       tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
 
+  - id: flate
+    name: flate
+    category: gitops
+    repository: home-operations/flate
+    description: Render, validate and diff Flux resources without a running cluster
+    homepage: https://github.com/home-operations/flate
+    documentation: https://github.com/home-operations/flate#readme
+    tags:
+      - gitops
+      - kubernetes
+      - helm
+      - kustomize
+      - cli
+    group: fluxcd
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
+  - id: konflate
+    name: konflate
+    category: gitops
+    repository: home-operations/konflate
+    description: Read-only pull request review UI for rendered Flux diffs
+    homepage: https://github.com/home-operations/konflate
+    documentation: https://github.com/home-operations/konflate#readme
+    tags:
+      - gitops
+      - kubernetes
+      - helm
+      - kustomize
+    group: fluxcd
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^\\d+\\.\\d+\\.\\d+$"
+
   - id: cloudflared
     name: cloudflared
     category: networking
