@@ -29,8 +29,9 @@ export default defineConfig([
   reactHooks.configs.flat.recommended,
   jsxA11y.flatConfigs.recommended,
   // Catches createFileRoute property-order mistakes that silently break type
-  // inference rather than erroring.
-  ...router.configs["flat/recommended"],
+  // inference rather than erroring. The React preset adds a check for
+  // useRouterState calls that subscribe without a `select`.
+  ...router.configs["flat/react-recommended"],
   {
     settings: { react: { version: "detect" } },
     languageOptions: { globals: { ...globals.browser } },
