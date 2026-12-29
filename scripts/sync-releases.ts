@@ -28,7 +28,7 @@ const DATA_DIR = path.join(process.cwd(), "data");
 const RELEASES_DIR = path.join(DATA_DIR, "releases");
 const READMES_DIR = path.join(DATA_DIR, "readmes");
 const INDEX_PATH = path.join(DATA_DIR, "index.json");
-const FETCH_WINDOW = 10;
+const DEFAULT_FETCH_WINDOW = 10;
 
 // A corrupt or schema-invalid data file must not crash the whole sync run:
 // warn, treat as absent, and let the fetch rebuild it.
@@ -57,11 +57,12 @@ async function fetchRawReleases(
   tool: Tool,
 ): Promise<RawGitHubRelease[]> {
   const { owner, repo } = splitRepository(tool.repository);
+  const perPage = tool.release.fetchWindow ?? DEFAULT_FETCH_WINDOW;
   if (tool.release.strategy === "github-releases") {
     const { data } = await octokit.rest.repos.listReleases({
       owner,
       repo,
-      per_page: FETCH_WINDOW,
+      per_page: perPage,
     });
     return data as RawGitHubRelease[];
   }
@@ -70,7 +71,7 @@ async function fetchRawReleases(
   const { data: tags } = await octokit.rest.repos.listTags({
     owner,
     repo,
-    per_page: FETCH_WINDOW,
+    per_page: perPage,
   });
   const releases: RawGitHubRelease[] = [];
   for (const tag of tags) {

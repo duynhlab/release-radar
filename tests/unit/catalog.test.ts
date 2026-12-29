@@ -90,6 +90,16 @@ tools:
     expect(() => parseCatalog(bad)).toThrow(/regular expression/);
   });
 
+  it("accepts a fetchWindow only within GitHub's page size", () => {
+    const withWindow = (value: string) =>
+      validYaml.trimEnd() + `\n      fetchWindow: ${value}\n`;
+    expect(parseCatalog(validYaml).tools[0].release.fetchWindow).toBeUndefined();
+    expect(parseCatalog(withWindow("100")).tools[0].release.fetchWindow).toBe(100);
+    for (const bad of ["0", "101", "1.5"]) {
+      expect(() => parseCatalog(withWindow(bad))).toThrow(CatalogError);
+    }
+  });
+
   it("rejects an unknown category", () => {
     const bad = validYaml.replace("category: gitops", "category: nonsense");
     // Without this, renaming the fixture's slug makes the replace a silent
