@@ -59,6 +59,13 @@ export const ReleaseConfigSchema = z.object({
   includePrerelease: z.boolean().default(false),
   tagPattern: regexString.optional(),
   ignorePattern: regexString.optional(),
+  /**
+   * How many of the newest releases (or tags) each sync looks at; 10 if unset.
+   * Raise it for monorepos that publish many packages at once, where the one
+   * tagPattern selects would otherwise fall outside the window. 100 is GitHub's
+   * page size limit.
+   */
+  fetchWindow: z.number().int().min(1).max(100).optional(),
 });
 
 export const GroupSchema = z.object({

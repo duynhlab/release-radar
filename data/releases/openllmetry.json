@@ -1,0 +1,121 @@
+{
+  "generatedAt": "2026-12-29T10:58:24.686Z",
+  "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 492964109,
+      "name": "0.64.2",
+      "notes": "## v0.64.2 (2026-12-22)\n\n### Fix\n\n- **instrumentation**: support opentelemetry-api 1.46 logs API location (#4975)\n- **writer**: record error.type on failed spans (#4873)\n- **sagemaker**: end the stream span on early exit or a mid-stream error (#4652)\n- **anthropic**: record the structured output schema from output_config (#4794)\n- **openai**: redact credential headers before recording gen_ai.headers (#4843)\n- **cohere**: handle None token counters and embedding choice events (#4515)\n- **litellm**: tag token usage with gen_ai.token.type (#4533)\n- **litellm**: record seed, stop sequences and penalty request attributes (#4607)\n- **google-generativeai**: record error.type on failed spans (#4879)\n- **cohere**: record error.type on failed spans (#4874)\n- **voyageai**: record error.type on failed spans (#4880)\n- **milvus**: capture span attributes for positionally-passed arguments (#4707)\n- **lancedb**: capture span attributes for positionally-passed arguments (#4695)\n- **voyageai**: capture span attributes for positionally-passed arguments (#4694)\n- **litellm**: normalize the remaining LiteLLM provider prefixes to OTel gen_ai.provider.name values (#4407)\n- **sagemaker**: set gen_ai.provider.name on sagemaker spans (#4847)\n- **bedrock**: keep tool calls and finish reason on streamed Nova invoke_model (#4631)\n- **openai**: record request seed, stop sequences and output type on chat spans (#4859)\n- **anthropic**: strip NotGiven/Omit sentinels from request kwargs before telemetry (#4862)\n\n[main f4d2db420] bump: version 0.64.1 → 0.64.2\n 68 files changed, 91 insertions(+), 67 deletions(-)",
+      "prerelease": false,
+      "publishedAt": "2026-12-22T14:17:33Z",
+      "url": "https://github.com/traceloop/openllmetry/releases/tag/0.64.2",
+      "version": "0.64.2"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 481775521,
+      "name": "0.64.1",
+      "notes": "## v0.64.1 (2026-12-14)\n\n### Fix\n\n- **sdk**: do not mutate the caller's resource_attributes (#4878)\n- **anthropic**: keep stream finish_reasons when the response has no content blocks (#4861)\n- **mcp**: record every content block on the mcp client tool span (#4860)\n- **anthropic**: stop tracing cached raw/streaming accessors after uninstrument (#4864)\n- **openai**: honour language-model suppression key in responses wrappers (#4865)\n- **openai**: use call_id as the Responses tool call id (#4632)\n- **mistralai**: record gen_ai.response.finish_reasons and request parameters on chat spans (#4742)\n- **mistralai**: keep streams usable as context managers (#4510)\n- **mistralai**: record prompts passed as plain dict messages (#4509)\n- **sdk**: support opentelemetry-sdk 1.46 logs API (#4825)\n- **transformers**: import LogRecord from the public logs API for SDK 1.46 (#4821)\n\n[main ae6f5f609] bump: version 0.64.0 → 0.64.1\n 68 files changed, 83 insertions(+), 67 deletions(-)",
+      "prerelease": false,
+      "publishedAt": "2026-12-14T14:29:14Z",
+      "url": "https://github.com/traceloop/openllmetry/releases/tag/0.64.1",
+      "version": "0.64.1"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 476320962,
+      "name": "0.64.0",
+      "notes": "## v0.64.0 (2026-12-10)\n\n### Feat\n\n- **together**: instrument streaming responses (#4772)\n- **together**: support together SDK 2.x/3.x, async clients and OTel GenAI semconv (#4751)\n\n### Fix\n\n- **openai-agents**: emit one assistant output message per response (#3351)\n- **openai**: keep input messages on base64 image prompts without an uploader (#4774)\n- **openai**: record metrics for background responses on retrieve and cancel (#4734)\n- **sdk**: raise on failed dataset row and column delete and keep local state (#4775)\n- **openai**: keep generator messages and tools intact in chat requests (#4806)\n- **sdk**: drop or convert non-scalar association properties on metrics (#4805)\n- **sdk**: stop agent names leaking from sync generator @agents (#4777)\n- **google-generativeai**: record request params, system instruction, tools and response schema from config (#4758)\n- **sdk**: remove pydantic v2 deprecation warnings in prompts (#4755)\n- **mcp**: inject traceparent into request _meta when it is absent (#4757)\n- **sdk**: treat TRACELOOP_TRACING_ENABLED=false like enabled=False in init (#4756)\n- **mcp**: mark object-shaped mcp error results as errors in stream writer (#4746)\n- **semconv**: restore cache token compatibility aliases on SpanAttributes (#4667)\n- **sdk**: stop decorator input/output serialization errors crashing functions (#4776)\n- **google-generativeai**: record input messages for tuple, Content and dict contents (#4773)\n- **openai**: return unparseable raw responses untraced instead of raising (#4754)\n- **anthropic**: end span with error status when a sync anthropic stream fails (#4752)\n- **mcp**: keep fastmcp client-only imports working when instrumented (#4753)\n- **traceloop-sdk**: restore gen_ai.client.operation.duration histogram view (#4706)\n- **openai**: record duration and token metrics for responses create and parse (#4713)\n\n[main 3ea98667a] bump: version 0.63.1 → 0.64.0\n 68 files changed, 97 insertions(+), 67 deletions(-)",
+      "prerelease": false,
+      "publishedAt": "2026-12-10T07:44:03Z",
+      "url": "https://github.com/traceloop/openllmetry/releases/tag/0.64.0",
+      "version": "0.64.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 447472745,
+      "name": "0.63.1",
+      "notes": "## v0.63.1 (2026-11-16)\n\n### Fix\n\n- **sdk**: replace deprecated cuid with cuid2 to resolve sonatype-2023-2645 (#4187)\n\n[main 864f85910] bump: version 0.63.0 → 0.63.1\n 68 files changed, 73 insertions(+), 67 deletions(-)",
+      "prerelease": false,
+      "publishedAt": "2026-11-16T19:09:47Z",
+      "url": "https://github.com/traceloop/openllmetry/releases/tag/0.63.1",
+      "version": "0.63.1"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 435036648,
+      "name": "0.63.0",
+      "notes": "## v0.63.0 (2026-11-05)\n\n### Feat\n\n- **sdk**: add trace_content parameter to Traceloop.init() (#4565)\n\n### Fix\n\n- **mcp**: don't let a tracing failure in send_request return None (#4672)\n- **mcp**: nested async with Client leaks the session span context (#4622)\n- **mcp**: stop @dont_throw from swallowing wrapped-call exceptions (#4589)\n- **vertexai**: count thinking tokens in gen_ai.usage.output_tokens (#4613)\n- **google-generativeai**: count thinking tokens in gen_ai.usage.output_tokens (#4603)\n- **bedrock**: trace invoke_model* calls whose body is a file-like object (#4602)\n- **openai**: preserve non-ASCII characters in JSON span attributes (#4566)\n- **google-generativeai**: correct version to match released package version (#4573)\n- **crewai**: correct __version__ to match released package version (#4571)\n- **sdk**: declare requests and httpx as runtime dependencies (#4543)\n- **openai**: remove completed responses from the global responses dict (#4531)\n\n[main e3d651a0c] bump: version 0.62.4 → 0.63.0\n 68 files changed, 87 insertions(+), 67 deletions(-)",
+      "prerelease": false,
+      "publishedAt": "2026-11-05T10:08:57Z",
+      "url": "https://github.com/traceloop/openllmetry/releases/tag/0.63.0",
+      "version": "0.63.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 399046193,
+      "name": "0.62.4",
+      "notes": "## v0.62.4 (2026-09-29)\n\n### Fix\n\n- **groq**: record token usage and duration metrics for streaming responses (#4439)\n- **mcp**: end the session span when Client.__aexit__ is cancelled (#4517)\n- **mcp**: honor TRACELOOP_TRACE_CONTENT on the client path (#4466)\n- **openai**: don't crash tracing responses.with_raw_response.create(stream=True) (#4477)\n- **mistralai**: record chunked assistant content instead of dropping it (#4478)\n- **langchain**: keep objects out of association properties (#4467)\n- **crewai**: stop the __dict__ walk leaking credentials onto spans (#4465)\n\n[main be498301c] bump: version 0.62.3 → 0.62.4\n 66 files changed, 77 insertions(+), 65 deletions(-)",
+      "prerelease": false,
+      "publishedAt": "2026-09-29T10:41:17Z",
+      "url": "https://github.com/traceloop/openllmetry/releases/tag/0.62.4",
+      "version": "0.62.4"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 367782810,
+      "name": "0.62.3",
+      "notes": "## v0.62.3 (2026-08-10)\n\n### Fix\n\n- **litellm**: register instrumentation in commitizen version files (#4408)\n\n[main 62e24c2ff] bump: version 0.62.2 → 0.62.3\n 66 files changed, 71 insertions(+), 65 deletions(-)",
+      "prerelease": false,
+      "publishedAt": "2026-08-10T08:49:01Z",
+      "url": "https://github.com/traceloop/openllmetry/releases/tag/0.62.3",
+      "version": "0.62.3"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 367442880,
+      "name": "0.62.2",
+      "notes": "## v0.62.2 (2026-08-09)\n\n### Fix\n\n- **sdk,openai-agents**: stop entity names leaking onto sibling and parent spans (#4405)\n\n[main c2f3f45e2] bump: version 0.62.1 → 0.62.2\n 64 files changed, 69 insertions(+), 63 deletions(-)",
+      "prerelease": false,
+      "publishedAt": "2026-08-09T10:06:30Z",
+      "url": "https://github.com/traceloop/openllmetry/releases/tag/0.62.2",
+      "version": "0.62.2"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 345900554,
+      "name": "0.62.1",
+      "notes": "## v0.62.1 (2026-06-28)\n\n### Fix\n\n- bump version problem (#4332)\n\n[main 93429cfb9] bump: version 0.62.0 → 0.62.1\n 64 files changed, 69 insertions(+), 63 deletions(-)",
+      "prerelease": false,
+      "publishedAt": "2026-06-28T12:09:56Z",
+      "url": "https://github.com/traceloop/openllmetry/releases/tag/0.62.1",
+      "version": "0.62.1"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 345890326,
+      "name": "0.62.0",
+      "notes": "## v0.62.0 (2026-06-28)\n\n### Feat\n\n- **instrumentation**: Add litellm package instrumentation (#4322)\n\n### Fix\n\n- **sdk**: @agent decorator no longer overwrites enclosing @workflow name (#4288)\n- **langchain**: emit cache creation tokens (#4261)\n- **vertexai**: emit cache tokens (#4263)\n- **writer**: emit cache tokens (#4262)\n- **llamaindex**: emit cache tokens (#4260)\n- **bedrock**: emit cache tokens (#4241)\n- **mistralai**: emit input cache tokens (#4238)\n\n[main a00d2a333] bump: version 0.61.0 → 0.62.0\n 64 files changed, 79 insertions(+), 63 deletions(-)",
+      "prerelease": false,
+      "publishedAt": "2026-06-28T11:00:26Z",
+      "url": "https://github.com/traceloop/openllmetry/releases/tag/0.62.0",
+      "version": "0.62.0"
+    }
+  ],
+  "schemaVersion": 1,
+  "tool": {
+    "id": "openllmetry",
+    "name": "OpenLLMetry",
+    "repository": "traceloop/openllmetry"
+  }
+}

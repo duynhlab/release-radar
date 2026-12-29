@@ -53,7 +53,7 @@ Fix pgaudit tag pattern          → fix(catalog): correct pgaudit tag pattern
 ## Project Overview
 
 Personal DevOps/SRE release tracker: a Git-backed catalog that follows new
-releases of infrastructure tools on GitHub. Currently **101 tools** across 12
+releases of infrastructure tools on GitHub. Currently **103 tools** across 12
 groups and 11 categories.
 
 A category says **what a tool is for**, and a tool has exactly one. How it ships
@@ -108,7 +108,7 @@ policy. When it fires, pin the previous release rather than bypassing it.
 ## Testing
 
 ```bash
-pnpm test         # vitest: unit + dom + worker projects, 317 tests
+pnpm test         # vitest: unit + dom + worker projects, 318 tests
 ```
 
 Three projects in `vitest.config.ts`:
@@ -202,7 +202,7 @@ config/tools.yaml → Actions sync (2x/day, 09:17 + 21:17 ICT) → data/*.json
                   → TanStack Start prerender → Cloudflare Workers
 ```
 
-- **113 prerendered pages**: 1 home + 11 categories + 101 tools. `check:bundle`
+- **115 prerendered pages**: 1 home + 11 categories + 103 tools. `check:bundle`
   derives this from `CATEGORIES.length` — don't reintroduce a literal count.
 - `data/` is **generated**. Never edit by hand.
 - Scheduled runs are best-effort: observed 1.5–3.5h late.

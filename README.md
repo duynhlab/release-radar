@@ -9,7 +9,7 @@ flowchart TD
     sync["GitHub Actions<br/>2×/day · 09:17 + 21:17 ICT"]
     api["GitHub Releases API"]
     data["data/*.json<br/>release history · max 20/tool"]
-    build["TanStack Start<br/>prerender · 113 pages"]
+    build["TanStack Start<br/>prerender · 115 pages"]
     cf["Cloudflare Workers"]
 
     catalog --> sync
@@ -28,7 +28,7 @@ data, look at `data/`, not the frontend.
 
 - **Data is committed to Git** — history and diffs for free, no rate limits at
   view time, trivially forkable. Modeled after fluxcd/flux-schema.
-- **Fully prerendered** — all 113 pages are generated at build time from the
+- **Fully prerendered** — all 115 pages are generated at build time from the
   validated catalog, so the prerendered set and the 404-free set are the same
   set by construction.
 - **The catalog index is code-generated, release notes are static assets.**
@@ -48,9 +48,9 @@ data, look at `data/`, not the frontend.
 | `pnpm dev` | Vite dev server |
 | `pnpm validate:catalog` | Validate `config/tools.yaml` + regenerate JSON schema |
 | `pnpm sync` | Fetch releases from GitHub (needs `GITHUB_TOKEN`) |
-| `pnpm test` | Vitest: unit + dom + worker projects (317 tests) |
+| `pnpm test` | Vitest: unit + dom + worker projects (318 tests) |
 | `pnpm lint` / `pnpm typecheck` | ESLint / tsc |
-| `pnpm build` | Production build + prerender (113 pages) |
+| `pnpm build` | Production build + prerender (115 pages) |
 | `pnpm audit:markdown` | Inventory the release-note corpus; `--check` gates the unsafe findings |
 | `pnpm check:bundle` | Prove release notes stay out of the worker |
 | `pnpm preview` | Build + serve on workerd (Cloudflare runtime) locally |
@@ -107,11 +107,13 @@ would typecheck against APIs that aren't there at run time.
 
 Tag-pattern tips: most tools want `^v\d+\.\d+\.\d+$`. Grafana needs
 `(\+security-\d+)?` appended. OTel Collector releases from the `-releases`
-repo.
+repo. A monorepo that publishes many packages at once (OpenInference: 35+) also
+needs `fetchWindow` (max 100), or the package `tagPattern` selects never shows up
+among the 10 releases a sync looks at.
 
 ## Sync behavior
 
-- Fetches the ~10 latest releases per repo (never `/releases/latest`, which
+- Fetches the 10 latest releases per repo, or `release.fetchWindow` (never `/releases/latest`, which
   skips prereleases and sorts by `created_at`).
 - Filters drafts, prereleases (unless enabled), and tags not matching
   `tagPattern` / matching `ignorePattern` — including retroactively on stored
