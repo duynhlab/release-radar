@@ -1,6 +1,94 @@
 {
-  "generatedAt": "2026-10-19T14:35:42.742Z",
+  "generatedAt": "2026-12-27T18:52:31.446Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 499364756,
+      "name": "Release v4.17.0",
+      "notes": "## Changelog\n* 5fb5a048d9c5bf409ad2c616f3f495668cd45a0f Merge pull request #691 from Bungic/fix/download-http-status\n* b19e1af0bdb4882389f1c2128730869c24dd75c3 Merge pull request #679 from tofuutils/dependabot/github_actions/actions/setup-go-7.1.0\n* bce36656893e2b28639de124604febb705897038 Merge pull request #692 from tofuutils/dependabot/github_actions/golangci/golangci-lint-action-10.0.0\n* 81b33b332785a5c384fcd1b036352fa1eacb0b46 Merge pull request #699 from DreamsOfImran/cosign-v3\n* 312e8c59770cad27cf7e985a668a8329fcca2d39 Upgrade release signing to cosign v3\n* e9220b8993e8bfc5500d5f333e9ec1a813e57372 Merge pull request #678 from tofuutils/dependabot/go_modules/github.com/PuerkitoBio/goquery-1.14.0\n* c64c5a9e5b73a3406b86b9ec4071f28e26a7ab22 Merge pull request #696 from Neaj-Morshad-101/fix/sigterm-stale-lock\n* 6c7613a98e265962a3504f1f350b00ebc9988fb3 Merge pull request #689 from Akshita-Sahu/test/limitedcopy-unit-tests\n* 796d45f1aa36afed680c5b06bf971a3d6328ab21 Merge pull request #682 from tofuutils/dependabot/github_actions/sigstore/cosign-installer-4.1.4\n* 133020e0b2fc74d9d5debca362ee841d3df8bc24 Merge pull request #683 from tofuutils/dependabot/go_modules/github.com/charmbracelet/bubbletea-1.3.11\n* e7bc51976a976399eb5d4fc7cf58e9ccbf22b3e5 go: bump github.com/charmbracelet/bubbletea from 1.3.10 to 1.3.11\n* edea76cf34db90d38bd76cb5801a7ac52fd35a23 Merge pull request #684 from tofuutils/dependabot/go_modules/github.com/charmbracelet/bubbles-1.0.1\n* 55cd62c42118975b21babb585ef76d178a12c604 Merge pull request #685 from tofuutils/dependabot/go_modules/github.com/charmbracelet/lipgloss-1.1.1\n* 19b8df1d21cab8a85aaf1bc8115afcdc1e33cb62 Merge pull request #697 from tofuutils/dependabot/go_modules/github.com/zclconf/go-cty-1.20.1\n* 6c2bb24dce87fa124cfcad13924deebb68a2adec test: silence gosec on the lock test re-running itself\n* a12e059153589b6ffce80707b06a1c89bd0ee1b9 go: bump github.com/zclconf/go-cty from 1.20.0 to 1.20.1\n* dc234e20ee3da0d31cd935e6f4d30efc109410a6 test(limitedcopy): fix golangci-lint issues\n* ceb94a34cabc1b00334499fc43f9ec1ef4f29033 Merge pull request #688 from tofuutils/dependabot/go_modules/github.com/hashicorp/hcl/v2-2.26.0\n* a5dbfbc79c0bc03ba37a94df8f17f195bd306270 Merge pull request #693 from Dzhodddi/fix/test-race-and-make-clean\n* cdfbc94330b5b24d6e250003c079b770ef94cb1d Merge pull request #695 from Dzhodddi/test/terragrunt-parser\n* 22fb6ea4006d5bc160a74b024c53c7a113d8b963 Merge pull request #694 from Dzhodddi/test/toml-parser\n* 9f7958f47139e610e9e2d51e8134a3cd0efeb9e8 chore: add changelog entry for #696\n* 49443e3ead5b588ddd83e0cf7a3b91573a7e7218 fix: remove the install lock file on SIGTERM\n* e7a7f5c28f6a9f85fc7c47c8ca409a8b64ae6e2d test(terragruntparser): add unit tests for version constraint parsing\n* 4067fad078d6e976e7c2bf518af8f175a87d4c0e test(tomlparser): add unit tests for RetrieveVersion\n* 7c93ac8c2938a5a865876e801737b2d1924ddd4c fix: data race in github tests, make clean, and missing tf build\n* 9e68d7047b39cb839aaf4e7dfe45cdb1d5bc2156 gh-actions: bump golangci/golangci-lint-action from 9.3.0 to 10.0.0\n* 71ebae69d9a00d73f77bc87d57067feae9c47cab fix: leave the query out of the HTTP status error\n* 172bb0256ab85da51021060d7b5f8261a178bddb fix(download): return an error on an HTTP error status\n* 503a0fdddbb91082bbacf3175414e0e368fbbbe3 refactor(limitedcopy): remove unreachable switch case in Copy\n* e845f0fad12ec5f70603f40f98fa41e9dd2f5623 test(limitedcopy): add unit tests for Copy and FilterEOF\n* f7710d14750dae5dc50bd56afc18b4c8cad26187 Merge pull request #642 from eddyflores100-lang/docs/51-openssf-badge\n* 218c702bbb23172708b5ddb3222d6391719696c3 docs: use the live OpenSSF Best Practices badge\n* c4cdaf58e9ef42b25a6ee41a6da42b3811fa36fb go: bump github.com/hashicorp/hcl/v2 from 2.24.0 to 2.26.0\n* 4c37a8b4e81f1f9a558425bdca768a8905e565db docs: point OpenSSF badge to the tenv project\n* 8afa61a653af9d197446cecf37c9b2d353878403 go: bump github.com/charmbracelet/lipgloss from 1.1.0 to 1.1.1\n* b6b853842a0e5b1d2d105f5d5aaa3f4ffb0a33cf go: bump github.com/charmbracelet/bubbles from 1.0.0 to 1.0.1\n* f5b51c8a615e10648baf59107daaabc5907348fc gh-actions: bump sigstore/cosign-installer from 4.1.3 to 4.1.4\n* 8397a375edff5a0a41221aa85557881e4eb9c4bb Merge pull request #654 from David-Uka/fix/ignore-hidden-iac-files\n* c3830454ac9c4df50e161fc708f8ca4c558d9668 Merge remote-tracking branch 'origin/main' into fix/ignore-hidden-iac-files\n* 909801de6de264d035d32f0d08f19e95bd1c7132 gh-actions: bump actions/setup-go from 6.5.0 to 7.1.0\n* 7dd9ea67029cca242dd4adf1cbb4eb42d5c4ebc6 go: bump github.com/PuerkitoBio/goquery from 1.13.0 to 1.14.0\n* d89268bc4b4466e11406f8127030e02c89861f12 test(iac): build the config with DefaultConfig\n* 662dd4d67fd9326b929a7f1c01a633c81ec4be27 docs: mention that hidden IAC files are ignored\n* 646e850c0e8174e48a7687c39f34a3accc3a08af add changelog entry\n* 9de7ad189dc0deff770a016d3d8e5f8d9a1b49c4 fix(iac): ignore hidden files when reading required_version\n* 7b6e39a3688525cf569f1c5ba6278c44411ac20a docs: match OpenSSF badge style with row (for-the-badge)\n* 297bc8676fa62bc90c2969c0e6a8742671030643 docs: add OpenSSF Best Practices badge (#51)",
+      "prerelease": false,
+      "publishedAt": "2026-12-27T09:11:44Z",
+      "url": "https://github.com/tofuutils/tenv/releases/tag/v4.17.0",
+      "version": "v4.17.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 449215589,
+      "name": "Release v4.16.9",
+      "notes": "## Changelog\n* 9c635bc0f79376c89ed98d5299a688470550014c feat: tune PPA build\n* 3e039aa6221c66959869dffecd782498ba583a8c fix: ppa build",
+      "prerelease": false,
+      "publishedAt": "2026-11-17T21:25:20Z",
+      "url": "https://github.com/tofuutils/tenv/releases/tag/v4.16.9",
+      "version": "v4.16.9"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 449190826,
+      "name": "Release v4.16.8",
+      "notes": "## Changelog\n* 0b9f0d0a57f4c0573dcaabeb322b99f345b5e8d8 fix: ppa build",
+      "prerelease": false,
+      "publishedAt": "2026-11-17T20:59:57Z",
+      "url": "https://github.com/tofuutils/tenv/releases/tag/v4.16.8",
+      "version": "v4.16.8"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 449148913,
+      "name": "Release v4.16.7",
+      "notes": "## Changelog\n* 076b85f4d7297d2381a08bfd02a2d65022a6b5df fix: ppa build",
+      "prerelease": false,
+      "publishedAt": "2026-11-17T20:18:36Z",
+      "url": "https://github.com/tofuutils/tenv/releases/tag/v4.16.7",
+      "version": "v4.16.7"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 449128938,
+      "name": "Release v4.16.6",
+      "notes": "## Changelog\n* 4d19d8319d70a567c64d94442205a1a327d65a11 fix: ppa build",
+      "prerelease": false,
+      "publishedAt": "2026-11-17T19:59:20Z",
+      "url": "https://github.com/tofuutils/tenv/releases/tag/v4.16.6",
+      "version": "v4.16.6"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 449101943,
+      "name": "Release v4.16.5",
+      "notes": "## Changelog\n* 0dfe98324e9af0a5263cefc5f5f8d7cf5c24fc7f fix: post-release steps",
+      "prerelease": false,
+      "publishedAt": "2026-11-17T19:33:18Z",
+      "url": "https://github.com/tofuutils/tenv/releases/tag/v4.16.5",
+      "version": "v4.16.5"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 448890041,
+      "name": "Release v4.16.4",
+      "notes": "## Changelog\n* 7470d994dd1eb6199ae23dca5f0b92a6246ad1ea gh-actions: bump sigstore/cosign-installer from 4.1.2 to 4.1.3 (#670)\n* 1fc8bd257be71278e68a9695a5e4bb3c95fc56ff gh-actions: bump docker/setup-buildx-action from 4.1.0 to 4.4.1 (#659)\n* 87921cdb89ddc2c17625a948f0483915ed37ad06 gh-actions: bump goreleaser/goreleaser-action from 7.2.3 to 7.3.0 (#660)\n* 9d490a0c9c80295dc1ec28de0aa2912a911cb203 gh-actions: bump docker/login-action from 4.7.0 to 4.8.0 (#661)\n* b6bcfaa0b9186f91a33239274db6d36390745e53 feat: Update SECURITY.md links (#669)\n* 13d64c1f9666d71a633d293ad389c0400ae86d22 fix: Workflow permissions to publish-chocolatey (#667)\n* 33b8d2f9f98a3b4196ef5959ffbf2d905176ee36 Potential fix for code scanning alert no. 11: Workflow does not contain permissions (#665)\n* 0a195afd5cb1dfe69a58c6caa4ee07c28e9637b2 Potential fix for code scanning alert no. 4: Workflow does not contain permissions (#666)\n* 4ba03cbf199b5d3d8153a9354b42b59aa628adb0 Potential fix for code scanning alert no. 12: Workflow does not contain permissions (#663)\n* ccbf01173f7ba03ff453d11a2b85fa22fb7e191f ci: add build provenance attestation to release workflow (#657)\n* 3fa9ac9d366683da03b9bff9f684abbe060c30e0 feat: Pin action to the full-length commit SHA (#655)\n* 874a835ed3925d879cfe6403dd6697752b1342d5 fix: Fix golangci-lint warnings (#656)",
+      "prerelease": false,
+      "publishedAt": "2026-11-17T16:20:22Z",
+      "url": "https://github.com/tofuutils/tenv/releases/tag/v4.16.4",
+      "version": "v4.16.4"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 448704916,
+      "name": "Release v4.16.3",
+      "notes": "## Changelog\n* 7470d994dd1eb6199ae23dca5f0b92a6246ad1ea gh-actions: bump sigstore/cosign-installer from 4.1.2 to 4.1.3 (#670)\n* 1fc8bd257be71278e68a9695a5e4bb3c95fc56ff gh-actions: bump docker/setup-buildx-action from 4.1.0 to 4.4.1 (#659)\n* 87921cdb89ddc2c17625a948f0483915ed37ad06 gh-actions: bump goreleaser/goreleaser-action from 7.2.3 to 7.3.0 (#660)\n* 9d490a0c9c80295dc1ec28de0aa2912a911cb203 gh-actions: bump docker/login-action from 4.7.0 to 4.8.0 (#661)\n* b6bcfaa0b9186f91a33239274db6d36390745e53 feat: Update SECURITY.md links (#669)\n* 13d64c1f9666d71a633d293ad389c0400ae86d22 fix: Workflow permissions to publish-chocolatey (#667)\n* 33b8d2f9f98a3b4196ef5959ffbf2d905176ee36 Potential fix for code scanning alert no. 11: Workflow does not contain permissions (#665)\n* 0a195afd5cb1dfe69a58c6caa4ee07c28e9637b2 Potential fix for code scanning alert no. 4: Workflow does not contain permissions (#666)\n* 4ba03cbf199b5d3d8153a9354b42b59aa628adb0 Potential fix for code scanning alert no. 12: Workflow does not contain permissions (#663)\n* ccbf01173f7ba03ff453d11a2b85fa22fb7e191f ci: add build provenance attestation to release workflow (#657)\n* 3fa9ac9d366683da03b9bff9f684abbe060c30e0 feat: Pin action to the full-length commit SHA (#655)\n* 874a835ed3925d879cfe6403dd6697752b1342d5 fix: Fix golangci-lint warnings (#656)",
+      "prerelease": false,
+      "publishedAt": "2026-11-17T13:57:55Z",
+      "url": "https://github.com/tofuutils/tenv/releases/tag/v4.16.3",
+      "version": "v4.16.3"
+    },
     {
       "channel": "stable",
       "draft": false,

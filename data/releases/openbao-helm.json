@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-11-06T09:21:56.795Z",
+  "generatedAt": "2026-12-18T08:12:42.111Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 487091127,
+      "name": "openbao-0.30.9",
+      "notes": "Official OpenBao Chart\n\n## What's Changed\n* chore: bump openbao-snapshot-agent to v0.5.0 by @Nerkho in https://github.com/openbao/openbao-helm/pull/277\n* chore: bump OpenBao to 2.7.4 by @pree in https://github.com/openbao/openbao-helm/pull/283\n\n\n**Full Changelog**: https://github.com/openbao/openbao-helm/compare/openbao-0.30.8...openbao-0.30.9",
+      "prerelease": false,
+      "publishedAt": "2026-12-17T22:03:11Z",
+      "url": "https://github.com/openbao/openbao-helm/releases/tag/openbao-0.30.9",
+      "version": "openbao-0.30.9"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 451859860,
+      "name": "openbao-0.30.8",
+      "notes": "Official OpenBao Chart\n\n## What's Changed\n* chore: bump OpenBao to 2.7.3 by @pree in https://github.com/openbao/openbao-helm/pull/276\n\n\n**Full Changelog**: https://github.com/openbao/openbao-helm/compare/openbao-0.30.7...openbao-0.30.8",
+      "prerelease": false,
+      "publishedAt": "2026-11-19T19:57:39Z",
+      "url": "https://github.com/openbao/openbao-helm/releases/tag/openbao-0.30.8",
+      "version": "openbao-0.30.8"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -198,28 +220,6 @@
       "publishedAt": "2026-06-17T12:50:10Z",
       "url": "https://github.com/openbao/openbao-helm/releases/tag/openbao-0.28.4",
       "version": "openbao-0.28.4"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 326826596,
-      "name": "openbao-0.28.3",
-      "notes": "Official OpenBao Chart\n\n## What's Changed\n* chore: improve openshift deployment by @karras in https://github.com/openbao/openbao-helm/pull/183\n* chore: bump OpenBao to v2.5.4 by @pree in https://github.com/openbao/openbao-helm/pull/184\n\n\n**Full Changelog**: https://github.com/openbao/openbao-helm/compare/openbao-0.28.2...openbao-0.28.3",
-      "prerelease": false,
-      "publishedAt": "2026-05-21T11:10:02Z",
-      "url": "https://github.com/openbao/openbao-helm/releases/tag/openbao-0.28.3",
-      "version": "openbao-0.28.3"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 321919608,
-      "name": "openbao-0.28.2",
-      "notes": "Official OpenBao Chart\n\n## What's Changed\n* fix: switch to certified red hat registry images for openshift by @karras in https://github.com/openbao/openbao-helm/pull/181\n\n\n**Full Changelog**: https://github.com/openbao/openbao-helm/compare/openbao-0.28.1...openbao-0.28.2",
-      "prerelease": false,
-      "publishedAt": "2026-05-13T14:33:31Z",
-      "url": "https://github.com/openbao/openbao-helm/releases/tag/openbao-0.28.2",
-      "version": "openbao-0.28.2"
     }
   ],
   "schemaVersion": 1,

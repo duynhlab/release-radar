@@ -34,6 +34,9 @@ groups:
   temporal:
     name: Temporal
     homepage: https://temporal.io
+  containers:
+    name: Containers
+    homepage: https://www.opencontainers.org/
 
 tools:
   - id: kubernetes
@@ -562,6 +565,24 @@ tools:
       includePrerelease: false
       tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
 
+  - id: opa-envoy-plugin
+    name: OPA Envoy Plugin
+    category: security
+    repository: open-policy-agent/opa-envoy-plugin
+    description: OPA-based external authorization plugin for Envoy Proxy
+    homepage: https://github.com/open-policy-agent/opa-envoy-plugin
+    documentation: https://github.com/open-policy-agent/opa-envoy-plugin#readme
+    tags:
+      - opa
+      - policy
+      - envoy
+      - proxy
+      - authorization
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+(-envoy)?(-\\d+)?$"
+
   - id: flux-operator
     name: Flux Operator
     category: gitops
@@ -696,7 +717,7 @@ tools:
   - id: tempo-operator
     name: Tempo Operator
     category: observability
-    repository: grafana/tempo-operator
+    repository: grafana-community/tempo-operator
     description: Kubernetes operator for Grafana Tempo
     homepage: https://grafana.com
     documentation: https://grafana.com/docs/tempo/latest/setup/operator/
@@ -1040,6 +1061,36 @@ tools:
       includePrerelease: false
       tagPattern: "^\\d+\\.\\d+(\\.\\d+)?$"
 
+  - id: pg-stat-monitor
+    name: pg_stat_monitor
+    category: database
+    repository: percona/pg_stat_monitor
+    description: Query performance monitoring and statistics collection for PostgreSQL
+    homepage: https://docs.percona.com/pg-stat-monitor/
+    documentation: https://docs.percona.com/pg-stat-monitor/
+    tags:
+      - postgresql
+      - monitoring
+      - performance
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^\\d+\\.\\d+\\.\\d+$"
+
+  - id: pgcli
+    name: pgcli
+    category: database
+    repository: dbcli/pgcli
+    description: Postgres CLI with autocompletion and syntax highlighting
+    homepage: http://pgcli.com
+    tags:
+      - postgresql
+      - cli
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
   - id: pgduckdb
     name: pg_duckdb
     category: database
@@ -1180,6 +1231,43 @@ tools:
       strategy: github-releases
       includePrerelease: false
       tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
+  - id: flate
+    name: flate
+    category: gitops
+    repository: home-operations/flate
+    description: Render, validate and diff Flux resources without a running cluster
+    homepage: https://github.com/home-operations/flate
+    documentation: https://github.com/home-operations/flate#readme
+    tags:
+      - gitops
+      - kubernetes
+      - helm
+      - kustomize
+      - cli
+    group: fluxcd
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
+  - id: konflate
+    name: konflate
+    category: gitops
+    repository: home-operations/konflate
+    description: Read-only pull request review UI for rendered Flux diffs
+    homepage: https://github.com/home-operations/konflate
+    documentation: https://github.com/home-operations/konflate#readme
+    tags:
+      - gitops
+      - kubernetes
+      - helm
+      - kustomize
+    group: fluxcd
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^\\d+\\.\\d+\\.\\d+$"
 
   - id: cloudflared
     name: cloudflared
@@ -1335,6 +1423,35 @@ tools:
       includePrerelease: false
       tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
 
+  - id: image-builder
+    name: Image Builder
+    category: iac
+    repository: osbuild/image-builder
+    description: Builds operating system images for physical machines, virtual machines, and clouds
+    homepage: https://osbuild.org
+    tags:
+      - os
+      - images
+      - virtualization
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
+  - id: kube-image-keeper
+    name: kube-image-keeper
+    category: kubernetes
+    repository: enix/kube-image-keeper
+    description: Container image routing, mirroring and replication for Kubernetes
+    tags:
+      - kubernetes
+      - containers
+      - registry
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
   - id: bootc
     name: bootc
     category: iac
@@ -1428,3 +1545,90 @@ tools:
       strategy: github-releases
       includePrerelease: false
       tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
+  - id: aws-privateca-issuer
+    name: AWS PCA Issuer
+    category: security
+    repository: cert-manager/aws-privateca-issuer
+    description: cert-manager issuer for AWS Private Certificate Authority
+    homepage: https://github.com/cert-manager/aws-privateca-issuer
+    documentation: https://github.com/cert-manager/aws-privateca-issuer#readme
+    tags:
+      - certificates
+      - aws
+      - certificate-authority
+    group: cert-manager
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
+  - id: runc
+    name: runc
+    category: kubernetes
+    repository: opencontainers/runc
+    description: OCI-compliant container runtime
+    homepage: https://github.com/opencontainers/runc
+    documentation: https://github.com/opencontainers/runc#readme
+    tags:
+      - containers
+      - oci
+      - runtime
+    group: containers
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
+  - id: altinity-clickhouse-operator
+    name: Altinity ClickHouse Operator
+    category: database
+    repository: Altinity/clickhouse-operator
+    description: Kubernetes operator for ClickHouse cluster deployment and management
+    homepage: https://github.com/Altinity/clickhouse-operator
+    documentation: https://github.com/Altinity/clickhouse-operator#readme
+    tags:
+      - clickhouse
+      - kubernetes
+      - operator
+    group: clickhouse
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^\\d+\\.\\d+\\.\\d+$"
+
+  - id: clickhouse-backup
+    name: clickhouse-backup
+    category: backup
+    repository: Altinity/clickhouse-backup
+    description: Backup and restore tool for ClickHouse
+    homepage: https://github.com/Altinity/clickhouse-backup
+    documentation: https://github.com/Altinity/clickhouse-backup#readme
+    tags:
+      - clickhouse
+      - backup
+      - database
+    group: clickhouse
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
+  - id: youki
+    name: youki
+    category: kubernetes
+    repository: youki-dev/youki
+    description: OCI-compliant container runtime written in Rust, similar to runc
+    homepage: https://github.com/youki-dev/youki
+    documentation: https://github.com/youki-dev/youki#readme
+    tags:
+      - containers
+      - oci
+      - runtime
+      - rust
+    group: containers
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+

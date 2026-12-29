@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-07T08:46:23.559Z",
+  "generatedAt": "2026-12-29T08:44:52.930Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -11,19 +11,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 426276727,
-        "name": "v1.36.6",
+        "id": 485107642,
+        "name": "v1.38.0",
         "prerelease": false,
-        "publishedAt": "2026-10-28T04:56:35Z",
-        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.36.6",
-        "version": "v1.36.6"
+        "publishedAt": "2026-12-16T16:26:03Z",
+        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0",
+        "version": "v1.38.0"
       },
       "name": "Kubernetes",
       "previous": {
-        "publishedAt": "2026-10-28T04:37:53Z",
-        "version": "v1.37.2"
+        "publishedAt": "2026-12-09T00:35:58Z",
+        "version": "v1.35.12"
       },
-      "releaseCount": 19,
+      "releaseCount": 20,
       "repository": "kubernetes/kubernetes",
       "tags": [
         "containers",
@@ -39,19 +39,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 422128325,
-        "name": "v1.15.1",
+        "id": 495739279,
+        "name": "v1.16.0",
         "prerelease": false,
-        "publishedAt": "2026-10-23T17:31:08Z",
-        "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1",
-        "version": "v1.15.1"
+        "publishedAt": "2026-12-24T06:54:45Z",
+        "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.16.0",
+        "version": "v1.16.0"
       },
       "name": "Karpenter",
       "previous": {
-        "publishedAt": "2026-10-23T00:00:42Z",
-        "version": "v1.14.3"
+        "publishedAt": "2026-12-15T19:25:49Z",
+        "version": "v1.14.5"
       },
-      "releaseCount": 15,
+      "releaseCount": 20,
       "repository": "kubernetes-sigs/karpenter",
       "tags": [
         "kubernetes",
@@ -68,17 +68,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 435342143,
-        "name": "v0.20.5",
+        "id": 486289958,
+        "name": "v0.20.11",
         "prerelease": false,
-        "publishedAt": "2026-11-05T15:25:26Z",
-        "url": "https://github.com/kubernetes-sigs/kueue/releases/tag/v0.20.5",
-        "version": "v0.20.5"
+        "publishedAt": "2026-12-17T12:21:54Z",
+        "url": "https://github.com/kubernetes-sigs/kueue/releases/tag/v0.20.11",
+        "version": "v0.20.11"
       },
       "name": "Kueue",
       "previous": {
-        "publishedAt": "2026-11-05T13:58:56Z",
-        "version": "v0.19.12"
+        "publishedAt": "2026-12-17T12:13:10Z",
+        "version": "v0.21.2"
       },
       "releaseCount": 20,
       "repository": "kubernetes-sigs/kueue",
@@ -122,19 +122,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 422288468,
-        "name": "v0.7.24",
+        "id": 469697710,
+        "name": "v0.7.25",
         "prerelease": false,
-        "publishedAt": "2026-10-23T20:38:06Z",
-        "url": "https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/tag/v0.7.24",
-        "version": "v0.7.24"
+        "publishedAt": "2026-12-04T20:46:40Z",
+        "url": "https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/tag/v0.7.25",
+        "version": "v0.7.25"
       },
       "name": "AWS IAM Authenticator",
       "previous": {
-        "publishedAt": "2026-10-20T00:08:29Z",
-        "version": "v0.7.23"
+        "publishedAt": "2026-10-23T20:38:06Z",
+        "version": "v0.7.24"
       },
-      "releaseCount": 14,
+      "releaseCount": 15,
       "repository": "kubernetes-sigs/aws-iam-authenticator",
       "tags": [
         "kubernetes",
@@ -155,19 +155,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 426501290,
-        "name": "v1.20.5",
+        "id": 486647331,
+        "name": "v1.22.0",
         "prerelease": false,
-        "publishedAt": "2026-10-28T11:01:11Z",
-        "url": "https://github.com/cert-manager/cert-manager/releases/tag/v1.20.5",
-        "version": "v1.20.5"
+        "publishedAt": "2026-12-17T16:31:26Z",
+        "url": "https://github.com/cert-manager/cert-manager/releases/tag/v1.22.0",
+        "version": "v1.22.0"
       },
       "name": "cert-manager",
       "previous": {
-        "publishedAt": "2026-10-23T20:47:13Z",
-        "version": "v1.21.3"
+        "publishedAt": "2026-12-17T15:43:40Z",
+        "version": "v1.21.4"
       },
-      "releaseCount": 11,
+      "releaseCount": 13,
       "repository": "cert-manager/cert-manager",
       "tags": [
         "kubernetes",
@@ -184,19 +184,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 427012920,
-        "name": "v1.17.1",
+        "id": 466367003,
+        "name": "v1.17.3",
         "prerelease": false,
-        "publishedAt": "2026-10-28T18:02:22Z",
-        "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.1",
-        "version": "v1.17.1"
+        "publishedAt": "2026-12-02T13:43:10Z",
+        "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
+        "version": "v1.17.3"
       },
       "name": "Terraform",
       "previous": {
-        "publishedAt": "2026-10-22T09:30:19Z",
-        "version": "v1.16.7"
+        "publishedAt": "2026-11-11T11:56:51Z",
+        "version": "v1.17.2"
       },
-      "releaseCount": 13,
+      "releaseCount": 15,
       "repository": "hashicorp/terraform",
       "tags": [
         "iac"
@@ -211,17 +211,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 435549638,
-        "name": "v1.13.9",
+        "id": 501256114,
+        "name": "v1.13.14",
         "prerelease": false,
-        "publishedAt": "2026-11-05T19:09:38Z",
-        "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.9",
-        "version": "v1.13.9"
+        "publishedAt": "2026-12-28T17:59:23Z",
+        "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.14",
+        "version": "v1.13.14"
       },
       "name": "OpenTofu",
       "previous": {
-        "publishedAt": "2026-11-05T19:09:15Z",
-        "version": "v1.12.12"
+        "publishedAt": "2026-12-28T17:47:58Z",
+        "version": "v1.12.16"
       },
       "releaseCount": 20,
       "repository": "opentofu/opentofu",
@@ -242,19 +242,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 424434841,
-        "name": "v2.10.0",
+        "id": 476722548,
+        "name": "v2.10.2",
         "prerelease": false,
-        "publishedAt": "2026-10-26T15:37:42Z",
-        "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.0",
-        "version": "v2.10.0"
+        "publishedAt": "2026-12-10T13:36:14Z",
+        "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.2",
+        "version": "v2.10.2"
       },
       "name": "Flux",
       "previous": {
-        "publishedAt": "2026-10-01T09:56:48Z",
-        "version": "v2.9.6"
+        "publishedAt": "2026-11-20T13:08:41Z",
+        "version": "v2.10.1"
       },
-      "releaseCount": 14,
+      "releaseCount": 16,
       "repository": "fluxcd/flux2",
       "tags": [
         "gitops",
@@ -270,17 +270,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 434022733,
-        "name": "v3.6.1",
+        "id": 483671218,
+        "name": "v3.5.13",
         "prerelease": false,
-        "publishedAt": "2026-11-04T14:20:31Z",
-        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.1",
-        "version": "v3.6.1"
+        "publishedAt": "2026-12-15T18:09:44Z",
+        "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.13",
+        "version": "v3.5.13"
       },
       "name": "Argo CD",
       "previous": {
-        "publishedAt": "2026-11-03T22:29:38Z",
-        "version": "v3.6.0"
+        "publishedAt": "2026-12-15T18:00:04Z",
+        "version": "v3.4.19"
       },
       "releaseCount": 20,
       "repository": "argoproj/argo-cd",
@@ -298,19 +298,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 414060543,
-        "name": "Helm v3.22.1",
+        "id": 471602209,
+        "name": "Helm v3.22.2",
         "prerelease": false,
-        "publishedAt": "2026-10-15T17:02:01Z",
-        "url": "https://github.com/helm/helm/releases/tag/v3.22.1",
-        "version": "v3.22.1"
+        "publishedAt": "2026-12-06T22:46:42Z",
+        "url": "https://github.com/helm/helm/releases/tag/v3.22.2",
+        "version": "v3.22.2"
       },
       "name": "Helm",
       "previous": {
-        "publishedAt": "2026-10-15T01:08:37Z",
-        "version": "v4.3.1"
+        "publishedAt": "2026-12-06T22:37:48Z",
+        "version": "v4.3.3"
       },
-      "releaseCount": 16,
+      "releaseCount": 19,
       "repository": "helm/helm",
       "tags": [
         "kubernetes",
@@ -330,19 +330,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 435394330,
-        "name": "3.16.0 / 2026-11-04",
+        "id": 477911082,
+        "name": "3.17.0 / 2026-12-10",
         "prerelease": false,
-        "publishedAt": "2026-11-05T16:06:52Z",
-        "url": "https://github.com/prometheus/prometheus/releases/tag/v3.16.0",
-        "version": "v3.16.0"
+        "publishedAt": "2026-12-11T09:08:54Z",
+        "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0",
+        "version": "v3.17.0"
       },
       "name": "Prometheus",
       "previous": {
-        "publishedAt": "2026-10-21T16:15:57Z",
-        "version": "v3.15.1"
+        "publishedAt": "2026-12-09T17:47:15Z",
+        "version": "v3.13.7"
       },
-      "releaseCount": 15,
+      "releaseCount": 18,
       "repository": "prometheus/prometheus",
       "tags": [
         "metrics",
@@ -362,17 +362,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 425374188,
-        "name": "13.2.5",
+        "id": 493300414,
+        "name": "13.1.13",
         "prerelease": false,
-        "publishedAt": "2026-10-27T11:34:35Z",
-        "url": "https://github.com/grafana/grafana/releases/tag/v13.2.5",
-        "version": "v13.2.5"
+        "publishedAt": "2026-12-22T18:05:42Z",
+        "url": "https://github.com/grafana/grafana/releases/tag/v13.1.13",
+        "version": "v13.1.13"
       },
       "name": "Grafana",
       "previous": {
-        "publishedAt": "2026-10-27T11:24:50Z",
-        "version": "v13.0.12"
+        "publishedAt": "2026-12-22T14:37:02Z",
+        "version": "v13.3.4"
       },
       "releaseCount": 20,
       "repository": "grafana/grafana",
@@ -395,19 +395,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 437348854,
-        "name": "v0.165.0",
+        "id": 477614215,
+        "name": "v0.167.0",
         "prerelease": false,
-        "publishedAt": "2026-11-07T05:02:43Z",
-        "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.165.0",
-        "version": "v0.165.0"
+        "publishedAt": "2026-12-11T03:03:31Z",
+        "url": "https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0",
+        "version": "v0.167.0"
       },
       "name": "OpenTelemetry Collector",
       "previous": {
-        "publishedAt": "2026-10-26T23:46:44Z",
-        "version": "v0.164.0"
+        "publishedAt": "2026-11-24T23:51:22Z",
+        "version": "v0.166.0"
       },
-      "releaseCount": 14,
+      "releaseCount": 16,
       "repository": "open-telemetry/opentelemetry-collector-releases",
       "tags": [
         "metrics",
@@ -424,19 +424,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 412653935,
-        "name": "v0.76.0",
+        "id": 464635299,
+        "name": "v0.77.0",
         "prerelease": false,
-        "publishedAt": "2026-10-14T11:45:44Z",
-        "url": "https://github.com/aquasecurity/trivy/releases/tag/v0.76.0",
-        "version": "v0.76.0"
+        "publishedAt": "2026-12-01T10:54:41Z",
+        "url": "https://github.com/aquasecurity/trivy/releases/tag/v0.77.0",
+        "version": "v0.77.0"
       },
       "name": "Trivy",
       "previous": {
-        "publishedAt": "2026-10-01T13:34:13Z",
-        "version": "v0.75.0"
+        "publishedAt": "2026-11-05T12:50:25Z",
+        "version": "v0.76.2"
       },
-      "releaseCount": 14,
+      "releaseCount": 17,
       "repository": "aquasecurity/trivy",
       "tags": [
         "scanning",
@@ -453,17 +453,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 436749881,
-        "name": "v42.3.1",
+        "id": 496245282,
+        "name": "v43.4.0",
         "prerelease": false,
-        "publishedAt": "2026-11-06T16:44:37Z",
-        "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v42.3.1",
-        "version": "v42.3.1"
+        "publishedAt": "2026-12-24T14:50:34Z",
+        "url": "https://github.com/traefik/traefik-helm-chart/releases/tag/v43.4.0",
+        "version": "v43.4.0"
       },
       "name": "Traefik Helm Chart",
       "previous": {
-        "publishedAt": "2026-11-03T06:52:27Z",
-        "version": "v42.3.0"
+        "publishedAt": "2026-12-17T15:40:31Z",
+        "version": "v43.3.1"
       },
       "releaseCount": 20,
       "repository": "traefik/traefik-helm-chart",
@@ -481,17 +481,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 435527758,
-        "name": "v0.100.0",
+        "id": 496637497,
+        "name": "v1.2.1",
         "prerelease": false,
-        "publishedAt": "2026-11-05T17:47:22Z",
-        "url": "https://github.com/charmbracelet/crush/releases/tag/v0.100.0",
-        "version": "v0.100.0"
+        "publishedAt": "2026-12-24T21:42:20Z",
+        "url": "https://github.com/charmbracelet/crush/releases/tag/v1.2.1",
+        "version": "v1.2.1"
       },
       "name": "Crush",
       "previous": {
-        "publishedAt": "2026-10-29T16:25:08Z",
-        "version": "v0.99.0"
+        "publishedAt": "2026-12-24T13:12:28Z",
+        "version": "v1.2.0"
       },
       "releaseCount": 20,
       "repository": "charmbracelet/crush",
@@ -513,17 +513,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 422094225,
-        "name": "v1.155.0",
+        "id": 487926889,
+        "name": "v1.159.0",
         "prerelease": false,
-        "publishedAt": "2026-10-26T13:40:31Z",
-        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.155.0",
-        "version": "v1.155.0"
+        "publishedAt": "2026-12-21T08:56:59Z",
+        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.159.0",
+        "version": "v1.159.0"
       },
       "name": "VictoriaMetrics",
       "previous": {
-        "publishedAt": "2026-10-20T07:49:10Z",
-        "version": "v1.154.1"
+        "publishedAt": "2026-12-07T11:00:07Z",
+        "version": "v1.158.0"
       },
       "releaseCount": 20,
       "repository": "VictoriaMetrics/VictoriaMetrics",
@@ -546,19 +546,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 426329555,
-        "name": "v0.75.2",
+        "id": 460816083,
+        "name": "v0.76.0",
         "prerelease": false,
-        "publishedAt": "2026-10-28T06:31:25Z",
-        "url": "https://github.com/VictoriaMetrics/operator/releases/tag/v0.75.2",
-        "version": "v0.75.2"
+        "publishedAt": "2026-11-27T16:06:19Z",
+        "url": "https://github.com/VictoriaMetrics/operator/releases/tag/v0.76.0",
+        "version": "v0.76.0"
       },
       "name": "VictoriaMetrics Operator",
       "previous": {
-        "publishedAt": "2026-10-21T07:46:53Z",
-        "version": "v0.75.1"
+        "publishedAt": "2026-10-28T06:31:25Z",
+        "version": "v0.75.2"
       },
-      "releaseCount": 15,
+      "releaseCount": 16,
       "repository": "VictoriaMetrics/operator",
       "tags": [
         "kubernetes",
@@ -579,19 +579,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 401225197,
-        "name": "v1.52.1",
+        "id": 497466808,
+        "name": "v1.52.5",
         "prerelease": false,
-        "publishedAt": "2026-10-01T18:15:53Z",
-        "url": "https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.52.1",
-        "version": "v1.52.1"
+        "publishedAt": "2026-12-25T15:49:08Z",
+        "url": "https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.52.5",
+        "version": "v1.52.5"
       },
       "name": "VictoriaLogs",
       "previous": {
-        "publishedAt": "2026-10-01T11:20:01Z",
-        "version": "v1.53.0"
+        "publishedAt": "2026-12-25T14:14:20Z",
+        "version": "v1.57.0"
       },
-      "releaseCount": 13,
+      "releaseCount": 20,
       "repository": "VictoriaMetrics/VictoriaLogs",
       "tags": [
         "logs"
@@ -641,17 +641,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 431214257,
-        "name": "victoria-traces-cluster-0.2.12",
+        "id": 498352854,
+        "name": "victoria-metrics-k8s-stack-0.102.0",
         "prerelease": false,
-        "publishedAt": "2026-11-02T08:22:15Z",
-        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-traces-cluster-0.2.12",
-        "version": "victoria-traces-cluster-0.2.12"
+        "publishedAt": "2026-12-26T11:45:21Z",
+        "url": "https://github.com/VictoriaMetrics/helm-charts/releases/tag/victoria-metrics-k8s-stack-0.102.0",
+        "version": "victoria-metrics-k8s-stack-0.102.0"
       },
       "name": "VictoriaMetrics Helm Charts",
       "previous": {
-        "publishedAt": "2026-11-02T08:22:14Z",
-        "version": "victoria-metrics-k8s-stack-0.97.1"
+        "publishedAt": "2026-12-26T11:45:19Z",
+        "version": "victoria-logs-single-0.13.16"
       },
       "releaseCount": 20,
       "repository": "VictoriaMetrics/helm-charts",
@@ -673,19 +673,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 394697077,
-        "name": "v1.30.1",
+        "id": 476565709,
+        "name": "v1.31.0",
         "prerelease": false,
-        "publishedAt": "2026-09-23T13:35:42Z",
-        "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.30.1",
-        "version": "v1.30.1"
+        "publishedAt": "2026-12-10T11:26:30Z",
+        "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0",
+        "version": "v1.31.0"
       },
       "name": "CloudNativePG",
       "previous": {
-        "publishedAt": "2026-09-23T13:00:24Z",
-        "version": "v1.29.3"
+        "publishedAt": "2026-12-10T10:45:56Z",
+        "version": "v1.30.3"
       },
-      "releaseCount": 10,
+      "releaseCount": 13,
       "repository": "cloudnative-pg/cloudnative-pg",
       "tags": [
         "postgresql",
@@ -702,19 +702,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 394826223,
-        "name": "v2.21.0",
+        "id": 484586302,
+        "name": "v2.21.2",
         "prerelease": false,
-        "publishedAt": "2026-09-23T16:20:41Z",
-        "url": "https://github.com/kedacore/keda/releases/tag/v2.21.0",
-        "version": "v2.21.0"
+        "publishedAt": "2026-12-16T10:14:37Z",
+        "url": "https://github.com/kedacore/keda/releases/tag/v2.21.2",
+        "version": "v2.21.2"
       },
       "name": "KEDA",
       "previous": {
-        "publishedAt": "2026-07-31T08:14:38Z",
-        "version": "v2.20.2"
+        "publishedAt": "2026-11-15T23:50:50Z",
+        "version": "v2.21.1"
       },
-      "releaseCount": 12,
+      "releaseCount": 14,
       "repository": "kedacore/keda",
       "tags": [
         "kubernetes",
@@ -730,17 +730,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 436764343,
-        "name": "Istio 1.31.4",
+        "id": 486524223,
+        "name": "Istio 1.32.2",
         "prerelease": false,
-        "publishedAt": "2026-11-06T19:01:19Z",
-        "url": "https://github.com/istio/istio/releases/tag/1.31.4",
-        "version": "1.31.4"
+        "publishedAt": "2026-12-17T15:34:32Z",
+        "url": "https://github.com/istio/istio/releases/tag/1.32.2",
+        "version": "1.32.2"
       },
       "name": "Istio",
       "previous": {
-        "publishedAt": "2026-11-06T19:00:51Z",
-        "version": "1.30.8"
+        "publishedAt": "2026-12-17T15:34:02Z",
+        "version": "1.31.6"
       },
       "releaseCount": 20,
       "repository": "istio/istio",
@@ -758,19 +758,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 436438553,
-        "name": "v1.10.0",
+        "id": 476532220,
+        "name": "v1.9.5",
         "prerelease": false,
-        "publishedAt": "2026-11-06T11:48:01Z",
-        "url": "https://github.com/envoyproxy/gateway/releases/tag/v1.10.0",
-        "version": "v1.10.0"
+        "publishedAt": "2026-12-10T10:57:08Z",
+        "url": "https://github.com/envoyproxy/gateway/releases/tag/v1.9.5",
+        "version": "v1.9.5"
       },
       "name": "Envoy Gateway",
       "previous": {
-        "publishedAt": "2026-10-26T09:58:38Z",
-        "version": "v1.9.3"
+        "publishedAt": "2026-12-10T04:33:45Z",
+        "version": "v1.10.1"
       },
-      "releaseCount": 17,
+      "releaseCount": 20,
       "repository": "envoyproxy/gateway",
       "tags": [
         "gateway",
@@ -814,19 +814,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 428217969,
-        "name": "v1.7.0",
+        "id": 488394452,
+        "name": "v1.7.1",
         "prerelease": false,
-        "publishedAt": "2026-10-29T18:19:26Z",
-        "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.0",
-        "version": "v1.7.0"
+        "publishedAt": "2026-12-18T19:49:23Z",
+        "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.1",
+        "version": "v1.7.1"
       },
       "name": "Gateway API",
       "previous": {
-        "publishedAt": "2026-10-06T20:35:29Z",
-        "version": "v1.6.3"
+        "publishedAt": "2026-10-29T18:19:26Z",
+        "version": "v1.7.0"
       },
-      "releaseCount": 7,
+      "releaseCount": 8,
       "repository": "kubernetes-sigs/gateway-api",
       "tags": [
         "kubernetes",
@@ -841,19 +841,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 423045656,
-        "name": "v3.6.2",
+        "id": 482142933,
+        "name": "v3.8.0",
         "prerelease": false,
-        "publishedAt": "2026-10-25T00:54:43Z",
-        "url": "https://github.com/kubernetes-sigs/aws-load-balancer-controller/releases/tag/v3.6.2",
-        "version": "v3.6.2"
+        "publishedAt": "2026-12-14T20:47:27Z",
+        "url": "https://github.com/kubernetes-sigs/aws-load-balancer-controller/releases/tag/v3.8.0",
+        "version": "v3.8.0"
       },
       "name": "AWS Load Balancer Controller",
       "previous": {
-        "publishedAt": "2026-10-21T18:10:39Z",
-        "version": "v3.6.1"
+        "publishedAt": "2026-12-01T02:53:46Z",
+        "version": "v3.7.1"
       },
-      "releaseCount": 14,
+      "releaseCount": 18,
       "repository": "kubernetes-sigs/aws-load-balancer-controller",
       "tags": [
         "aws",
@@ -930,19 +930,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 418992427,
-        "name": "v1.19.2",
+        "id": 441904596,
+        "name": "v1.20.0",
         "prerelease": false,
-        "publishedAt": "2026-10-20T23:50:19Z",
-        "url": "https://github.com/kyverno/kyverno/releases/tag/v1.19.2",
-        "version": "v1.19.2"
+        "publishedAt": "2026-11-12T09:32:42Z",
+        "url": "https://github.com/kyverno/kyverno/releases/tag/v1.20.0",
+        "version": "v1.20.0"
       },
       "name": "Kyverno",
       "previous": {
-        "publishedAt": "2026-09-10T06:24:30Z",
-        "version": "v1.19.1"
+        "publishedAt": "2026-10-20T23:50:19Z",
+        "version": "v1.19.2"
       },
-      "releaseCount": 8,
+      "releaseCount": 9,
       "repository": "kyverno/kyverno",
       "tags": [
         "kubernetes",
@@ -958,19 +958,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 383001319,
-        "name": "v0.9.4",
+        "id": 440233151,
+        "name": "v0.10.0",
         "prerelease": false,
-        "publishedAt": "2026-09-04T20:36:14Z",
-        "url": "https://github.com/kubernetes-sigs/kro/releases/tag/v0.9.4",
-        "version": "v0.9.4"
+        "publishedAt": "2026-11-10T10:43:27Z",
+        "url": "https://github.com/kubernetes-sigs/kro/releases/tag/v0.10.0",
+        "version": "v0.10.0"
       },
       "name": "kro",
       "previous": {
-        "publishedAt": "2026-07-27T20:19:45Z",
-        "version": "v0.9.3"
+        "publishedAt": "2026-09-04T20:36:14Z",
+        "version": "v0.9.4"
       },
-      "releaseCount": 11,
+      "releaseCount": 12,
       "repository": "kubernetes-sigs/kro",
       "tags": [
         "kubernetes",
@@ -986,24 +986,55 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 378149694,
-        "name": "v3.23.1",
+        "id": 474723491,
+        "name": "v3.24.0",
         "prerelease": false,
-        "publishedAt": "2026-08-27T22:03:10Z",
-        "url": "https://github.com/open-policy-agent/gatekeeper/releases/tag/v3.23.1",
-        "version": "v3.23.1"
+        "publishedAt": "2026-12-09T05:27:02Z",
+        "url": "https://github.com/open-policy-agent/gatekeeper/releases/tag/v3.24.0",
+        "version": "v3.24.0"
       },
       "name": "Gatekeeper",
       "previous": {
-        "publishedAt": "2026-07-09T03:05:48Z",
-        "version": "v3.23.0"
+        "publishedAt": "2026-08-27T22:03:10Z",
+        "version": "v3.23.1"
       },
-      "releaseCount": 6,
+      "releaseCount": 7,
       "repository": "open-policy-agent/gatekeeper",
       "tags": [
         "kubernetes",
         "policy",
         "opa"
+      ]
+    },
+    {
+      "category": "security",
+      "description": "OPA-based external authorization plugin for Envoy Proxy",
+      "documentation": "https://github.com/open-policy-agent/opa-envoy-plugin#readme",
+      "homepage": "https://github.com/open-policy-agent/opa-envoy-plugin",
+      "id": "opa-envoy-plugin",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 486735961,
+        "name": "v1.23.3-envoy",
+        "prerelease": false,
+        "publishedAt": "2026-12-17T17:13:32Z",
+        "url": "https://github.com/open-policy-agent/opa-envoy-plugin/releases/tag/v1.23.3-envoy",
+        "version": "v1.23.3-envoy"
+      },
+      "name": "OPA Envoy Plugin",
+      "previous": {
+        "publishedAt": "2026-12-02T12:48:28Z",
+        "version": "v1.23.0-envoy-1"
+      },
+      "releaseCount": 10,
+      "repository": "open-policy-agent/opa-envoy-plugin",
+      "tags": [
+        "opa",
+        "policy",
+        "envoy",
+        "proxy",
+        "authorization"
       ]
     },
     {
@@ -1019,19 +1050,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 425648953,
-        "name": "v0.62.1",
+        "id": 476839792,
+        "name": "v0.65.0",
         "prerelease": false,
-        "publishedAt": "2026-10-27T15:35:48Z",
-        "url": "https://github.com/controlplaneio-fluxcd/flux-operator/releases/tag/v0.62.1",
-        "version": "v0.62.1"
+        "publishedAt": "2026-12-10T14:55:14Z",
+        "url": "https://github.com/controlplaneio-fluxcd/flux-operator/releases/tag/v0.65.0",
+        "version": "v0.65.0"
       },
       "name": "Flux Operator",
       "previous": {
-        "publishedAt": "2026-10-26T17:25:57Z",
-        "version": "v0.62.0"
+        "publishedAt": "2026-12-07T15:46:39Z",
+        "version": "v0.64.1"
       },
-      "releaseCount": 17,
+      "releaseCount": 20,
       "repository": "controlplaneio-fluxcd/flux-operator",
       "tags": [
         "gitops",
@@ -1052,19 +1083,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 420924618,
-        "name": "v0.8.0",
+        "id": 463145735,
+        "name": "v0.10.0",
         "prerelease": false,
-        "publishedAt": "2026-10-22T16:05:15Z",
-        "url": "https://github.com/valkey-io/valkey-operator/releases/tag/v0.8.0",
-        "version": "v0.8.0"
+        "publishedAt": "2026-11-30T09:29:24Z",
+        "url": "https://github.com/valkey-io/valkey-operator/releases/tag/v0.10.0",
+        "version": "v0.10.0"
       },
       "name": "Valkey Operator",
       "previous": {
-        "publishedAt": "2026-09-28T07:18:19Z",
-        "version": "v0.7.1"
+        "publishedAt": "2026-11-12T10:10:07Z",
+        "version": "v0.9.0"
       },
-      "releaseCount": 9,
+      "releaseCount": 11,
       "repository": "valkey-io/valkey-operator",
       "tags": [
         "valkey",
@@ -1085,19 +1116,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 433044170,
-        "name": "temporal-1.8.0",
+        "id": 487209157,
+        "name": "temporal-1.10.0",
         "prerelease": false,
-        "publishedAt": "2026-11-03T18:00:29Z",
-        "url": "https://github.com/temporalio/helm-charts/releases/tag/temporal-1.8.0",
-        "version": "temporal-1.8.0"
+        "publishedAt": "2026-12-18T00:17:16Z",
+        "url": "https://github.com/temporalio/helm-charts/releases/tag/temporal-1.10.0",
+        "version": "temporal-1.10.0"
       },
       "name": "Temporal Helm Charts",
       "previous": {
-        "publishedAt": "2026-09-12T01:21:05Z",
-        "version": "temporal-1.7.0"
+        "publishedAt": "2026-12-08T03:31:51Z",
+        "version": "temporal-1.9.0"
       },
-      "releaseCount": 10,
+      "releaseCount": 12,
       "repository": "temporalio/helm-charts",
       "tags": [
         "workflow",
@@ -1118,19 +1149,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 395845584,
-        "name": "release-0.27.4",
+        "id": 497394663,
+        "name": "release-0.28.1",
         "prerelease": false,
-        "publishedAt": "2026-09-24T15:55:08Z",
-        "url": "https://github.com/Altinity/helm-charts/releases/tag/release-0.27.4",
-        "version": "release-0.27.4"
+        "publishedAt": "2026-12-25T14:18:23Z",
+        "url": "https://github.com/Altinity/helm-charts/releases/tag/release-0.28.1",
+        "version": "release-0.28.1"
       },
       "name": "Altinity Helm Charts",
       "previous": {
-        "publishedAt": "2026-08-12T07:02:13Z",
-        "version": "release-0.27.3"
+        "publishedAt": "2026-12-07T12:02:28Z",
+        "version": "release-0.28.0"
       },
-      "releaseCount": 12,
+      "releaseCount": 14,
       "repository": "Altinity/helm-charts",
       "tags": [
         "clickhouse",
@@ -1151,19 +1182,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 396781415,
-        "name": "v0.0.8",
+        "id": 477017841,
+        "name": "v0.0.9",
         "prerelease": false,
-        "publishedAt": "2026-09-25T17:09:10Z",
-        "url": "https://github.com/ClickHouse/clickhouse-operator/releases/tag/v0.0.8",
-        "version": "v0.0.8"
+        "publishedAt": "2026-12-10T17:24:32Z",
+        "url": "https://github.com/ClickHouse/clickhouse-operator/releases/tag/v0.0.9",
+        "version": "v0.0.9"
       },
       "name": "ClickHouse Operator",
       "previous": {
-        "publishedAt": "2026-07-20T17:10:35Z",
-        "version": "v0.0.7"
+        "publishedAt": "2026-09-25T17:09:10Z",
+        "version": "v0.0.8"
       },
-      "releaseCount": 8,
+      "releaseCount": 9,
       "repository": "ClickHouse/clickhouse-operator",
       "tags": [
         "clickhouse",
@@ -1183,19 +1214,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 436865237,
-        "name": "v0.5.1",
+        "id": 483496859,
+        "name": "v1.0.1",
         "prerelease": false,
-        "publishedAt": "2026-11-06T18:48:45Z",
-        "url": "https://github.com/ClickHouse/clickhousectl/releases/tag/v0.5.1",
-        "version": "v0.5.1"
+        "publishedAt": "2026-12-15T16:01:04Z",
+        "url": "https://github.com/ClickHouse/clickhousectl/releases/tag/v1.0.1",
+        "version": "v1.0.1"
       },
       "name": "clickhousectl",
       "previous": {
-        "publishedAt": "2026-10-22T17:33:04Z",
-        "version": "v0.5.0"
+        "publishedAt": "2026-12-11T11:58:29Z",
+        "version": "v1.0.0"
       },
-      "releaseCount": 12,
+      "releaseCount": 16,
       "repository": "ClickHouse/clickhousectl",
       "tags": [
         "clickhouse",
@@ -1213,19 +1244,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 407280256,
-        "name": "Release v0.1.3",
+        "id": 493523968,
+        "name": "Release v0.1.5",
         "prerelease": false,
-        "publishedAt": "2026-10-08T21:31:26Z",
-        "url": "https://github.com/ClickHouse/pg_chdb/releases/tag/v0.1.3",
-        "version": "v0.1.3"
+        "publishedAt": "2026-12-22T20:56:44Z",
+        "url": "https://github.com/ClickHouse/pg_chdb/releases/tag/v0.1.5",
+        "version": "v0.1.5"
       },
       "name": "pg_chdb",
       "previous": {
-        "publishedAt": "2026-09-30T12:42:25Z",
-        "version": "v0.1.2"
+        "publishedAt": "2026-11-25T17:48:33Z",
+        "version": "v0.1.4"
       },
-      "releaseCount": 4,
+      "releaseCount": 6,
       "repository": "ClickHouse/pg_chdb",
       "tags": [
         "postgresql",
@@ -1245,19 +1276,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 369441904,
-        "name": "v0.4.0",
+        "id": 466764502,
+        "name": "v0.4.3",
         "prerelease": false,
-        "publishedAt": "2026-08-12T18:16:55Z",
-        "url": "https://github.com/ClickHouse/pg_stat_ch/releases/tag/v0.4.0",
-        "version": "v0.4.0"
+        "publishedAt": "2026-12-02T19:17:05Z",
+        "url": "https://github.com/ClickHouse/pg_stat_ch/releases/tag/v0.4.3",
+        "version": "v0.4.3"
       },
       "name": "pg_stat_ch",
       "previous": {
-        "publishedAt": "2026-06-13T00:27:51Z",
-        "version": "v0.3.11"
+        "publishedAt": "2026-11-11T22:10:03Z",
+        "version": "v0.4.2"
       },
-      "releaseCount": 9,
+      "releaseCount": 12,
       "repository": "ClickHouse/pg_stat_ch",
       "tags": [
         "postgresql",
@@ -1278,20 +1309,20 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 420571068,
-        "name": "Release v0.23.1",
+        "id": 486670981,
+        "name": "Release v0.25.0",
         "prerelease": false,
-        "publishedAt": "2026-10-22T10:14:00Z",
-        "url": "https://github.com/grafana/tempo-operator/releases/tag/v0.23.1",
-        "version": "v0.23.1"
+        "publishedAt": "2026-12-17T16:26:11Z",
+        "url": "https://github.com/grafana-community/tempo-operator/releases/tag/v0.25.0",
+        "version": "v0.25.0"
       },
       "name": "Tempo Operator",
       "previous": {
-        "publishedAt": "2026-10-20T14:59:50Z",
-        "version": "v0.23.0"
+        "publishedAt": "2026-11-24T05:26:50Z",
+        "version": "v0.24.0"
       },
-      "releaseCount": 13,
-      "repository": "grafana/tempo-operator",
+      "releaseCount": 11,
+      "repository": "grafana-community/tempo-operator",
       "tags": [
         "traces",
         "kubernetes",
@@ -1311,19 +1342,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 375717365,
-        "name": "v5.25.0",
+        "id": 446681693,
+        "name": "v5.26.0",
         "prerelease": false,
-        "publishedAt": "2026-08-24T13:26:43Z",
-        "url": "https://github.com/grafana/grafana-operator/releases/tag/v5.25.0",
-        "version": "v5.25.0"
+        "publishedAt": "2026-11-16T06:31:53Z",
+        "url": "https://github.com/grafana/grafana-operator/releases/tag/v5.26.0",
+        "version": "v5.26.0"
       },
       "name": "Grafana Operator",
       "previous": {
-        "publishedAt": "2026-06-09T11:36:47Z",
-        "version": "v5.24.0"
+        "publishedAt": "2026-08-24T13:26:43Z",
+        "version": "v5.25.0"
       },
-      "releaseCount": 11,
+      "releaseCount": 12,
       "repository": "grafana/grafana-operator",
       "tags": [
         "dashboards",
@@ -1344,19 +1375,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 436293402,
-        "name": "0.95.1 / 2026-11-05",
+        "id": 481762082,
+        "name": "0.96.0 / 2026-12-14",
         "prerelease": false,
-        "publishedAt": "2026-11-06T09:07:55Z",
-        "url": "https://github.com/prometheus-operator/prometheus-operator/releases/tag/v0.95.1",
-        "version": "v0.95.1"
+        "publishedAt": "2026-12-14T14:20:03Z",
+        "url": "https://github.com/prometheus-operator/prometheus-operator/releases/tag/v0.96.0",
+        "version": "v0.96.0"
       },
       "name": "Prometheus Operator",
       "previous": {
-        "publishedAt": "2026-11-06T09:07:25Z",
-        "version": "v0.95.0"
+        "publishedAt": "2026-11-12T13:08:13Z",
+        "version": "v0.95.2"
       },
-      "releaseCount": 16,
+      "releaseCount": 18,
       "repository": "prometheus-operator/prometheus-operator",
       "tags": [
         "metrics",
@@ -1377,19 +1408,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 422149505,
-        "name": "Release v0.162.0",
+        "id": 467433839,
+        "name": "Release v0.165.0",
         "prerelease": false,
-        "publishedAt": "2026-10-23T18:05:28Z",
-        "url": "https://github.com/open-telemetry/opentelemetry-operator/releases/tag/v0.162.0",
-        "version": "v0.162.0"
+        "publishedAt": "2026-12-03T14:57:14Z",
+        "url": "https://github.com/open-telemetry/opentelemetry-operator/releases/tag/v0.165.0",
+        "version": "v0.165.0"
       },
       "name": "OpenTelemetry Operator",
       "previous": {
-        "publishedAt": "2026-10-13T15:24:14Z",
-        "version": "v0.161.0"
+        "publishedAt": "2026-11-25T19:51:16Z",
+        "version": "v0.164.0"
       },
-      "releaseCount": 16,
+      "releaseCount": 19,
       "repository": "open-telemetry/opentelemetry-operator",
       "tags": [
         "metrics",
@@ -1407,19 +1438,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 348032387,
-        "name": "kong-3.4.1",
+        "id": 493901008,
+        "name": "kong-3.4.2",
         "prerelease": false,
-        "publishedAt": "2026-07-02T12:37:36Z",
-        "url": "https://github.com/Kong/charts/releases/tag/kong-3.4.1",
-        "version": "kong-3.4.1"
+        "publishedAt": "2026-12-23T02:20:51Z",
+        "url": "https://github.com/Kong/charts/releases/tag/kong-3.4.2",
+        "version": "kong-3.4.2"
       },
       "name": "Kong Helm Chart",
       "previous": {
-        "publishedAt": "2026-06-18T12:12:13Z",
-        "version": "kong-3.4.0"
+        "publishedAt": "2026-07-02T12:37:36Z",
+        "version": "kong-3.4.1"
       },
-      "releaseCount": 4,
+      "releaseCount": 5,
       "repository": "Kong/charts",
       "tags": [
         "gateway",
@@ -1436,19 +1467,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 428167563,
-        "name": "vector-0.61.0",
+        "id": 482148924,
+        "name": "vector-0.64.0",
         "prerelease": false,
-        "publishedAt": "2026-10-29T17:12:11Z",
-        "url": "https://github.com/vectordotdev/helm-charts/releases/tag/vector-0.61.0",
-        "version": "vector-0.61.0"
+        "publishedAt": "2026-12-14T19:01:09Z",
+        "url": "https://github.com/vectordotdev/helm-charts/releases/tag/vector-0.64.0",
+        "version": "vector-0.64.0"
       },
       "name": "Vector Helm Charts",
       "previous": {
-        "publishedAt": "2026-10-19T18:19:26Z",
-        "version": "vector-0.60.0"
+        "publishedAt": "2026-11-30T18:48:14Z",
+        "version": "vector-0.63.0"
       },
-      "releaseCount": 14,
+      "releaseCount": 18,
       "repository": "vectordotdev/helm-charts",
       "tags": [
         "logs",
@@ -1463,19 +1494,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 430216100,
-        "name": "2.4.0",
+        "id": 482788870,
+        "name": "2.7.0",
         "prerelease": false,
-        "publishedAt": "2026-10-31T22:10:55Z",
-        "url": "https://github.com/floci-io/floci/releases/tag/2.4.0",
-        "version": "2.4.0"
+        "publishedAt": "2026-12-15T06:48:25Z",
+        "url": "https://github.com/floci-io/floci/releases/tag/2.7.0",
+        "version": "2.7.0"
       },
       "name": "Floci",
       "previous": {
-        "publishedAt": "2026-10-15T05:39:06Z",
-        "version": "2.3.0"
+        "publishedAt": "2026-11-30T06:51:37Z",
+        "version": "2.6.0"
       },
-      "releaseCount": 18,
+      "releaseCount": 20,
       "repository": "floci-io/floci",
       "tags": [
         "aws",
@@ -1492,17 +1523,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 436180258,
-        "name": "openbao-0.30.7",
+        "id": 487091127,
+        "name": "openbao-0.30.9",
         "prerelease": false,
-        "publishedAt": "2026-11-06T06:36:48Z",
-        "url": "https://github.com/openbao/openbao-helm/releases/tag/openbao-0.30.7",
-        "version": "openbao-0.30.7"
+        "publishedAt": "2026-12-17T22:03:11Z",
+        "url": "https://github.com/openbao/openbao-helm/releases/tag/openbao-0.30.9",
+        "version": "openbao-0.30.9"
       },
       "name": "OpenBao Helm Chart",
       "previous": {
-        "publishedAt": "2026-10-27T10:34:11Z",
-        "version": "openbao-0.30.6"
+        "publishedAt": "2026-11-19T19:57:39Z",
+        "version": "openbao-0.30.8"
       },
       "releaseCount": 20,
       "repository": "openbao/openbao-helm",
@@ -1525,17 +1556,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 436707052,
-        "name": "v3.6.20",
+        "id": 491423054,
+        "name": "v3.6.24",
         "prerelease": false,
-        "publishedAt": "2026-11-06T16:11:18Z",
-        "url": "https://github.com/grafana/loki/releases/tag/v3.6.20",
-        "version": "v3.6.20"
+        "publishedAt": "2026-12-21T15:35:38Z",
+        "url": "https://github.com/grafana/loki/releases/tag/v3.6.24",
+        "version": "v3.6.24"
       },
       "name": "Loki",
       "previous": {
-        "publishedAt": "2026-10-20T22:53:57Z",
-        "version": "v3.7.9"
+        "publishedAt": "2026-11-27T15:03:37Z",
+        "version": "v3.7.11"
       },
       "releaseCount": 20,
       "repository": "grafana/loki",
@@ -1556,19 +1587,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 419789455,
-        "name": "v3.1.1",
+        "id": 476620682,
+        "name": "v3.1.2",
         "prerelease": false,
-        "publishedAt": "2026-10-21T17:02:10Z",
-        "url": "https://github.com/grafana/tempo/releases/tag/v3.1.1",
-        "version": "v3.1.1"
+        "publishedAt": "2026-12-10T12:14:14Z",
+        "url": "https://github.com/grafana/tempo/releases/tag/v3.1.2",
+        "version": "v3.1.2"
       },
       "name": "Tempo",
       "previous": {
-        "publishedAt": "2026-10-21T15:53:57Z",
-        "version": "v3.0.5"
+        "publishedAt": "2026-12-10T10:29:00Z",
+        "version": "v3.0.6"
       },
-      "releaseCount": 18,
+      "releaseCount": 20,
       "repository": "grafana/tempo",
       "tags": [
         "traces"
@@ -1587,17 +1618,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 433220499,
-        "name": "v2.3.5",
+        "id": 468207691,
+        "name": "v2.4.5",
         "prerelease": false,
-        "publishedAt": "2026-11-03T21:09:57Z",
-        "url": "https://github.com/grafana/pyroscope/releases/tag/v2.3.5",
-        "version": "v2.3.5"
+        "publishedAt": "2026-12-03T18:59:51Z",
+        "url": "https://github.com/grafana/pyroscope/releases/tag/v2.4.5",
+        "version": "v2.4.5"
       },
       "name": "Pyroscope",
       "previous": {
-        "publishedAt": "2026-11-03T21:09:45Z",
-        "version": "v2.4.3"
+        "publishedAt": "2026-12-03T18:54:07Z",
+        "version": "v2.5.1"
       },
       "releaseCount": 20,
       "repository": "grafana/pyroscope",
@@ -1618,19 +1649,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 414185695,
-        "name": "v1.7.0",
+        "id": 477086859,
+        "name": "v1.8.0",
         "prerelease": false,
-        "publishedAt": "2026-10-15T19:46:40Z",
-        "url": "https://github.com/grafana/k6-operator/releases/tag/v1.7.0",
-        "version": "v1.7.0"
+        "publishedAt": "2026-12-10T18:17:18Z",
+        "url": "https://github.com/grafana/k6-operator/releases/tag/v1.8.0",
+        "version": "v1.8.0"
       },
       "name": "k6 Operator",
       "previous": {
-        "publishedAt": "2026-08-18T09:51:46Z",
-        "version": "v1.6.0"
+        "publishedAt": "2026-10-15T19:46:40Z",
+        "version": "v1.7.0"
       },
-      "releaseCount": 12,
+      "releaseCount": 13,
       "repository": "grafana/k6-operator",
       "tags": [
         "testing",
@@ -1650,17 +1681,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 431467184,
-        "name": "v2.2.0",
+        "id": 487949322,
+        "name": "v2.10.0",
         "prerelease": false,
-        "publishedAt": "2026-11-02T13:00:31Z",
-        "url": "https://github.com/grafana/mcp-grafana/releases/tag/v2.2.0",
-        "version": "v2.2.0"
+        "publishedAt": "2026-12-18T13:53:10Z",
+        "url": "https://github.com/grafana/mcp-grafana/releases/tag/v2.10.0",
+        "version": "v2.10.0"
       },
       "name": "Grafana MCP Server",
       "previous": {
-        "publishedAt": "2026-10-20T17:35:20Z",
-        "version": "v2.1.1"
+        "publishedAt": "2026-12-18T10:55:57Z",
+        "version": "v2.9.0"
       },
       "releaseCount": 20,
       "repository": "grafana/mcp-grafana",
@@ -1681,17 +1712,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 433239144,
-        "name": "pyroscope-2.4.3",
+        "id": 500717568,
+        "name": "synthetic-monitoring-agent-2.0.5",
         "prerelease": false,
-        "publishedAt": "2026-11-03T21:30:56Z",
-        "url": "https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.4.3",
-        "version": "pyroscope-2.4.3"
+        "publishedAt": "2026-12-28T10:51:38Z",
+        "url": "https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.5",
+        "version": "synthetic-monitoring-agent-2.0.5"
       },
       "name": "Grafana Helm Charts",
       "previous": {
-        "publishedAt": "2026-10-30T15:25:42Z",
-        "version": "k8s-monitoring-4.6.0"
+        "publishedAt": "2026-12-23T23:03:19Z",
+        "version": "helm-loki-7.8.0"
       },
       "releaseCount": 20,
       "repository": "grafana/helm-charts",
@@ -1712,17 +1743,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 436266056,
-        "name": "tempo-distributed-3.27.0",
+        "id": 501271636,
+        "name": "loki-22.8.1",
         "prerelease": false,
-        "publishedAt": "2026-11-06T08:36:25Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/tempo-distributed-3.27.0",
-        "version": "tempo-distributed-3.27.0"
+        "publishedAt": "2026-12-28T18:09:24Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.8.1",
+        "version": "loki-22.8.1"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-11-06T00:44:48Z",
-        "version": "tempo-distributed-3.26.0"
+        "publishedAt": "2026-12-28T18:02:01Z",
+        "version": "grafana-15.7.1"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
@@ -1742,19 +1773,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 428283512,
-        "name": "loki v13.2.5",
+        "id": 501500928,
+        "name": "loki v13.2.8",
         "prerelease": false,
-        "publishedAt": "2026-10-29T19:04:34Z",
-        "url": "https://github.com/grafana/grafana-loki-datasource/releases/tag/v13.2.5",
-        "version": "v13.2.5"
+        "publishedAt": "2026-12-28T21:31:16Z",
+        "url": "https://github.com/grafana/grafana-loki-datasource/releases/tag/v13.2.8",
+        "version": "v13.2.8"
       },
       "name": "Loki Datasource",
       "previous": {
-        "publishedAt": "2026-10-27T16:27:34Z",
-        "version": "v13.2.4"
+        "publishedAt": "2026-12-23T22:25:43Z",
+        "version": "v13.2.7"
       },
-      "releaseCount": 11,
+      "releaseCount": 14,
       "repository": "grafana/grafana-loki-datasource",
       "tags": [
         "logs",
@@ -1772,19 +1803,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 431624920,
-        "name": "tempo v13.4.2",
+        "id": 457039970,
+        "name": "tempo v13.5.1",
         "prerelease": false,
-        "publishedAt": "2026-11-02T15:24:34Z",
-        "url": "https://github.com/grafana/grafana-tempo-datasource/releases/tag/v13.4.2",
-        "version": "v13.4.2"
+        "publishedAt": "2026-11-24T16:33:32Z",
+        "url": "https://github.com/grafana/grafana-tempo-datasource/releases/tag/v13.5.1",
+        "version": "v13.5.1"
       },
       "name": "Tempo Datasource",
       "previous": {
-        "publishedAt": "2026-10-27T21:17:19Z",
-        "version": "v13.4.1"
+        "publishedAt": "2026-11-23T14:51:24Z",
+        "version": "v13.5.0"
       },
-      "releaseCount": 14,
+      "releaseCount": 16,
       "repository": "grafana/grafana-tempo-datasource",
       "tags": [
         "traces",
@@ -1803,17 +1834,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 428594219,
-        "name": "v4.23.4",
+        "id": 487367397,
+        "name": "v4.26.0",
         "prerelease": false,
-        "publishedAt": "2026-10-30T02:31:26Z",
-        "url": "https://github.com/grafana/clickhouse-datasource/releases/tag/v4.23.4",
-        "version": "v4.23.4"
+        "publishedAt": "2026-12-18T03:52:08Z",
+        "url": "https://github.com/grafana/clickhouse-datasource/releases/tag/v4.26.0",
+        "version": "v4.26.0"
       },
       "name": "ClickHouse Datasource",
       "previous": {
-        "publishedAt": "2026-10-28T16:57:23Z",
-        "version": "v4.23.3"
+        "publishedAt": "2026-12-02T12:52:54Z",
+        "version": "v4.25.0"
       },
       "releaseCount": 20,
       "repository": "grafana/clickhouse-datasource",
@@ -1835,19 +1866,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 433640622,
-        "name": "1.3.1",
+        "id": 480753112,
+        "name": "1.4.0",
         "prerelease": false,
-        "publishedAt": "2026-11-04T10:24:25Z",
-        "url": "https://github.com/strimzi/strimzi-kafka-operator/releases/tag/1.3.1",
-        "version": "1.3.1"
+        "publishedAt": "2026-12-14T09:28:00Z",
+        "url": "https://github.com/strimzi/strimzi-kafka-operator/releases/tag/1.4.0",
+        "version": "1.4.0"
       },
       "name": "Strimzi Kafka Operator",
       "previous": {
-        "publishedAt": "2026-10-12T20:57:42Z",
-        "version": "1.3.0"
+        "publishedAt": "2026-11-04T10:24:25Z",
+        "version": "1.3.1"
       },
-      "releaseCount": 8,
+      "releaseCount": 9,
       "repository": "strimzi/strimzi-kafka-operator",
       "tags": [
         "kafka",
@@ -1869,19 +1900,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 432687368,
-        "name": "v1.22.1",
+        "id": 486667526,
+        "name": "v1.24.0",
         "prerelease": false,
-        "publishedAt": "2026-11-03T12:46:56Z",
-        "url": "https://github.com/scylladb/scylla-operator/releases/tag/v1.22.1",
-        "version": "v1.22.1"
+        "publishedAt": "2026-12-17T16:23:54Z",
+        "url": "https://github.com/scylladb/scylla-operator/releases/tag/v1.24.0",
+        "version": "v1.24.0"
       },
       "name": "Scylla Operator",
       "previous": {
-        "publishedAt": "2026-10-26T11:38:25Z",
-        "version": "v1.23.0"
+        "publishedAt": "2026-11-03T12:46:56Z",
+        "version": "v1.22.1"
       },
-      "releaseCount": 12,
+      "releaseCount": 13,
       "repository": "scylladb/scylla-operator",
       "tags": [
         "scylladb",
@@ -1932,24 +1963,80 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 249699655,
-        "name": "pgAudit 18.0 (PostgreSQL 18)",
+        "id": 448658848,
+        "name": "pgAudit 1.6.4 (PostgreSQL 14)",
         "prerelease": false,
-        "publishedAt": "2025-09-24T14:41:31Z",
-        "url": "https://github.com/pgaudit/pgaudit/releases/tag/18.0",
-        "version": "18.0"
+        "publishedAt": "2026-11-17T13:18:41Z",
+        "url": "https://github.com/pgaudit/pgaudit/releases/tag/1.6.4",
+        "version": "1.6.4"
       },
       "name": "pgaudit",
       "previous": {
-        "publishedAt": "2025-02-28T22:38:24Z",
-        "version": "1.5.3"
+        "publishedAt": "2026-11-17T13:14:47Z",
+        "version": "1.7.2"
       },
-      "releaseCount": 9,
+      "releaseCount": 15,
       "repository": "pgaudit/pgaudit",
       "tags": [
         "postgresql",
         "extension",
         "pgaudit"
+      ]
+    },
+    {
+      "category": "database",
+      "description": "Query performance monitoring and statistics collection for PostgreSQL",
+      "documentation": "https://docs.percona.com/pg-stat-monitor/",
+      "homepage": "https://docs.percona.com/pg-stat-monitor/",
+      "id": "pg-stat-monitor",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 452538037,
+        "name": "2.4.1",
+        "prerelease": false,
+        "publishedAt": "2026-11-20T10:13:48Z",
+        "url": "https://github.com/percona/pg_stat_monitor/releases/tag/2.4.1",
+        "version": "2.4.1"
+      },
+      "name": "pg_stat_monitor",
+      "previous": {
+        "publishedAt": "2026-09-08T14:23:31Z",
+        "version": "2.4.0"
+      },
+      "releaseCount": 10,
+      "repository": "percona/pg_stat_monitor",
+      "tags": [
+        "postgresql",
+        "monitoring",
+        "performance"
+      ]
+    },
+    {
+      "category": "database",
+      "description": "Postgres CLI with autocompletion and syntax highlighting",
+      "homepage": "http://pgcli.com",
+      "id": "pgcli",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 500003199,
+        "name": "v4.8.1",
+        "prerelease": false,
+        "publishedAt": "2026-12-27T21:01:42Z",
+        "url": "https://github.com/dbcli/pgcli/releases/tag/v4.8.1",
+        "version": "v4.8.1"
+      },
+      "name": "pgcli",
+      "previous": {
+        "publishedAt": "2026-12-27T17:35:12Z",
+        "version": "v4.8.0"
+      },
+      "releaseCount": 4,
+      "repository": "dbcli/pgcli",
+      "tags": [
+        "postgresql",
+        "cli"
       ]
     },
     {
@@ -1963,19 +2050,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 432081655,
-        "name": "pg_duckdb v1.2.0",
+        "id": 480944345,
+        "name": "pg_duckdb v1.2.3",
         "prerelease": false,
-        "publishedAt": "2026-11-03T07:30:29Z",
-        "url": "https://github.com/duckdb/pg_duckdb/releases/tag/v1.2.0",
-        "version": "v1.2.0"
+        "publishedAt": "2026-12-14T00:31:13Z",
+        "url": "https://github.com/duckdb/pg_duckdb/releases/tag/v1.2.3",
+        "version": "v1.2.3"
       },
       "name": "pg_duckdb",
       "previous": {
-        "publishedAt": "2025-12-18T00:30:15Z",
-        "version": "v1.1.1"
+        "publishedAt": "2026-11-23T14:09:36Z",
+        "version": "v1.2.2"
       },
-      "releaseCount": 7,
+      "releaseCount": 10,
       "repository": "duckdb/pg_duckdb",
       "tags": [
         "postgresql",
@@ -1995,19 +2082,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 373798825,
-        "name": "v3.0.9",
+        "id": 449174512,
+        "name": "v3.0.10",
         "prerelease": false,
-        "publishedAt": "2026-08-20T14:26:20Z",
-        "url": "https://github.com/wal-g/wal-g/releases/tag/v3.0.9",
-        "version": "v3.0.9"
+        "publishedAt": "2026-11-17T20:43:07Z",
+        "url": "https://github.com/wal-g/wal-g/releases/tag/v3.0.10",
+        "version": "v3.0.10"
       },
       "name": "WAL-G",
       "previous": {
-        "publishedAt": "2026-01-21T14:19:22Z",
-        "version": "v3.0.8"
+        "publishedAt": "2026-08-20T14:26:20Z",
+        "version": "v3.0.9"
       },
-      "releaseCount": 6,
+      "releaseCount": 7,
       "repository": "wal-g/wal-g",
       "tags": [
         "postgresql",
@@ -2058,19 +2145,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 399558465,
-        "name": "Release 3.20.1",
+        "id": 449389938,
+        "name": "Release 3.21.0",
         "prerelease": false,
-        "publishedAt": "2026-09-29T21:58:29Z",
-        "url": "https://github.com/EnterpriseDB/barman/releases/tag/release/3.20.1",
-        "version": "release/3.20.1"
+        "publishedAt": "2026-11-18T01:05:32Z",
+        "url": "https://github.com/EnterpriseDB/barman/releases/tag/release/3.21.0",
+        "version": "release/3.21.0"
       },
       "name": "Barman",
       "previous": {
-        "publishedAt": "2026-08-27T20:49:24Z",
-        "version": "release/3.20.0"
+        "publishedAt": "2026-09-29T21:58:29Z",
+        "version": "release/3.20.1"
       },
-      "releaseCount": 12,
+      "releaseCount": 13,
       "repository": "EnterpriseDB/barman",
       "tags": [
         "postgresql",
@@ -2089,19 +2176,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 400079867,
-        "name": "v0.15.1",
+        "id": 439489893,
+        "name": "v0.16.0",
         "prerelease": false,
-        "publishedAt": "2026-09-30T13:34:15Z",
-        "url": "https://github.com/cloudnative-pg/plugin-barman-cloud/releases/tag/v0.15.1",
-        "version": "v0.15.1"
+        "publishedAt": "2026-11-09T18:31:48Z",
+        "url": "https://github.com/cloudnative-pg/plugin-barman-cloud/releases/tag/v0.16.0",
+        "version": "v0.16.0"
       },
       "name": "Barman Cloud Plugin",
       "previous": {
-        "publishedAt": "2026-09-03T18:26:11Z",
-        "version": "v0.15.0"
+        "publishedAt": "2026-09-30T13:34:15Z",
+        "version": "v0.15.1"
       },
-      "releaseCount": 12,
+      "releaseCount": 13,
       "repository": "cloudnative-pg/plugin-barman-cloud",
       "tags": [
         "postgresql",
@@ -2117,17 +2204,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 427665676,
-        "name": "sentry: v35.0.0",
+        "id": 496080530,
+        "name": "sentry: v37.3.0",
         "prerelease": false,
-        "publishedAt": "2026-10-29T09:27:50Z",
-        "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v35.0.0",
-        "version": "sentry-v35.0.0"
+        "publishedAt": "2026-12-24T12:23:27Z",
+        "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.3.0",
+        "version": "sentry-v37.3.0"
       },
       "name": "Sentry Helm Charts",
       "previous": {
-        "publishedAt": "2026-10-29T06:56:37Z",
-        "version": "sentry-v34.1.1"
+        "publishedAt": "2026-12-19T10:44:20Z",
+        "version": "sentry-v37.2.0"
       },
       "releaseCount": 20,
       "repository": "sentry-kubernetes/charts",
@@ -2150,19 +2237,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 416335707,
-        "name": "v2.60.0: Page Checksum Errors and Object Store Prefetch",
+        "id": 491404916,
+        "name": "v2.60.2: Archive Push and Expire Fixes",
         "prerelease": false,
-        "publishedAt": "2026-10-18T08:57:02Z",
-        "url": "https://github.com/pgbackrest/pgbackrest/releases/tag/release/2.60.0",
-        "version": "release/2.60.0"
+        "publishedAt": "2026-12-21T15:20:10Z",
+        "url": "https://github.com/pgbackrest/pgbackrest/releases/tag/release/2.60.2",
+        "version": "release/2.60.2"
       },
       "name": "pgBackRest",
       "previous": {
-        "publishedAt": "2026-10-04T09:02:09Z",
-        "version": "release/2.59.3"
+        "publishedAt": "2026-11-16T12:46:11Z",
+        "version": "release/2.60.1"
       },
-      "releaseCount": 14,
+      "releaseCount": 16,
       "repository": "pgbackrest/pgbackrest",
       "tags": [
         "postgresql",
@@ -2182,19 +2269,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 412982905,
-        "name": "v2.17.0",
+        "id": 491404189,
+        "name": "v2.18.0",
         "prerelease": false,
-        "publishedAt": "2026-10-15T08:09:00Z",
-        "url": "https://github.com/percona/percona-backup-mongodb/releases/tag/v2.17.0",
-        "version": "v2.17.0"
+        "publishedAt": "2026-12-21T15:13:47Z",
+        "url": "https://github.com/percona/percona-backup-mongodb/releases/tag/v2.18.0",
+        "version": "v2.18.0"
       },
       "name": "Percona Backup for MongoDB",
       "previous": {
-        "publishedAt": "2026-09-24T15:09:36Z",
-        "version": "v2.16.0"
+        "publishedAt": "2026-12-10T14:48:39Z",
+        "version": "v2.17.1"
       },
-      "releaseCount": 12,
+      "releaseCount": 14,
       "repository": "percona/percona-backup-mongodb",
       "tags": [
         "mongodb",
@@ -2213,25 +2300,94 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 424731344,
-        "name": "v0.16.6",
+        "id": 446859321,
+        "name": "v0.17.0",
         "prerelease": false,
-        "publishedAt": "2026-10-26T20:26:20Z",
-        "url": "https://github.com/flux-iac/tofu-controller/releases/tag/v0.16.6",
-        "version": "v0.16.6"
+        "publishedAt": "2026-11-16T10:00:12Z",
+        "url": "https://github.com/flux-iac/tofu-controller/releases/tag/v0.17.0",
+        "version": "v0.17.0"
       },
       "name": "Tofu Controller",
       "previous": {
-        "publishedAt": "2026-08-06T14:44:07Z",
-        "version": "v0.16.5"
+        "publishedAt": "2026-10-26T20:26:20Z",
+        "version": "v0.16.6"
       },
-      "releaseCount": 7,
+      "releaseCount": 8,
       "repository": "flux-iac/tofu-controller",
       "tags": [
         "terraform",
         "opentofu",
         "gitops",
         "kubernetes"
+      ]
+    },
+    {
+      "category": "gitops",
+      "description": "Render, validate and diff Flux resources without a running cluster",
+      "documentation": "https://github.com/home-operations/flate#readme",
+      "group": {
+        "id": "fluxcd",
+        "name": "Flux"
+      },
+      "homepage": "https://github.com/home-operations/flate",
+      "id": "flate",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 495434574,
+        "name": "v0.8.3",
+        "prerelease": false,
+        "publishedAt": "2026-12-24T00:39:32Z",
+        "url": "https://github.com/home-operations/flate/releases/tag/v0.8.3",
+        "version": "v0.8.3"
+      },
+      "name": "flate",
+      "previous": {
+        "publishedAt": "2026-12-02T13:22:18Z",
+        "version": "v0.8.2"
+      },
+      "releaseCount": 10,
+      "repository": "home-operations/flate",
+      "tags": [
+        "gitops",
+        "kubernetes",
+        "helm",
+        "kustomize",
+        "cli"
+      ]
+    },
+    {
+      "category": "gitops",
+      "description": "Read-only pull request review UI for rendered Flux diffs",
+      "documentation": "https://github.com/home-operations/konflate#readme",
+      "group": {
+        "id": "fluxcd",
+        "name": "Flux"
+      },
+      "homepage": "https://github.com/home-operations/konflate",
+      "id": "konflate",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 486824334,
+        "name": "0.7.3",
+        "prerelease": false,
+        "publishedAt": "2026-12-17T18:16:09Z",
+        "url": "https://github.com/home-operations/konflate/releases/tag/0.7.3",
+        "version": "0.7.3"
+      },
+      "name": "konflate",
+      "previous": {
+        "publishedAt": "2026-12-10T10:54:16Z",
+        "version": "0.7.2"
+      },
+      "releaseCount": 10,
+      "repository": "home-operations/konflate",
+      "tags": [
+        "gitops",
+        "kubernetes",
+        "helm",
+        "kustomize"
       ]
     },
     {
@@ -2243,17 +2399,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 429293203,
-        "name": "2026.10.7",
+        "id": 486759553,
+        "name": "2026.12.2",
         "prerelease": false,
-        "publishedAt": "2026-10-30T17:11:03Z",
-        "url": "https://github.com/cloudflare/cloudflared/releases/tag/2026.10.7",
-        "version": "2026.10.7"
+        "publishedAt": "2026-12-17T17:26:42Z",
+        "url": "https://github.com/cloudflare/cloudflared/releases/tag/2026.12.2",
+        "version": "2026.12.2"
       },
       "name": "cloudflared",
       "previous": {
-        "publishedAt": "2026-10-29T12:18:25Z",
-        "version": "2026.10.6"
+        "publishedAt": "2026-12-16T19:46:03Z",
+        "version": "2026.12.1"
       },
       "releaseCount": 20,
       "repository": "cloudflare/cloudflared",
@@ -2271,19 +2427,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 403754193,
-        "name": "v0.35.0",
+        "id": 472115278,
+        "name": "v0.37.0",
         "prerelease": false,
-        "publishedAt": "2026-10-05T13:40:41Z",
-        "url": "https://github.com/aquasecurity/trivy-operator/releases/tag/v0.35.0",
-        "version": "v0.35.0"
+        "publishedAt": "2026-12-07T10:17:40Z",
+        "url": "https://github.com/aquasecurity/trivy-operator/releases/tag/v0.37.0",
+        "version": "v0.37.0"
       },
       "name": "Trivy Operator",
       "previous": {
-        "publishedAt": "2026-08-24T11:51:32Z",
-        "version": "v0.34.0"
+        "publishedAt": "2026-10-29T07:35:21Z",
+        "version": "v0.36.1"
       },
-      "releaseCount": 12,
+      "releaseCount": 14,
       "repository": "aquasecurity/trivy-operator",
       "tags": [
         "scanning",
@@ -2300,19 +2456,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 414164197,
-        "name": "0.46.0",
+        "id": 491940370,
+        "name": "0.47.0",
         "prerelease": false,
-        "publishedAt": "2026-10-15T23:14:36Z",
-        "url": "https://github.com/kubernetes-sigs/headlamp/releases/tag/v0.46.0",
-        "version": "v0.46.0"
+        "publishedAt": "2026-12-21T23:10:52Z",
+        "url": "https://github.com/kubernetes-sigs/headlamp/releases/tag/v0.47.0",
+        "version": "v0.47.0"
       },
       "name": "Headlamp",
       "previous": {
-        "publishedAt": "2026-08-20T23:55:46Z",
-        "version": "v0.45.0"
+        "publishedAt": "2026-10-15T23:14:36Z",
+        "version": "v0.46.0"
       },
-      "releaseCount": 6,
+      "releaseCount": 7,
       "repository": "kubernetes-sigs/headlamp",
       "tags": [
         "kubernetes",
@@ -2329,19 +2485,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 435379444,
-        "name": "26.8.2",
+        "id": 490864980,
+        "name": "26.8.4",
         "prerelease": false,
-        "publishedAt": "2026-11-05T16:00:19Z",
-        "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.2",
-        "version": "26.8.2"
+        "publishedAt": "2026-12-21T08:32:23Z",
+        "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.4",
+        "version": "26.8.4"
       },
       "name": "Keycloak",
       "previous": {
-        "publishedAt": "2026-10-13T08:58:15Z",
-        "version": "26.8.1"
+        "publishedAt": "2026-12-15T15:53:20Z",
+        "version": "26.8.3"
       },
-      "releaseCount": 16,
+      "releaseCount": 18,
       "repository": "keycloak/keycloak",
       "tags": [
         "identity",
@@ -2383,19 +2539,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 418705647,
-        "name": "v3.1.4",
+        "id": 486746755,
+        "name": "v3.1.7",
         "prerelease": false,
-        "publishedAt": "2026-10-20T18:27:42Z",
-        "url": "https://github.com/sigstore/cosign/releases/tag/v3.1.4",
-        "version": "v3.1.4"
+        "publishedAt": "2026-12-17T18:32:50Z",
+        "url": "https://github.com/sigstore/cosign/releases/tag/v3.1.7",
+        "version": "v3.1.7"
       },
       "name": "Cosign",
       "previous": {
-        "publishedAt": "2026-08-06T01:09:23Z",
-        "version": "v3.1.3"
+        "publishedAt": "2026-11-25T22:06:06Z",
+        "version": "v3.1.6"
       },
-      "releaseCount": 7,
+      "releaseCount": 10,
       "repository": "sigstore/cosign",
       "tags": [
         "signing",
@@ -2414,19 +2570,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 435758840,
-        "name": "v0.121.2",
+        "id": 486448941,
+        "name": "v0.124.0",
         "prerelease": false,
-        "publishedAt": "2026-11-05T21:22:53Z",
-        "url": "https://github.com/anchore/grype/releases/tag/v0.121.2",
-        "version": "v0.121.2"
+        "publishedAt": "2026-12-17T13:51:48Z",
+        "url": "https://github.com/anchore/grype/releases/tag/v0.124.0",
+        "version": "v0.124.0"
       },
       "name": "Grype",
       "previous": {
-        "publishedAt": "2026-11-02T17:29:55Z",
-        "version": "v0.121.1"
+        "publishedAt": "2026-11-18T14:14:20Z",
+        "version": "v0.122.1"
       },
-      "releaseCount": 18,
+      "releaseCount": 20,
       "repository": "anchore/grype",
       "tags": [
         "scanning",
@@ -2445,19 +2601,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 435716774,
-        "name": "v1.57.0",
+        "id": 485359994,
+        "name": "v1.58.0",
         "prerelease": false,
-        "publishedAt": "2026-11-05T20:46:45Z",
-        "url": "https://github.com/anchore/syft/releases/tag/v1.57.0",
-        "version": "v1.57.0"
+        "publishedAt": "2026-12-16T19:39:57Z",
+        "url": "https://github.com/anchore/syft/releases/tag/v1.58.0",
+        "version": "v1.58.0"
       },
       "name": "Syft",
       "previous": {
-        "publishedAt": "2026-11-02T16:53:40Z",
-        "version": "v1.56.0"
+        "publishedAt": "2026-11-16T20:05:41Z",
+        "version": "v1.57.2"
       },
-      "releaseCount": 18,
+      "releaseCount": 20,
       "repository": "anchore/syft",
       "tags": [
         "sbom",
@@ -2474,19 +2630,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 346292647,
-        "name": "v0.19.1",
+        "id": 483295740,
+        "name": "v0.19.2",
         "prerelease": false,
-        "publishedAt": "2026-06-29T13:45:33Z",
-        "url": "https://github.com/ko-build/ko/releases/tag/v0.19.1",
-        "version": "v0.19.1"
+        "publishedAt": "2026-12-15T13:44:57Z",
+        "url": "https://github.com/ko-build/ko/releases/tag/v0.19.2",
+        "version": "v0.19.2"
       },
       "name": "ko",
       "previous": {
-        "publishedAt": "2026-06-26T14:16:57Z",
-        "version": "v0.19.0"
+        "publishedAt": "2026-06-29T13:45:33Z",
+        "version": "v0.19.1"
       },
-      "releaseCount": 9,
+      "releaseCount": 10,
       "repository": "ko-build/ko",
       "tags": [
         "containers",
@@ -2500,23 +2656,78 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 428982351,
-        "name": "v2.4.2",
+        "id": 494705576,
+        "name": "v2.4.5",
         "prerelease": false,
-        "publishedAt": "2026-10-30T12:04:04Z",
-        "url": "https://github.com/containerd/nerdctl/releases/tag/v2.4.2",
-        "version": "v2.4.2"
+        "publishedAt": "2026-12-23T15:36:28Z",
+        "url": "https://github.com/containerd/nerdctl/releases/tag/v2.4.5",
+        "version": "v2.4.5"
       },
       "name": "nerdctl",
       "previous": {
-        "publishedAt": "2026-10-02T22:07:27Z",
-        "version": "v2.4.1"
+        "publishedAt": "2026-12-15T10:00:55Z",
+        "version": "v2.4.4"
       },
-      "releaseCount": 12,
+      "releaseCount": 15,
       "repository": "containerd/nerdctl",
       "tags": [
         "containers",
         "cli"
+      ]
+    },
+    {
+      "category": "iac",
+      "description": "Builds operating system images for physical machines, virtual machines, and clouds",
+      "homepage": "https://osbuild.org",
+      "id": "image-builder",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 483211968,
+        "name": "93.0.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-15T12:44:02Z",
+        "url": "https://github.com/osbuild/image-builder/releases/tag/v93.0.0",
+        "version": "v93.0.0"
+      },
+      "name": "Image Builder",
+      "previous": {
+        "publishedAt": "2026-12-07T05:11:06Z",
+        "version": "v92.0.0"
+      },
+      "releaseCount": 12,
+      "repository": "osbuild/image-builder",
+      "tags": [
+        "os",
+        "images",
+        "virtualization"
+      ]
+    },
+    {
+      "category": "kubernetes",
+      "description": "Container image routing, mirroring and replication for Kubernetes",
+      "id": "kube-image-keeper",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 484546106,
+        "name": "v2.3.2",
+        "prerelease": false,
+        "publishedAt": "2026-12-16T09:32:18Z",
+        "url": "https://github.com/enix/kube-image-keeper/releases/tag/v2.3.2",
+        "version": "v2.3.2"
+      },
+      "name": "kube-image-keeper",
+      "previous": {
+        "publishedAt": "2026-12-08T15:58:43Z",
+        "version": "v3.0.1"
+      },
+      "releaseCount": 3,
+      "repository": "enix/kube-image-keeper",
+      "tags": [
+        "kubernetes",
+        "containers",
+        "registry"
       ]
     },
     {
@@ -2531,17 +2742,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 434415506,
-        "name": "Release v1.17.4",
+        "id": 491271522,
+        "name": "Release v1.17.7",
         "prerelease": false,
-        "publishedAt": "2026-11-04T20:31:44Z",
-        "url": "https://github.com/bootc-dev/bootc/releases/tag/v1.17.4",
-        "version": "v1.17.4"
+        "publishedAt": "2026-12-21T14:49:56Z",
+        "url": "https://github.com/bootc-dev/bootc/releases/tag/v1.17.7",
+        "version": "v1.17.7"
       },
       "name": "bootc",
       "previous": {
-        "publishedAt": "2026-10-28T13:25:09Z",
-        "version": "v1.17.3"
+        "publishedAt": "2026-12-08T20:31:10Z",
+        "version": "v1.17.6"
       },
       "releaseCount": 20,
       "repository": "bootc-dev/bootc",
@@ -2593,17 +2804,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 435775580,
-        "name": "v0.1.64",
+        "id": 487277757,
+        "name": "v0.1.69",
         "prerelease": false,
-        "publishedAt": "2026-11-05T21:40:40Z",
-        "url": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.64",
-        "version": "v0.1.64"
+        "publishedAt": "2026-12-18T01:49:49Z",
+        "url": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.69",
+        "version": "v0.1.69"
       },
       "name": "PgDog",
       "previous": {
-        "publishedAt": "2026-11-02T16:52:00Z",
-        "version": "v0.1.63"
+        "publishedAt": "2026-12-10T18:53:31Z",
+        "version": "v0.1.68"
       },
       "releaseCount": 20,
       "repository": "pgdogdev/pgdog",
@@ -2626,19 +2837,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 426049537,
-        "name": "v1.14.0",
+        "id": 474524781,
+        "name": "v1.16.0",
         "prerelease": false,
-        "publishedAt": "2026-10-27T22:21:23Z",
-        "url": "https://github.com/temporalio/temporal-worker-controller/releases/tag/v1.14.0",
-        "version": "v1.14.0"
+        "publishedAt": "2026-12-09T00:45:24Z",
+        "url": "https://github.com/temporalio/temporal-worker-controller/releases/tag/v1.16.0",
+        "version": "v1.16.0"
       },
       "name": "Temporal Worker Controller",
       "previous": {
-        "publishedAt": "2026-10-13T19:21:12Z",
-        "version": "v1.13.0"
+        "publishedAt": "2026-11-24T23:09:08Z",
+        "version": "v1.15.0"
       },
-      "releaseCount": 17,
+      "releaseCount": 19,
       "repository": "temporalio/temporal-worker-controller",
       "tags": [
         "workflow",
@@ -2655,19 +2866,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 359292249,
-        "name": "Release v4.15.1",
+        "id": 499364756,
+        "name": "Release v4.17.0",
         "prerelease": false,
-        "publishedAt": "2026-07-24T12:29:04Z",
-        "url": "https://github.com/tofuutils/tenv/releases/tag/v4.15.1",
-        "version": "v4.15.1"
+        "publishedAt": "2026-12-27T09:11:44Z",
+        "url": "https://github.com/tofuutils/tenv/releases/tag/v4.17.0",
+        "version": "v4.17.0"
       },
       "name": "tenv",
       "previous": {
-        "publishedAt": "2026-06-10T22:03:54Z",
-        "version": "v4.14.8"
+        "publishedAt": "2026-11-17T21:25:20Z",
+        "version": "v4.16.9"
       },
-      "releaseCount": 10,
+      "releaseCount": 18,
       "repository": "tofuutils/tenv",
       "tags": [
         "iac",
@@ -2683,24 +2894,178 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 433341916,
-        "name": "v0.41.2",
+        "id": 482582597,
+        "name": "v0.45.1",
         "prerelease": false,
-        "publishedAt": "2026-11-03T23:46:27Z",
-        "url": "https://github.com/vercel-labs/agent-browser/releases/tag/v0.41.2",
-        "version": "v0.41.2"
+        "publishedAt": "2026-12-15T02:25:39Z",
+        "url": "https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1",
+        "version": "v0.45.1"
       },
       "name": "agent-browser",
       "previous": {
-        "publishedAt": "2026-11-01T15:29:56Z",
-        "version": "v0.41.1"
+        "publishedAt": "2026-11-25T20:44:03Z",
+        "version": "v0.45.0"
       },
-      "releaseCount": 17,
+      "releaseCount": 20,
       "repository": "vercel-labs/agent-browser",
       "tags": [
         "ai",
         "automation",
         "browser"
+      ]
+    },
+    {
+      "category": "security",
+      "description": "cert-manager issuer for AWS Private Certificate Authority",
+      "documentation": "https://github.com/cert-manager/aws-privateca-issuer#readme",
+      "group": {
+        "id": "cert-manager",
+        "name": "cert-manager"
+      },
+      "homepage": "https://github.com/cert-manager/aws-privateca-issuer",
+      "id": "aws-privateca-issuer",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 488433024,
+        "name": "v1.14.1",
+        "prerelease": false,
+        "publishedAt": "2026-12-18T20:24:05Z",
+        "url": "https://github.com/cert-manager/aws-privateca-issuer/releases/tag/v1.14.1",
+        "version": "v1.14.1"
+      },
+      "name": "AWS PCA Issuer",
+      "previous": {
+        "publishedAt": "2026-11-24T19:17:13Z",
+        "version": "v1.14.0"
+      },
+      "releaseCount": 11,
+      "repository": "cert-manager/aws-privateca-issuer",
+      "tags": [
+        "certificates",
+        "aws",
+        "certificate-authority"
+      ]
+    },
+    {
+      "category": "kubernetes",
+      "description": "OCI-compliant container runtime",
+      "documentation": "https://github.com/opencontainers/runc#readme",
+      "group": {
+        "id": "containers",
+        "name": "Containers"
+      },
+      "homepage": "https://github.com/opencontainers/runc",
+      "id": "runc",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 487418418,
+        "name": "runc v1.6.1 -- \"I took the wrong road that led to the wrong tendencies.\"",
+        "prerelease": false,
+        "publishedAt": "2026-12-18T06:46:04Z",
+        "url": "https://github.com/opencontainers/runc/releases/tag/v1.6.1",
+        "version": "v1.6.1"
+      },
+      "name": "runc",
+      "previous": {
+        "publishedAt": "2026-12-18T06:46:02Z",
+        "version": "v1.5.4"
+      },
+      "releaseCount": 10,
+      "repository": "opencontainers/runc",
+      "tags": [
+        "containers",
+        "oci",
+        "runtime"
+      ]
+    },
+    {
+      "category": "database",
+      "description": "Kubernetes operator for ClickHouse cluster deployment and management",
+      "documentation": "https://github.com/Altinity/clickhouse-operator#readme",
+      "group": {
+        "id": "clickhouse",
+        "name": "ClickHouse"
+      },
+      "homepage": "https://github.com/Altinity/clickhouse-operator",
+      "id": "altinity-clickhouse-operator",
+      "latest": null,
+      "name": "Altinity ClickHouse Operator",
+      "previous": null,
+      "releaseCount": 0,
+      "repository": "Altinity/clickhouse-operator",
+      "tags": [
+        "clickhouse",
+        "kubernetes",
+        "operator"
+      ]
+    },
+    {
+      "category": "backup",
+      "description": "Backup and restore tool for ClickHouse",
+      "documentation": "https://github.com/Altinity/clickhouse-backup#readme",
+      "group": {
+        "id": "clickhouse",
+        "name": "ClickHouse"
+      },
+      "homepage": "https://github.com/Altinity/clickhouse-backup",
+      "id": "clickhouse-backup",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 486964746,
+        "name": "2.8.5",
+        "prerelease": false,
+        "publishedAt": "2026-12-18T02:45:11Z",
+        "url": "https://github.com/Altinity/clickhouse-backup/releases/tag/v2.8.5",
+        "version": "v2.8.5"
+      },
+      "name": "clickhouse-backup",
+      "previous": {
+        "publishedAt": "2026-12-14T03:03:01Z",
+        "version": "v2.8.4"
+      },
+      "releaseCount": 12,
+      "repository": "Altinity/clickhouse-backup",
+      "tags": [
+        "clickhouse",
+        "backup",
+        "database"
+      ]
+    },
+    {
+      "category": "kubernetes",
+      "description": "OCI-compliant container runtime written in Rust, similar to runc",
+      "documentation": "https://github.com/youki-dev/youki#readme",
+      "group": {
+        "id": "containers",
+        "name": "Containers"
+      },
+      "homepage": "https://github.com/youki-dev/youki",
+      "id": "youki",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 492689264,
+        "name": "v0.9.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-22T11:15:59Z",
+        "url": "https://github.com/youki-dev/youki/releases/tag/v0.9.0",
+        "version": "v0.9.0"
+      },
+      "name": "youki",
+      "previous": {
+        "publishedAt": "2026-11-23T11:54:27Z",
+        "version": "v0.8.0"
+      },
+      "releaseCount": 11,
+      "repository": "youki-dev/youki",
+      "tags": [
+        "containers",
+        "oci",
+        "runtime",
+        "rust"
       ]
     }
   ]

@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-08-06T08:59:07.149Z",
+  "generatedAt": "2026-12-15T21:39:05.761Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 483295740,
+      "name": "v0.19.2",
+      "notes": "## What's Changed\r\n* build: allow kodata symlinks within the source tree by @evilgensec in https://github.com/ko-build/ko/pull/1699\r\n* Fix temp directory leak in getDelve by @SebTardif in https://github.com/ko-build/ko/pull/1665\r\n* Honor context when loading ko.local base images by @SebTardif in https://github.com/ko-build/ko/pull/1733\r\n* docs: update CNCF status from \"applied\" to Sandbox project by @jaiakash in https://github.com/ko-build/ko/pull/1750\r\n* Migrate SLSA Provenance to GitHub Artifact Attestations by @suzuki-shunsuke in https://github.com/ko-build/ko/pull/1752\r\n* ci: unblock checks broken by toolchain and runner drift by @imjasonh in https://github.com/ko-build/ko/pull/1754\r\n* fix: synchronize concurrent tarball publishes by @allenflux in https://github.com/ko-build/ko/pull/1753\r\n* fix: serialize concurrent OCI layout publishes by @allenflux in https://github.com/ko-build/ko/pull/1760\r\n* fix(sbom): generate valid SPDX identifiers for Go modules by @subotac in https://github.com/ko-build/ko/pull/1800\r\n* Ignore GOARM when GOARCH is arm64 for the default platform by @Branson404 in https://github.com/ko-build/ko/pull/1802\r\n* fix(sbom): record the replacement module for go.mod replace directives by @cvas22 in https://github.com/ko-build/ko/pull/1801\r\n* update ggcr@main to fix windows e2e by @imjasonh in https://github.com/ko-build/ko/pull/1808\r\n* Fix typos in comments by @Adham-Kiwan in https://github.com/ko-build/ko/pull/1790\r\n* fix: return the write error from ResolveFilesToWriter on a closed pipe by @Branson404 in https://github.com/ko-build/ko/pull/1809\r\n* Fix kind e2e k8s 1.36 by @imjasonh in https://github.com/ko-build/ko/pull/1810\r\n* fix: read go env as JSON so quoted values are not mangled by @cansentay in https://github.com/ko-build/ko/pull/1814\r\n* Default to cgr.dev/chainguard/static:latest-tzdata by @toga4 in https://github.com/ko-build/ko/pull/1816\r\n* fix: include .yml files when -f points to a directory by @cansentay in https://github.com/ko-build/ko/pull/1817\r\n* Concurrent ko builds no longer race on ropt in getBaseImage by @moficodes in https://github.com/ko-build/ko/pull/1827\r\n\r\n## New Contributors\r\n* @jaiakash made their first contribution in https://github.com/ko-build/ko/pull/1750\r\n* @suzuki-shunsuke made their first contribution in https://github.com/ko-build/ko/pull/1752\r\n* @allenflux made their first contribution in https://github.com/ko-build/ko/pull/1753\r\n* @subotac made their first contribution in https://github.com/ko-build/ko/pull/1800\r\n* @Branson404 made their first contribution in https://github.com/ko-build/ko/pull/1802\r\n* @thisisobate made their first contribution in https://github.com/ko-build/ko/pull/1807\r\n* @cvas22 made their first contribution in https://github.com/ko-build/ko/pull/1801\r\n* @Adham-Kiwan made their first contribution in https://github.com/ko-build/ko/pull/1790\r\n* @cansentay made their first contribution in https://github.com/ko-build/ko/pull/1814\r\n* @toga4 made their first contribution in https://github.com/ko-build/ko/pull/1816\r\n* @moficodes made their first contribution in https://github.com/ko-build/ko/pull/1827\r\n\r\n**Full Changelog**: https://github.com/ko-build/ko/compare/v0.19.1...v0.19.2",
+      "prerelease": false,
+      "publishedAt": "2026-12-15T13:44:57Z",
+      "url": "https://github.com/ko-build/ko/releases/tag/v0.19.2",
+      "version": "v0.19.2"
+    },
     {
       "channel": "stable",
       "draft": false,
