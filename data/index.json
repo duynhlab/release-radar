@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:59:29.277Z",
+  "generatedAt": "2026-12-29T21:12:46.250Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -2934,19 +2934,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 499364756,
-        "name": "Release v4.17.0",
+        "id": 502777573,
+        "name": "Release v4.18.0",
         "prerelease": false,
-        "publishedAt": "2026-12-27T09:11:44Z",
-        "url": "https://github.com/tofuutils/tenv/releases/tag/v4.17.0",
-        "version": "v4.17.0"
+        "publishedAt": "2026-12-29T17:42:41Z",
+        "url": "https://github.com/tofuutils/tenv/releases/tag/v4.18.0",
+        "version": "v4.18.0"
       },
       "name": "tenv",
       "previous": {
-        "publishedAt": "2026-11-17T21:25:20Z",
-        "version": "v4.16.9"
+        "publishedAt": "2026-12-27T09:11:44Z",
+        "version": "v4.17.0"
       },
-      "releaseCount": 18,
+      "releaseCount": 19,
       "repository": "tofuutils/tenv",
       "tags": [
         "iac",
