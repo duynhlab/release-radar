@@ -783,6 +783,45 @@ tools:
       includePrerelease: false
       tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
 
+  - id: openllmetry
+    name: OpenLLMetry
+    category: observability
+    repository: traceloop/openllmetry
+    description: OpenTelemetry-based observability for LLM applications
+    homepage: https://www.traceloop.com/openllmetry
+    documentation: https://www.traceloop.com/docs/openllmetry
+    tags:
+      - llm
+      - traces
+      - instrumentation
+      - python
+    group: opentelemetry
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^\\d+\\.\\d+\\.\\d+$"
+
+  # Monorepo: every integration is its own package, released together. Tracks the
+  # core Python package the integrations build on.
+  - id: openinference
+    name: OpenInference
+    category: observability
+    repository: Arize-ai/openinference
+    description: OpenTelemetry instrumentation for AI observability
+    homepage: https://openinf.dev/
+    documentation: https://github.com/Arize-ai/openinference#readme
+    tags:
+      - llm
+      - traces
+      - instrumentation
+      - python
+    group: opentelemetry
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^python-openinference-instrumentation-v\\d+\\.\\d+\\.\\d+$"
+      fetchWindow: 100
+
   - id: kong-charts
     name: Kong Helm Chart
     category: networking
