@@ -246,16 +246,16 @@ resolution. Route and component code uses `@/…`.
 | | |
 |---|---|
 | Node / pnpm | 26 / 11.18.0 |
-| TanStack Start | 1.168.60 (Release Candidate) |
-| TanStack Router | 1.170.41 |
-| React | 19.3.0 |
+| TanStack Start | 1.170.3 (Release Candidate) |
+| TanStack Router | 1.172.1 |
+| React | 19.3.1 |
 | TypeScript | 6.0.3 |
-| Vite | 8.3.2 (native `resolve.tsconfigPaths`) |
-| Tailwind | 4.3.3 via `@tailwindcss/vite` |
-| Cloudflare | `@cloudflare/vite-plugin` 1.62.5, wrangler 4.147.0 |
-| Zod | 4.6.5 |
-| Markdown | `@tanstack/markdown` 0.0.13 (**alpha**) |
-| vitest | 4.1.10 + `@cloudflare/vitest-pool-workers` 0.22.0 |
+| Vite | 8.4.6 (native `resolve.tsconfigPaths`) |
+| Tailwind | 4.3.5 via `@tailwindcss/vite` |
+| Cloudflare | `@cloudflare/vite-plugin` 1.67.0, wrangler 4.177.0 |
+| Zod | 4.6.7 |
+| Markdown | `@tanstack/markdown` 1.2.4 |
+| vitest | 4.1.10 + `@cloudflare/vitest-pool-workers` 0.23.0 |
 
 Framework and build-chain deps are pinned **exact**; they move only through a
 reviewed dependency PR — dependabot's `framework` group, kept apart from the
