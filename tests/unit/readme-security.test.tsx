@@ -144,6 +144,20 @@ describe("images", () => {
       'href="https://github.com/argoproj/argo-cd/raw/HEAD/docs/img/shot.png"',
     );
   });
+
+  // An anchor in an anchor is invalid HTML: the browser's parser splits it, the
+  // DOM stops matching React's tree and hydration fails with error #418.
+  it.each([
+    ["a badge", "[![CI](https://img.shields.io/ci.svg)](https://ci.example)"],
+    ["an emphasised badge", "[**![CI](https://img.shields.io/ci.svg)**](https://ci.example)"],
+    ["a relative image", "[![CI](docs/ci.png)](https://ci.example)"],
+  ])("never nests the placeholder's link inside %s link", (_, markdown) => {
+    const out = html(markdown);
+    expect(out.match(/<a /g)).toHaveLength(1);
+    expect(out).toContain('href="https://ci.example"');
+    expect(out).toContain("data-blocked-image");
+    expect(out).toContain("CI");
+  });
 });
 
 describe("headings", () => {

@@ -98,6 +98,13 @@ describe("raw HTML", () => {
 });
 
 describe("images", () => {
+  it("never nests a blocked image's link inside another link", () => {
+    const out = html("[![CI](https://img.shields.io/ci.svg)](https://ci.example)");
+    expect(out.match(/<a /g)).toHaveLength(1);
+    expect(out).toContain('href="https://ci.example"');
+    expect(out).toContain("data-blocked-image");
+  });
+
   it("blocks remote images and preserves alt text", () => {
     const out = html("![build badge](https://img.shields.io/badge.svg)");
     expect(out).not.toContain("<img");
