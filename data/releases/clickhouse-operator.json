@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-11T18:07:42.141Z",
+  "generatedAt": "2026-12-30T09:18:21.477Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 503519456,
+      "name": "v0.0.10",
+      "notes": "## Install using the manifest (server-side apply)\n```\nkubectl apply --server-side --force-conflicts -f https://github.com/ClickHouse/clickhouse-operator/releases/download/v0.0.10/clickhouse-operator.yaml\n```\n\nFor clusters restricted to client-side apply, use the description-stripped CRDs:\n```\nkubectl apply -f https://github.com/ClickHouse/clickhouse-operator/releases/download/v0.0.10/clickhouse-operator-stripped-crds.yaml\n```\n\n## CRDs only\n```\nkubectl apply --server-side --force-conflicts -f https://github.com/ClickHouse/clickhouse-operator/releases/download/v0.0.10/clickhouse-operator-crds.yaml\n```\n\nClient-side apply variant: `clickhouse-operator-crds-stripped.yaml`\n\n## Install using helmchart\n```\nhelm install clickhouse-operator oci://ghcr.io/clickhouse/clickhouse-operator-helm \\\n   --version=0.0.10 \\\n   --create-namespace \\\n   -n clickhouse-operator-system\n```\n\n## Changelog\n## 🚀 Features\n\n- feat: limit kube loading to filter based on labels\n   - PR: #419\n- feat(helm): make manager liveness and readiness probes configurable\n   - PR: #450\n\n## 🧹 Chores\n\n- ci: bump supported ClickHouse versions\n   - PR: #429\n- chores: fix operator description that breaks community-operator's parsing\n   - PR: #431\n- CI: praktika 0.1.35 image recipe migration + built-in JUnit parsing\n   - PR: #432\n- ci: introduce weekly autorelease\n   - PR: #427\n- chores: bump the go-modules group with 14 updates\n   - PR: #434\n- CI: compat/e2e pipeline speedups (IO throughput, go-env chain, stage tracking, docker proxy)\n   - PR: #436\n- ci: bump the github-actions group with 3 updates\n   - PR: #433\n- ci: bump the github-actions group with 5 updates\n   - PR: #440\n- ci: boot watchdog to reap network-dead runners\n   - PR: #451\n- ci: pin kube-prometheus-stack for Kubernetes 1.28 compatibility\n   - PR: #452\n- ci: readiness-beacon boot watchdog (praktika g7aba2997b478)\n   - PR: #455",
+      "prerelease": false,
+      "publishedAt": "2026-12-30T06:30:21Z",
+      "url": "https://github.com/ClickHouse/clickhouse-operator/releases/tag/v0.0.10",
+      "version": "v0.0.10"
+    },
     {
       "channel": "stable",
       "draft": false,

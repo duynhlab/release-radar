@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:12:46.250Z",
+  "generatedAt": "2026-12-30T09:18:58.824Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -1182,19 +1182,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 477017841,
-        "name": "v0.0.9",
+        "id": 503519456,
+        "name": "v0.0.10",
         "prerelease": false,
-        "publishedAt": "2026-12-10T17:24:32Z",
-        "url": "https://github.com/ClickHouse/clickhouse-operator/releases/tag/v0.0.9",
-        "version": "v0.0.9"
+        "publishedAt": "2026-12-30T06:30:21Z",
+        "url": "https://github.com/ClickHouse/clickhouse-operator/releases/tag/v0.0.10",
+        "version": "v0.0.10"
       },
       "name": "ClickHouse Operator",
       "previous": {
-        "publishedAt": "2026-09-25T17:09:10Z",
-        "version": "v0.0.8"
+        "publishedAt": "2026-12-10T17:24:32Z",
+        "version": "v0.0.9"
       },
-      "releaseCount": 9,
+      "releaseCount": 10,
       "repository": "ClickHouse/clickhouse-operator",
       "tags": [
         "clickhouse",
@@ -1780,17 +1780,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 500717568,
-        "name": "synthetic-monitoring-agent-2.0.5",
+        "id": 503152891,
+        "name": "mimir-distributed-6.2.4",
         "prerelease": false,
-        "publishedAt": "2026-12-28T10:51:38Z",
-        "url": "https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.5",
-        "version": "synthetic-monitoring-agent-2.0.5"
+        "publishedAt": "2026-12-29T23:08:46Z",
+        "url": "https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4",
+        "version": "mimir-distributed-6.2.4"
       },
       "name": "Grafana Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-23T23:03:19Z",
-        "version": "helm-loki-7.8.0"
+        "publishedAt": "2026-12-28T10:51:38Z",
+        "version": "synthetic-monitoring-agent-2.0.5"
       },
       "releaseCount": 20,
       "repository": "grafana/helm-charts",

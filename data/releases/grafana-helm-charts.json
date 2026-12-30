@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-28T23:49:16.587Z",
+  "generatedAt": "2026-12-30T09:18:33.014Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 503152891,
+      "name": "mimir-distributed-6.2.4",
+      "notes": "Grafana Mimir\n\nSource commit: https://github.com/grafana/mimir/commit/b7420405a43b6b3a7c1f6798197ee791a6f3710b\n\nTag on source: https://github.com/grafana/mimir/releases/tag/mimir-distributed-6.2.4",
+      "prerelease": false,
+      "publishedAt": "2026-12-29T23:08:46Z",
+      "url": "https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4",
+      "version": "mimir-distributed-6.2.4"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-12-01T01:34:08Z",
       "url": "https://github.com/grafana/helm-charts/releases/tag/alloy-operator-0.10.0",
       "version": "alloy-operator-0.10.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 463760027,
-      "name": "mimir-distributed-6.2.3",
-      "notes": "Grafana Mimir\n\nSource commit: https://github.com/grafana/mimir/commit/618c404b4e2b09d58ed864bd3984e885dcaf5e82\n\nTag on source: https://github.com/grafana/mimir/releases/tag/mimir-distributed-6.2.3",
-      "prerelease": false,
-      "publishedAt": "2026-11-30T18:13:48Z",
-      "url": "https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.3",
-      "version": "mimir-distributed-6.2.3"
     }
   ],
   "schemaVersion": 1,
