@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:18:58.824Z",
+  "generatedAt": "2026-12-30T20:47:03.262Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -958,19 +958,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 440233151,
-        "name": "v0.10.0",
+        "id": 504409228,
+        "name": "v0.11.0",
         "prerelease": false,
-        "publishedAt": "2026-11-10T10:43:27Z",
-        "url": "https://github.com/kubernetes-sigs/kro/releases/tag/v0.10.0",
-        "version": "v0.10.0"
+        "publishedAt": "2026-12-30T19:21:16Z",
+        "url": "https://github.com/kubernetes-sigs/kro/releases/tag/v0.11.0",
+        "version": "v0.11.0"
       },
       "name": "kro",
       "previous": {
-        "publishedAt": "2026-09-04T20:36:14Z",
-        "version": "v0.9.4"
+        "publishedAt": "2026-11-10T10:43:27Z",
+        "version": "v0.10.0"
       },
-      "releaseCount": 12,
+      "releaseCount": 13,
       "repository": "kubernetes-sigs/kro",
       "tags": [
         "kubernetes",
@@ -1050,17 +1050,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 476839792,
-        "name": "v0.65.0",
+        "id": 503909186,
+        "name": "v0.66.0",
         "prerelease": false,
-        "publishedAt": "2026-12-10T14:55:14Z",
-        "url": "https://github.com/controlplaneio-fluxcd/flux-operator/releases/tag/v0.65.0",
-        "version": "v0.65.0"
+        "publishedAt": "2026-12-30T12:38:27Z",
+        "url": "https://github.com/controlplaneio-fluxcd/flux-operator/releases/tag/v0.66.0",
+        "version": "v0.66.0"
       },
       "name": "Flux Operator",
       "previous": {
-        "publishedAt": "2026-12-07T15:46:39Z",
-        "version": "v0.64.1"
+        "publishedAt": "2026-12-10T14:55:14Z",
+        "version": "v0.65.0"
       },
       "releaseCount": 20,
       "repository": "controlplaneio-fluxcd/flux-operator",
@@ -2213,19 +2213,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 449389938,
-        "name": "Release 3.21.0",
+        "id": 504013081,
+        "name": "Release 3.21.1",
         "prerelease": false,
-        "publishedAt": "2026-11-18T01:05:32Z",
-        "url": "https://github.com/EnterpriseDB/barman/releases/tag/release/3.21.0",
-        "version": "release/3.21.0"
+        "publishedAt": "2026-12-30T14:02:49Z",
+        "url": "https://github.com/EnterpriseDB/barman/releases/tag/release/3.21.1",
+        "version": "release/3.21.1"
       },
       "name": "Barman",
       "previous": {
-        "publishedAt": "2026-09-29T21:58:29Z",
-        "version": "release/3.20.1"
+        "publishedAt": "2026-11-18T01:05:32Z",
+        "version": "release/3.21.0"
       },
-      "releaseCount": 13,
+      "releaseCount": 14,
       "repository": "EnterpriseDB/barman",
       "tags": [
         "postgresql",
