@@ -1385,6 +1385,23 @@ tools:
       includePrerelease: false
       tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
 
+  - id: golang-jwt
+    name: golang-jwt
+    category: security
+    repository: golang-jwt/jwt
+    description: Go implementation of JSON Web Tokens (JWT)
+    homepage: https://golang-jwt.github.io/jwt/
+    documentation: https://pkg.go.dev/github.com/golang-jwt/jwt/v5
+    tags:
+      - jwt
+      - authentication
+      - golang
+      - library
+    release:
+      strategy: github-releases
+      includePrerelease: false
+      tagPattern: "^v\\d+\\.\\d+\\.\\d+$"
+
   - id: cosign
     name: Cosign
     category: security
