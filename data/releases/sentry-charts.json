@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-24T19:59:08.078Z",
+  "generatedAt": "2026-12-31T20:56:09.395Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 505369478,
+      "name": "sentry: v37.3.1",
+      "notes": "## [37.3.1](https://github.com/sentry-kubernetes/charts/compare/sentry-v37.3.0...sentry-v37.3.1) (2026-12-30)\n\n\n### Bug Fixes\n\n* **sentry:** add the missing HPA for symbolicator ([#2366](https://github.com/sentry-kubernetes/charts/issues/2366)) ([f7ef571](https://github.com/sentry-kubernetes/charts/commit/f7ef571486a913693fa546cae76bc6f477a4b4a4))\n* **sentry:** add the missing HPAs for ingest-feedback, ingest-monitors and metrics-consumer ([#2365](https://github.com/sentry-kubernetes/charts/issues/2365)) ([28b343b](https://github.com/sentry-kubernetes/charts/commit/28b343b80d1d261f6722ed40ffb85d40c79c0389))\n* **sentry:** bump statsd-exporter to v0.31.0 ([#2369](https://github.com/sentry-kubernetes/charts/issues/2369)) ([aa83f78](https://github.com/sentry-kubernetes/charts/commit/aa83f789f9e8cefeffafa3d4e60974c6f9269d26))",
+      "prerelease": false,
+      "publishedAt": "2026-12-31T13:02:08Z",
+      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.3.1",
+      "version": "sentry-v37.3.1"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-08-19T08:50:21Z",
       "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v33.5.0",
       "version": "sentry-v33.5.0"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 372805733,
-      "name": "sentry: v33.4.0",
-      "notes": "## [33.4.0](https://github.com/sentry-kubernetes/charts/compare/sentry-v33.3.1...sentry-v33.4.0) (2026-08-18)\n\n\n### Features\n\n* upgrade to sentry v26.8.0 ([#2281](https://github.com/sentry-kubernetes/charts/issues/2281)) ([86be27f](https://github.com/sentry-kubernetes/charts/commit/86be27faee920e0e662e17926301adc22b02c501))",
-      "prerelease": false,
-      "publishedAt": "2026-08-19T04:58:32Z",
-      "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v33.4.0",
-      "version": "sentry-v33.4.0"
     }
   ],
   "schemaVersion": 1,

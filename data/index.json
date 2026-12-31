@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:12:45.931Z",
+  "generatedAt": "2026-12-31T20:56:24.835Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -1811,17 +1811,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 504865755,
-        "name": "loki-22.8.2",
+        "id": 505508811,
+        "name": "grafana-15.9.0",
         "prerelease": false,
-        "publishedAt": "2026-12-31T03:36:21Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.8.2",
-        "version": "loki-22.8.2"
+        "publishedAt": "2026-12-31T15:12:53Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.9.0",
+        "version": "grafana-15.9.0"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-30T22:16:27Z",
-        "version": "tempo-vulture-0.18.0"
+        "publishedAt": "2026-12-31T14:42:34Z",
+        "version": "grafana-15.8.0"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",
@@ -2272,17 +2272,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 496080530,
-        "name": "sentry: v37.3.0",
+        "id": 505369478,
+        "name": "sentry: v37.3.1",
         "prerelease": false,
-        "publishedAt": "2026-12-24T12:23:27Z",
-        "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.3.0",
-        "version": "sentry-v37.3.0"
+        "publishedAt": "2026-12-31T13:02:08Z",
+        "url": "https://github.com/sentry-kubernetes/charts/releases/tag/sentry-v37.3.1",
+        "version": "sentry-v37.3.1"
       },
       "name": "Sentry Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-19T10:44:20Z",
-        "version": "sentry-v37.2.0"
+        "publishedAt": "2026-12-24T12:23:27Z",
+        "version": "sentry-v37.3.0"
       },
       "releaseCount": 20,
       "repository": "sentry-kubernetes/charts",
