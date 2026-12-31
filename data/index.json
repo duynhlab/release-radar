@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:24:12.207Z",
+  "generatedAt": "2026-12-31T12:12:45.931Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -1149,19 +1149,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 497394663,
-        "name": "release-0.28.1",
+        "id": 505202886,
+        "name": "release-0.28.2",
         "prerelease": false,
-        "publishedAt": "2026-12-25T14:18:23Z",
-        "url": "https://github.com/Altinity/helm-charts/releases/tag/release-0.28.1",
-        "version": "release-0.28.1"
+        "publishedAt": "2026-12-31T10:14:40Z",
+        "url": "https://github.com/Altinity/helm-charts/releases/tag/release-0.28.2",
+        "version": "release-0.28.2"
       },
       "name": "Altinity Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-07T12:02:28Z",
-        "version": "release-0.28.0"
+        "publishedAt": "2026-12-25T14:18:23Z",
+        "version": "release-0.28.1"
       },
-      "releaseCount": 14,
+      "releaseCount": 15,
       "repository": "Altinity/helm-charts",
       "tags": [
         "clickhouse",
@@ -2597,6 +2597,36 @@
       "tags": [
         "identity",
         "proxy"
+      ]
+    },
+    {
+      "category": "security",
+      "description": "Go implementation of JSON Web Tokens (JWT)",
+      "documentation": "https://pkg.go.dev/github.com/golang-jwt/jwt/v5",
+      "homepage": "https://golang-jwt.github.io/jwt/",
+      "id": "golang-jwt",
+      "latest": {
+        "channel": "stable",
+        "draft": false,
+        "id": 463470296,
+        "name": "v5.4.0",
+        "prerelease": false,
+        "publishedAt": "2026-11-30T14:15:59Z",
+        "url": "https://github.com/golang-jwt/jwt/releases/tag/v5.4.0",
+        "version": "v5.4.0"
+      },
+      "name": "golang-jwt",
+      "previous": {
+        "publishedAt": "2026-01-28T19:59:47Z",
+        "version": "v5.3.1"
+      },
+      "releaseCount": 10,
+      "repository": "golang-jwt/jwt",
+      "tags": [
+        "jwt",
+        "authentication",
+        "golang",
+        "library"
       ]
     },
     {

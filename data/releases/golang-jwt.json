@@ -1,0 +1,121 @@
+{
+  "generatedAt": "2026-12-31T12:12:25.137Z",
+  "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 463470296,
+      "name": "v5.4.0",
+      "notes": "## Behavior changes\n\nThis release tightens parsing and validation. Tokens that were accepted before may now be rejected:\n\n* Tokens with line breaks (CR or LF) in any segment are now rejected as malformed (#553).\n* `MapClaims` with `exp` set to `0` is now treated as expired, not as a missing claim (#509).\n* An `aud` claim of an invalid type in `MapClaims` now returns `ErrInvalidType` (#511).\n\n## New API\n\n* Constants for registered header parameter names, such as `HeaderAlgorithm` and `HeaderKeyID` (#535).\n\n## Other changes\n\n* The token expired error now says how long ago the token expired (#510).\n\n## New Contributors\n* @TarasHots made their first contribution in https://github.com/golang-jwt/jwt/pull/510\n* @c-tonneslan made their first contribution in https://github.com/golang-jwt/jwt/pull/509\n* @ultramcu made their first contribution in https://github.com/golang-jwt/jwt/pull/511\n\n**Full Changelog**: https://github.com/golang-jwt/jwt/compare/v5.3.1...v5.4.0",
+      "prerelease": false,
+      "publishedAt": "2026-11-30T14:15:59Z",
+      "url": "https://github.com/golang-jwt/jwt/releases/tag/v5.4.0",
+      "version": "v5.4.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 280859337,
+      "name": "v5.3.1",
+      "notes": "<!-- Release notes generated using configuration in .github/release.yml at main -->\r\n\r\n## What's Changed\r\n### 🔐 Features\r\n* Add spellcheck Github action to catch common spelling mistakes by @equalsgibson in https://github.com/golang-jwt/jwt/pull/458\r\n* Add `WithNotBeforeRequired` parser option and add test coverage by @equalsgibson in https://github.com/golang-jwt/jwt/pull/456\r\n* Update godoc example func to properly refer to `NewWithClaims()` by @equalsgibson in https://github.com/golang-jwt/jwt/pull/459\r\n* Update github workflows by @mfridman in https://github.com/golang-jwt/jwt/pull/462\r\n* Additional test for CustomClaims that validates unmarshalling behaviour by @equalsgibson in https://github.com/golang-jwt/jwt/pull/457\r\n* Fix early file close in jwt cli by @mfridman in https://github.com/golang-jwt/jwt/pull/472\r\n* Add TPM signature reference by @salrashid123 in https://github.com/golang-jwt/jwt/pull/473\r\n* Remove misleading ParserOptions documentation in https://github.com/golang-jwt/jwt/pull/484\r\n* Save signature to Token struct after successful signing by @EgorSheff in https://github.com/golang-jwt/jwt/pull/417\r\n* Set token.Signature in `ParseUnverified` by @slickwilli in https://github.com/golang-jwt/jwt/pull/414\r\n### 👒 Dependencies\r\n* Bump crate-ci/typos from 1.34.0 to 1.35.3 by @dependabot[bot] in https://github.com/golang-jwt/jwt/pull/461\r\n* Bump crate-ci/typos from 1.35.4 to 1.36.2 by @dependabot[bot] in https://github.com/golang-jwt/jwt/pull/470\r\n* Bump github/codeql-action from 3 to 4 by @dependabot[bot] in https://github.com/golang-jwt/jwt/pull/478\r\n* Bump crate-ci/typos from 1.36.2 to 1.39.0 by @dependabot[bot] in https://github.com/golang-jwt/jwt/pull/480\r\n* Bump golangci/golangci-lint-action from 8 to 9 by @dependabot[bot] in https://github.com/golang-jwt/jwt/pull/481\r\n* Bump actions/setup-go from 5 to 6 by @dependabot[bot] in https://github.com/golang-jwt/jwt/pull/469\r\n* Bump crate-ci/typos from 1.39.0 to 1.40.0 by @dependabot[bot] in https://github.com/golang-jwt/jwt/pull/488\r\n* Bump actions/checkout from 5 to 6 by @dependabot[bot] in https://github.com/golang-jwt/jwt/pull/487\r\n* Bump crate-ci/typos from 1.40.0 to 1.41.0 by @dependabot[bot] in https://github.com/golang-jwt/jwt/pull/490\r\n* Bump crate-ci/typos from 1.41.0 to 1.42.1 by @dependabot[bot] in https://github.com/golang-jwt/jwt/pull/492\r\n\r\n## New Contributors\r\n* @equalsgibson made their first contribution in https://github.com/golang-jwt/jwt/pull/458\r\n* @salrashid123 made their first contribution in https://github.com/golang-jwt/jwt/pull/473\r\n* @EgorSheff made their first contribution in https://github.com/golang-jwt/jwt/pull/417\r\n* @slickwilli made their first contribution in https://github.com/golang-jwt/jwt/pull/414\r\n\r\n**Full Changelog**: https://github.com/golang-jwt/jwt/compare/v5.3.0...v5.3.1",
+      "prerelease": false,
+      "publishedAt": "2026-01-28T19:59:47Z",
+      "url": "https://github.com/golang-jwt/jwt/releases/tag/v5.3.1",
+      "version": "v5.3.1"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 236272630,
+      "name": "v5.3.0",
+      "notes": "This release is almost identical to to `v5.2.3` but now correctly indicates Go 1.21 as minimum requirement.\r\n\r\n## What's Changed\r\n* Create CODEOWNERS by @oxisto in https://github.com/golang-jwt/jwt/pull/449\r\n* Bump Go version to indicate correct minimum requirement by @oxisto in https://github.com/golang-jwt/jwt/pull/452\r\n\r\n\r\n**Full Changelog**: https://github.com/golang-jwt/jwt/compare/v5.2.3...v5.3.0",
+      "prerelease": false,
+      "publishedAt": "2025-07-30T13:05:01Z",
+      "url": "https://github.com/golang-jwt/jwt/releases/tag/v5.3.0",
+      "version": "v5.3.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 232476223,
+      "name": "v5.2.3",
+      "notes": "## What's Changed\r\n* Bump GitHub workflows and Go versions by @mfridman in https://github.com/golang-jwt/jwt/pull/438\r\n* Implementing validation of multiple audiences by @oxisto in https://github.com/golang-jwt/jwt/pull/433\r\n* Bump golangci/golangci-lint-action from 7 to 8 by @dependabot[bot] in https://github.com/golang-jwt/jwt/pull/440\r\n* replaced interface{} to any by @aachex in https://github.com/golang-jwt/jwt/pull/445\r\n* Fix bug in validation of multiple audiences by @sfinnman-cotn in https://github.com/golang-jwt/jwt/pull/441\r\n\r\n## New Contributors\r\n* @aachex made their first contribution in https://github.com/golang-jwt/jwt/pull/445\r\n* @sfinnman-cotn made their first contribution in https://github.com/golang-jwt/jwt/pull/441\r\n\r\n**Full Changelog**: https://github.com/golang-jwt/jwt/compare/v5.2.2...v5.2.3",
+      "prerelease": false,
+      "publishedAt": "2025-07-15T10:23:40Z",
+      "url": "https://github.com/golang-jwt/jwt/releases/tag/v5.2.3",
+      "version": "v5.2.3"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 207542418,
+      "name": "v5.2.2",
+      "notes": "## What's Changed\r\n* Fixed https://github.com/golang-jwt/jwt/security/advisories/GHSA-mh63-6h87-95cp by @mfridman \r\n* Fixed some typos by @Ashikpaul in https://github.com/golang-jwt/jwt/pull/382\r\n* build: add go1.22 to ci workflows by @mfridman in https://github.com/golang-jwt/jwt/pull/383\r\n* Bump golangci/golangci-lint-action from 4 to 5 by @dependabot in https://github.com/golang-jwt/jwt/pull/387\r\n* Bump golangci/golangci-lint-action from 5 to 6 by @dependabot in https://github.com/golang-jwt/jwt/pull/389\r\n* chore: bump ci tests to include go1.23 by @mfridman in https://github.com/golang-jwt/jwt/pull/405\r\n* Fix jwt -show by @AlexanderYastrebov in https://github.com/golang-jwt/jwt/pull/406\r\n* docs: typo by @kvii in https://github.com/golang-jwt/jwt/pull/407\r\n* Update SECURITY.md by @oxisto in https://github.com/golang-jwt/jwt/pull/416\r\n* Update `jwt.Parse` example to use `jwt.WithValidMethods` by @mattt in https://github.com/golang-jwt/jwt/pull/425\r\n\r\n## New Contributors\r\n* @Ashikpaul made their first contribution in https://github.com/golang-jwt/jwt/pull/382\r\n* @kvii made their first contribution in https://github.com/golang-jwt/jwt/pull/407\r\n* @mattt made their first contribution in https://github.com/golang-jwt/jwt/pull/425\r\n\r\n**Full Changelog**: https://github.com/golang-jwt/jwt/compare/v5.2.1...v5.2.2",
+      "prerelease": false,
+      "publishedAt": "2025-03-21T20:51:15Z",
+      "url": "https://github.com/golang-jwt/jwt/releases/tag/v5.2.2",
+      "version": "v5.2.2"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 207542340,
+      "name": "v4.5.2",
+      "notes": "See https://github.com/golang-jwt/jwt/security/advisories/GHSA-mh63-6h87-95cp\r\n\r\n**Full Changelog**: https://github.com/golang-jwt/jwt/compare/v4.5.1...v4.5.2",
+      "prerelease": false,
+      "publishedAt": "2025-03-21T20:50:39Z",
+      "url": "https://github.com/golang-jwt/jwt/releases/tag/v4.5.2",
+      "version": "v4.5.2"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 183271618,
+      "name": "v4.5.1",
+      "notes": "# Security\r\n\r\nUnclear documentation of the error behavior in `ParseWithClaims` in <= 4.5.0 could lead to situation where users are potentially not checking errors in the way they should be. Especially, if a token is both expired and invalid, the errors returned by `ParseWithClaims` return both error codes. If users only check for the `jwt.ErrTokenExpired ` using `error.Is`, they will ignore the embedded `jwt.ErrTokenSignatureInvalid` and thus potentially accept invalid tokens. \r\n\r\nThis issue was documented in https://github.com/golang-jwt/jwt/security/advisories/GHSA-29wx-vh33-7x7r and fixed in this release.\r\n\r\nNote: `v5` was not affected by this issue. So upgrading to this release version is also recommended.\r\n\r\n# What's Changed\r\n\r\n* Back-ported error-handling logic in `ParseWithClaims` from `v5` branch. This fixes https://github.com/golang-jwt/jwt/security/advisories/GHSA-29wx-vh33-7x7r.\r\n\r\n**Full Changelog**: https://github.com/golang-jwt/jwt/compare/v4.5.0...v4.5.1",
+      "prerelease": false,
+      "publishedAt": "2024-11-03T20:11:45Z",
+      "url": "https://github.com/golang-jwt/jwt/releases/tag/v4.5.1",
+      "version": "v4.5.1"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 144777544,
+      "name": "v5.2.1",
+      "notes": "## What's Changed\r\n* chore: remove unnecessary conversions from tests by @estensen in https://github.com/golang-jwt/jwt/pull/370\r\n* Trivial: Typo fix for ECDSA error message by @tjs-cinemo in https://github.com/golang-jwt/jwt/pull/373\r\n* Fix incorrect error return by @ss49919201 in https://github.com/golang-jwt/jwt/pull/371\r\n\r\n## New Contributors\r\n* @tjs-cinemo made their first contribution in https://github.com/golang-jwt/jwt/pull/373\r\n* @ss49919201 made their first contribution in https://github.com/golang-jwt/jwt/pull/371\r\n\r\n**Full Changelog**: https://github.com/golang-jwt/jwt/compare/v5.2.0...v5.2.1",
+      "prerelease": false,
+      "publishedAt": "2024-03-05T02:02:54Z",
+      "url": "https://github.com/golang-jwt/jwt/releases/tag/v5.2.1",
+      "version": "v5.2.1"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 132356740,
+      "name": "v5.2.0",
+      "notes": "## What's Changed\r\n* Exported `NewValidator` by @oxisto in https://github.com/golang-jwt/jwt/pull/349\r\n* Improve ErrInvalidKeyType error messages by @Laurin-Notemann in https://github.com/golang-jwt/jwt/pull/361\r\n* Update MIGRATION_GUIDE.md by @jbarham in https://github.com/golang-jwt/jwt/pull/363\r\n\r\n## New Contributors\r\n* @Laurin-Notemann made their first contribution in https://github.com/golang-jwt/jwt/pull/361\r\n* @jbarham made their first contribution in https://github.com/golang-jwt/jwt/pull/363\r\n\r\n**Full Changelog**: https://github.com/golang-jwt/jwt/compare/v5.1.0...v5.2.0",
+      "prerelease": false,
+      "publishedAt": "2023-12-01T23:47:06Z",
+      "url": "https://github.com/golang-jwt/jwt/releases/tag/v5.2.0",
+      "version": "v5.2.0"
+    },
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 128451576,
+      "name": "v5.1.0",
+      "notes": "## What's Changed\r\n* Using jwt's native `ErrInvalidType` instead of `json.UnsupportedTypeError` by @oxisto in https://github.com/golang-jwt/jwt/pull/316\r\n* Fix typos in comments and test names by @alexandear in https://github.com/golang-jwt/jwt/pull/317\r\n* Format: add whitespaces, remove empty lines by @alexandear in https://github.com/golang-jwt/jwt/pull/319\r\n* Refactor example: use io.ReadAll instead of io.Copy by @alexandear in https://github.com/golang-jwt/jwt/pull/320\r\n* Refactor code by using switch instead of if-else by @alexandear in https://github.com/golang-jwt/jwt/pull/318\r\n* A quick way to validate token string by @dcalsky in https://github.com/golang-jwt/jwt/pull/302\r\n* Refactor: remove unnecessary []byte conversion to string by @alexandear in https://github.com/golang-jwt/jwt/pull/330\r\n* Refactor: compare strings with strings.EqualFold by @alexandear in https://github.com/golang-jwt/jwt/pull/329\r\n* Avoid use of json.NewDecoder by @craigpastro in https://github.com/golang-jwt/jwt/pull/313\r\n* Update ParseUnverified godoc by @duhaesbaert in https://github.com/golang-jwt/jwt/pull/341\r\n* Update ci workflows (add go1.21) by @mfridman in https://github.com/golang-jwt/jwt/pull/345\r\n* Bump actions/checkout from 3 to 4 by @dependabot in https://github.com/golang-jwt/jwt/pull/346\r\n* Key rotation with VerificationKeySet by @mfridman in https://github.com/golang-jwt/jwt/pull/344\r\n* Add explicit ClaimsValidator implementation check for custom claims by @epelc in https://github.com/golang-jwt/jwt/pull/343\r\n* feat: allow making exp claim required by @tareksha in https://github.com/golang-jwt/jwt/pull/351\r\n* Add error handling to examples by @craigpastro in https://github.com/golang-jwt/jwt/pull/312\r\n\r\n## New Contributors\r\n* @alexandear made their first contribution in https://github.com/golang-jwt/jwt/pull/317\r\n* @dcalsky made their first contribution in https://github.com/golang-jwt/jwt/pull/302\r\n* @craigpastro made their first contribution in https://github.com/golang-jwt/jwt/pull/313\r\n* @duhaesbaert made their first contribution in https://github.com/golang-jwt/jwt/pull/341\r\n* @epelc made their first contribution in https://github.com/golang-jwt/jwt/pull/343\r\n* @tareksha made their first contribution in https://github.com/golang-jwt/jwt/pull/351\r\n\r\n**Full Changelog**: https://github.com/golang-jwt/jwt/compare/v5.0.0...v5.1.0",
+      "prerelease": false,
+      "publishedAt": "2023-11-08T01:12:47Z",
+      "url": "https://github.com/golang-jwt/jwt/releases/tag/v5.1.0",
+      "version": "v5.1.0"
+    }
+  ],
+  "schemaVersion": 1,
+  "tool": {
+    "id": "golang-jwt",
+    "name": "golang-jwt",
+    "repository": "golang-jwt/jwt"
+  }
+}

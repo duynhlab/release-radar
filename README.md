@@ -9,7 +9,7 @@ flowchart TD
     sync["GitHub Actions<br/>2×/day · 09:17 + 21:17 ICT"]
     api["GitHub Releases API"]
     data["data/*.json<br/>release history · max 20/tool"]
-    build["TanStack Start<br/>prerender · 115 pages"]
+    build["TanStack Start<br/>prerender · 116 pages"]
     cf["Cloudflare Workers"]
 
     catalog --> sync
@@ -28,7 +28,7 @@ data, look at `data/`, not the frontend.
 
 - **Data is committed to Git** — history and diffs for free, no rate limits at
   view time, trivially forkable. Modeled after fluxcd/flux-schema.
-- **Fully prerendered** — all 115 pages are generated at build time from the
+- **Fully prerendered** — all 116 pages are generated at build time from the
   validated catalog, so the prerendered set and the 404-free set are the same
   set by construction.
 - **The catalog index is code-generated, release notes are static assets.**
@@ -50,7 +50,7 @@ data, look at `data/`, not the frontend.
 | `pnpm sync` | Fetch releases from GitHub (needs `GITHUB_TOKEN`) |
 | `pnpm test` | Vitest: unit + dom + worker projects (318 tests) |
 | `pnpm lint` / `pnpm typecheck` | ESLint / tsc |
-| `pnpm build` | Production build + prerender (115 pages) |
+| `pnpm build` | Production build + prerender (116 pages) |
 | `pnpm audit:markdown` | Inventory the release-note corpus; `--check` gates the unsafe findings |
 | `pnpm check:bundle` | Prove release notes stay out of the worker |
 | `pnpm preview` | Build + serve on workerd (Cloudflare runtime) locally |
