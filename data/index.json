@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:56:24.835Z",
+  "generatedAt": "2027-01-01T09:45:08.388Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -1811,17 +1811,17 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 505508811,
-        "name": "grafana-15.9.0",
+        "id": 506242671,
+        "name": "loki-22.8.4",
         "prerelease": false,
-        "publishedAt": "2026-12-31T15:12:53Z",
-        "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.9.0",
-        "version": "grafana-15.9.0"
+        "publishedAt": "2027-01-01T07:41:16Z",
+        "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.8.4",
+        "version": "loki-22.8.4"
       },
       "name": "Grafana Community Helm Charts",
       "previous": {
-        "publishedAt": "2026-12-31T14:42:34Z",
-        "version": "grafana-15.8.0"
+        "publishedAt": "2026-12-31T15:12:53Z",
+        "version": "grafana-15.9.0"
       },
       "releaseCount": 20,
       "repository": "grafana-community/helm-charts",

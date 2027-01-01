@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-31T20:56:01.622Z",
+  "generatedAt": "2027-01-01T09:44:47.851Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 506242671,
+      "name": "loki-22.8.4",
+      "notes": "Helm chart for Grafana Loki supporting monolithic, simple scalable, and microservices modes.\n\n## What's Changed\n* [loki] Update ghcr.io/jkroepke/access-log-exporter Docker tag to v1.0.8 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1156\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/loki-22.8.3...loki-22.8.4",
+      "prerelease": false,
+      "publishedAt": "2027-01-01T07:41:16Z",
+      "url": "https://github.com/grafana-community/helm-charts/releases/tag/loki-22.8.4",
+      "version": "loki-22.8.4"
+    },
     {
       "channel": "stable",
       "draft": false,
@@ -209,17 +220,6 @@
       "publishedAt": "2026-12-23T02:24:16Z",
       "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-15.5.3",
       "version": "grafana-15.5.3"
-    },
-    {
-      "channel": "stable",
-      "draft": false,
-      "id": 493899646,
-      "name": "grafana-mcp-0.47.1",
-      "notes": "MCP server for Grafana.\n\n## What's Changed\n* [loki] Update docker.io/rustfs/rustfs Docker tag to v1.1.0 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1122\n* [grafana] Give each loader sidecar its own health port by @alexander-zimmermann in https://github.com/grafana-community/helm-charts/pull/1095\n* [CI] Exempt frozen pull requests from stale workflow by @maxsxu in https://github.com/grafana-community/helm-charts/pull/1127\n* [grafana] Hash the stored admin password in checksum/secret by @lbarrosby in https://github.com/grafana-community/helm-charts/pull/998\n* [grafana-mcp] Update docker.io/grafana/grafana Docker tag to v13.4.1 by @renovate[bot] in https://github.com/grafana-community/helm-charts/pull/1129\n\n## New Contributors\n* @alexander-zimmermann made their first contribution in https://github.com/grafana-community/helm-charts/pull/1095\n* @lbarrosby made their first contribution in https://github.com/grafana-community/helm-charts/pull/998\n\n**Full Changelog**: https://github.com/grafana-community/helm-charts/compare/grafana-mcp-0.47.0...grafana-mcp-0.47.1",
-      "prerelease": false,
-      "publishedAt": "2026-12-23T02:19:28Z",
-      "url": "https://github.com/grafana-community/helm-charts/releases/tag/grafana-mcp-0.47.1",
-      "version": "grafana-mcp-0.47.1"
     }
   ],
   "schemaVersion": 1,
