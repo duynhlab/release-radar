@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:45:08.388Z",
+  "generatedAt": "2027-01-01T21:20:30.906Z",
   "schemaVersion": 1,
   "tools": [
     {
@@ -2402,19 +2402,19 @@
       "latest": {
         "channel": "stable",
         "draft": false,
-        "id": 495434574,
-        "name": "v0.8.3",
+        "id": 506525755,
+        "name": "v0.8.4",
         "prerelease": false,
-        "publishedAt": "2026-12-24T00:39:32Z",
-        "url": "https://github.com/home-operations/flate/releases/tag/v0.8.3",
-        "version": "v0.8.3"
+        "publishedAt": "2027-01-01T13:56:00Z",
+        "url": "https://github.com/home-operations/flate/releases/tag/v0.8.4",
+        "version": "v0.8.4"
       },
       "name": "flate",
       "previous": {
-        "publishedAt": "2026-12-02T13:22:18Z",
-        "version": "v0.8.2"
+        "publishedAt": "2026-12-24T00:39:32Z",
+        "version": "v0.8.3"
       },
-      "releaseCount": 10,
+      "releaseCount": 11,
       "repository": "home-operations/flate",
       "tags": [
         "gitops",
