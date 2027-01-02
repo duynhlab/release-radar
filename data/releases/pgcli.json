@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-28T09:47:15.348Z",
+  "generatedAt": "2027-01-02T19:25:59.128Z",
   "releases": [
+    {
+      "channel": "stable",
+      "draft": false,
+      "id": 507656304,
+      "name": "4.9.0",
+      "notes": "## What's Changed\r\n\r\n### Bug fixes\r\n\r\n* Reduce repeated keyword scans during completion history replay by @Majkey25 in https://github.com/dbcli/pgcli/pull/1722\r\n* Keep multiline input open inside a quoted identifier by @volkan-creator in https://github.com/dbcli/pgcli/pull/1720\r\n* Remove the double quotes from \\c arguments by @fernandogzp in https://github.com/dbcli/pgcli/pull/1716\r\n* Fix completion crash on data-modifying CTEs and DISTINCT CTE columns by @baimocn in https://github.com/dbcli/pgcli/pull/1718\r\n* Remove per-query notice handler in PGExecute.execute_normal_sql() by @VoxDroid in https://github.com/dbcli/pgcli/pull/1740\r\n\r\n### Internal\r\n\r\n* Restore cross-platform support by @j-bennet in https://github.com/dbcli/pgcli/pull/1710\r\n* Report package version from distribution metadata (modernize) by @j-bennet in https://github.com/dbcli/pgcli/pull/1712\r\n* Add openSUSE install command to README by @ilhamsetiawan in https://github.com/dbcli/pgcli/pull/1681\r\n* Raise the cli_helpers floor to 2.15.3 by @DiegoDAF in https://github.com/dbcli/pgcli/pull/1732\r\n\r\n## New Contributors\r\n* @Majkey25 made their first contribution in https://github.com/dbcli/pgcli/pull/1722\r\n* @volkan-creator made their first contribution in https://github.com/dbcli/pgcli/pull/1720\r\n* @fernandogzp made their first contribution in https://github.com/dbcli/pgcli/pull/1716\r\n* @baimocn made their first contribution in https://github.com/dbcli/pgcli/pull/1718\r\n* @ilhamsetiawan made their first contribution in https://github.com/dbcli/pgcli/pull/1681\r\n* @VoxDroid made their first contribution in https://github.com/dbcli/pgcli/pull/1740\r\n\r\n**Full Changelog**: https://github.com/dbcli/pgcli/compare/v4.8.1...v4.9.0",
+      "prerelease": false,
+      "publishedAt": "2027-01-02T13:38:41Z",
+      "url": "https://github.com/dbcli/pgcli/releases/tag/v4.9.0",
+      "version": "v4.9.0"
+    },
     {
       "channel": "stable",
       "draft": false,
